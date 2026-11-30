@@ -8351,16 +8351,6 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 207.01) (xy 229.87 207.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "019d92e0-d6c5-45b2-9539-7bfd4caf96bd")
-	)
-	(wire
-		(pts
 			(xy 694.69 360.68) (xy 715.01 360.68)
 		)
 		(stroke
@@ -8781,6 +8771,16 @@
 	)
 	(wire
 		(pts
+			(xy 227.33 257.81) (xy 229.87 257.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0dcddfd7-c707-44e8-af2a-033c8dd7b002")
+	)
+	(wire
+		(pts
 			(xy 457.2 125.73) (xy 445.77 125.73)
 		)
 		(stroke
@@ -9118,16 +9118,6 @@
 			(type default)
 		)
 		(uuid "1402fdf8-2b5c-4780-ae76-3c3b7ec5a7e7")
-	)
-	(wire
-		(pts
-			(xy 228.6 257.81) (xy 229.87 257.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "14347a75-dda5-45fe-971a-cf5097703d09")
 	)
 	(wire
 		(pts
@@ -11461,6 +11451,16 @@
 	)
 	(wire
 		(pts
+			(xy 227.33 207.01) (xy 229.87 207.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d0f2721-2b74-4630-86c7-8cf63dbad26e")
+	)
+	(wire
+		(pts
 			(xy 709.93 392.43) (xy 715.01 392.43)
 		)
 		(stroke
@@ -11931,7 +11931,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 257.81) (xy 220.98 257.81)
+			(xy 218.44 257.81) (xy 222.25 257.81)
 		)
 		(stroke
 			(width 0)
@@ -17631,7 +17631,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 207.01) (xy 220.98 207.01)
+			(xy 218.44 207.01) (xy 222.25 207.01)
 		)
 		(stroke
 			(width 0)
@@ -18657,6 +18657,86 @@
 				(path "/81a92cd6-862a-4567-ad33-f8a3bc120591"
 					(reference "U102")
 					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 224.79 257.81 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0183e5de-87c2-47d7-b606-dd1996a56290")
+		(property "Reference" "Z253"
+			(at 224.79 251.46 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10n"
+			(at 224.79 254 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 224.79 257.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 224.79 257.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 214.63 257.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "27da2556-b047-48a2-8463-3c1ecbb26685")
+		)
+		(pin "1"
+			(uuid "e09ef998-3508-45f5-babd-530e0234342f")
+		)
+		(instances
+			(project "Pre_Amp"
+				(path "/81a92cd6-862a-4567-ad33-f8a3bc120591"
+					(reference "Z253")
+					(unit 1)
 				)
 			)
 		)
@@ -21606,10 +21686,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "f2dcb0cf-1d17-4841-b740-e1dba32f460c")
+			(uuid "f2dcb0cf-1d17-4841-b740-e1dba32f460d")
 		)
 		(pin "1"
-			(uuid "5ba5f8a7-dfe8-43ac-bc11-0c49cd31cfc0")
+			(uuid "5ba5f8a7-dfe8-43ac-bc11-0c49cd31cfc1")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -23305,10 +23385,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "2a7020e5-0515-4f4c-a18d-17d67e8f97da")
+			(uuid "2a7020e5-0515-4f4c-a18d-17d67e8f97db")
 		)
 		(pin "1"
-			(uuid "435ad567-7592-4df4-968a-a2f517e022ef")
+			(uuid "435ad567-7592-4df4-968a-a2f517e022f0")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -24114,10 +24194,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "972f88f9-1d6f-44d9-9678-422534900e10")
+			(uuid "972f88f9-1d6f-44d9-9678-422534900e11")
 		)
 		(pin "1"
-			(uuid "46c2771b-2ec8-438c-9855-117562ce64f5")
+			(uuid "46c2771b-2ec8-438c-9855-117562ce64f6")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -24396,46 +24476,46 @@
 			)
 		)
 		(pin "9"
-			(uuid "f80d089f-afe3-40e7-903d-fe3d5cec2ce9")
+			(uuid "f80d089f-afe3-40e7-903d-fe3d5cec2cea")
 		)
 		(pin "8"
-			(uuid "e2a7a103-bf1f-45c3-97e3-05a010e63989")
+			(uuid "e2a7a103-bf1f-45c3-97e3-05a010e6398a")
 		)
 		(pin "13"
-			(uuid "27a17a5e-4f5d-4293-b444-d4eb109212b8")
+			(uuid "27a17a5e-4f5d-4293-b444-d4eb109212b9")
 		)
 		(pin "12"
-			(uuid "79310d3f-40e8-4f55-9907-e8d01e314063")
+			(uuid "79310d3f-40e8-4f55-9907-e8d01e314064")
 		)
 		(pin "5"
-			(uuid "54d905f2-ec73-46f3-b20a-977904a5c765")
+			(uuid "54d905f2-ec73-46f3-b20a-977904a5c766")
 		)
 		(pin "3"
-			(uuid "df2125c3-a49f-4102-b14a-74362620fc82")
+			(uuid "df2125c3-a49f-4102-b14a-74362620fc83")
 		)
 		(pin "14"
-			(uuid "bd064e6e-75c4-4f42-90a8-216317526a81")
+			(uuid "bd064e6e-75c4-4f42-90a8-216317526a82")
 		)
 		(pin "7"
-			(uuid "d2a4416b-d7b1-4176-b6b8-9ed7c795f06e")
+			(uuid "d2a4416b-d7b1-4176-b6b8-9ed7c795f06f")
 		)
 		(pin "1"
-			(uuid "f0c913e6-8866-49e7-916e-f644436766fd")
+			(uuid "f0c913e6-8866-49e7-916e-f644436766fe")
 		)
 		(pin "11"
-			(uuid "910a6f58-3cfb-48cd-94b2-96a7f1483eb6")
+			(uuid "910a6f58-3cfb-48cd-94b2-96a7f1483eb7")
 		)
 		(pin "6"
-			(uuid "b83d8b28-2fe0-4310-b3e0-0a1a2ccd1202")
+			(uuid "b83d8b28-2fe0-4310-b3e0-0a1a2ccd1203")
 		)
 		(pin "4"
-			(uuid "a17da3d6-8ff2-4aca-85db-e39bd082a0a0")
+			(uuid "a17da3d6-8ff2-4aca-85db-e39bd082a0a1")
 		)
 		(pin "10"
-			(uuid "7007b95c-2186-4df2-b87a-5ec937b1eed7")
+			(uuid "7007b95c-2186-4df2-b87a-5ec937b1eed8")
 		)
 		(pin "2"
-			(uuid "449319ce-aa3b-4edc-a265-96e705de007d")
+			(uuid "449319ce-aa3b-4edc-a265-96e705de007e")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -24606,7 +24686,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "2c5ac15b-3e27-4d35-9916-72f4ce430bc7")
+			(uuid "2c5ac15b-3e27-4d35-9916-72f4ce430bc8")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -24691,10 +24771,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "13ec4fa8-933f-446b-b8ea-a5a414cdea1b")
+			(uuid "13ec4fa8-933f-446b-b8ea-a5a414cdea1c")
 		)
 		(pin "1"
-			(uuid "3455d10b-cacb-455c-aa1c-54a28920cb50")
+			(uuid "3455d10b-cacb-455c-aa1c-54a28920cb51")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -24779,7 +24859,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "39add765-81d8-40a5-982b-da7512cd302c")
+			(uuid "39add765-81d8-40a5-982b-da7512cd302d")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -25544,10 +25624,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "ec3d6192-fa8f-4340-9ab1-a4bcd163a831")
+			(uuid "ec3d6192-fa8f-4340-9ab1-a4bcd163a832")
 		)
 		(pin "1"
-			(uuid "600bb2fa-1e74-413b-b21a-a036fc77ef60")
+			(uuid "600bb2fa-1e74-413b-b21a-a036fc77ef61")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -25632,10 +25712,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "e4827f3e-ba49-4f82-af9b-409466f12562")
+			(uuid "e4827f3e-ba49-4f82-af9b-409466f12563")
 		)
 		(pin "1"
-			(uuid "abd0bd6a-dfa1-4ef9-acf0-bc02ef6e4fef")
+			(uuid "abd0bd6a-dfa1-4ef9-acf0-bc02ef6e4ff0")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -25808,7 +25888,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "978a98ff-c810-4aac-9954-32e93fd05991")
+			(uuid "978a98ff-c810-4aac-9954-32e93fd05992")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -26148,7 +26228,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "9a4a1137-2f4d-4489-9423-ca4dad1276cc")
+			(uuid "9a4a1137-2f4d-4489-9423-ca4dad1276cd")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -26698,10 +26778,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "0220b04b-32e8-4ed0-81f9-b7bd213fa9c6")
+			(uuid "0220b04b-32e8-4ed0-81f9-b7bd213fa9c7")
 		)
 		(pin "2"
-			(uuid "0ac45881-79e7-4dca-b2a4-9397aa0d7a6b")
+			(uuid "0ac45881-79e7-4dca-b2a4-9397aa0d7a6c")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -26713,116 +26793,6 @@
 			(project "Pre_Amp"
 				(path "/81a92cd6-862a-4567-ad33-f8a3bc120591"
 					(reference "C130")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D")
-		(at 229.87 265.43 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "27a4f47c-bbc6-401a-9fe6-0a71603ccb51")
-		(property "Reference" "D108"
-			(at 232.41 264.1599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "D"
-			(at 232.41 266.6999 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_0805_2012Metric"
-			(at 229.87 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 229.87 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diode"
-			(at 229.87 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 229.87 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 229.87 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f5d57665-afb1-4d0a-8014-bab2d5196325")
-		)
-		(pin "1"
-			(uuid "0e89f1f2-03f9-4957-b6bc-b7d8ee77dcfd")
-		)
-		(instances
-			(project "Pre_Amp"
-				(path "/81a92cd6-862a-4567-ad33-f8a3bc120591"
-					(reference "D108")
-					(unit 1)
-				)
-			)
-			(project "Input_Phono_Line"
-				(path "/cfde456e-75a2-4dbc-bc4d-2dbf1bf2312a"
-					(reference "D8")
 					(unit 1)
 				)
 			)
@@ -26981,10 +26951,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "0220b04b-32e8-4ed0-81f9-b7bd213fa9c6")
+			(uuid "0220b04b-32e8-4ed0-81f9-b7bd213fa9c8")
 		)
 		(pin "2"
-			(uuid "0ac45881-79e7-4dca-b2a4-9397aa0d7a6b")
+			(uuid "0ac45881-79e7-4dca-b2a4-9397aa0d7a6d")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -27240,10 +27210,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "972f88f9-1d6f-44d9-9678-422534900e10")
+			(uuid "972f88f9-1d6f-44d9-9678-422534900e12")
 		)
 		(pin "1"
-			(uuid "46c2771b-2ec8-438c-9855-117562ce64f5")
+			(uuid "46c2771b-2ec8-438c-9855-117562ce64f7")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -27499,7 +27469,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "a7084cf2-4350-45f0-b269-6394335fdde2")
+			(uuid "a7084cf2-4350-45f0-b269-6394335fdde3")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -28275,7 +28245,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "adb747fe-12e0-4d44-8bd1-bf2be6dca3fb")
+			(uuid "adb747fe-12e0-4d44-8bd1-bf2be6dca3fc")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -28701,10 +28671,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "ac0da7b2-d4ba-4e7d-b98f-c873118c47ee")
+			(uuid "ac0da7b2-d4ba-4e7d-b98f-c873118c47ef")
 		)
 		(pin "2"
-			(uuid "cc2133fe-cfc5-47e7-8b83-c92bb4152554")
+			(uuid "cc2133fe-cfc5-47e7-8b83-c92bb4152555")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -29088,7 +29058,7 @@
 			(uuid "df221ba6-5299-4faa-b9a0-b5af93d31544")
 		)
 		(pin "6"
-			(uuid "79310d3f-40e8-4f55-9907-e8d01e314064")
+			(uuid "79310d3f-40e8-4f55-9907-e8d01e314065")
 		)
 		(pin "1"
 			(uuid "2d90ff89-478b-4e6a-8960-4439c0a09b7c")
@@ -29100,19 +29070,19 @@
 			(uuid "71773042-31b5-4db6-bf50-9c91833e418a")
 		)
 		(pin "9"
-			(uuid "d2a4416b-d7b1-4176-b6b8-9ed7c795f06e")
+			(uuid "d2a4416b-d7b1-4176-b6b8-9ed7c795f070")
 		)
 		(pin "5"
 			(uuid "7228bbbc-efa9-4c4d-a896-36404d78f38e")
 		)
 		(pin "11"
-			(uuid "910a6f58-3cfb-48cd-94b2-96a7f1483eb7")
+			(uuid "910a6f58-3cfb-48cd-94b2-96a7f1483eb8")
 		)
 		(pin "2"
-			(uuid "b83d8b28-2fe0-4310-b3e0-0a1a2ccd1203")
+			(uuid "b83d8b28-2fe0-4310-b3e0-0a1a2ccd1204")
 		)
 		(pin "4"
-			(uuid "a17da3d6-8ff2-4aca-85db-e39bd082a0a1")
+			(uuid "a17da3d6-8ff2-4aca-85db-e39bd082a0a2")
 		)
 		(pin "3"
 			(uuid "1ec00707-0906-4484-9774-cc379319bdad")
@@ -29131,116 +29101,6 @@
 				(path "/cfde456e-75a2-4dbc-bc4d-2dbf1bf2312a"
 					(reference "U2")
 					(unit 2)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D")
-		(at 218.44 265.43 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "32771378-1319-4d48-a788-3c098983af6a")
-		(property "Reference" "D107"
-			(at 220.98 264.1599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 220.98 266.6999 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_0805_2012Metric"
-			(at 218.44 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 218.44 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diode"
-			(at 218.44 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 218.44 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 218.44 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "99e4e75d-07cb-4879-bc9b-0db5e764ff70")
-		)
-		(pin "1"
-			(uuid "1ce7a550-9d00-40cf-9a19-937fa6e7a38f")
-		)
-		(instances
-			(project "Pre_Amp"
-				(path "/81a92cd6-862a-4567-ad33-f8a3bc120591"
-					(reference "D107")
-					(unit 1)
-				)
-			)
-			(project "Input_Phono_Line"
-				(path "/cfde456e-75a2-4dbc-bc4d-2dbf1bf2312a"
-					(reference "D7")
-					(unit 1)
 				)
 			)
 		)
@@ -29311,46 +29171,46 @@
 			)
 		)
 		(pin "10"
-			(uuid "e4f28240-aedc-457a-a68b-671e8610c53e")
+			(uuid "e4f28240-aedc-457a-a68b-671e8610c53f")
 		)
 		(pin "6"
-			(uuid "d96df9a5-77c8-470d-afaf-ef87b999b7e3")
+			(uuid "d96df9a5-77c8-470d-afaf-ef87b999b7e4")
 		)
 		(pin "4"
-			(uuid "c7e4cba3-c105-4285-8a76-702cf2388272")
+			(uuid "c7e4cba3-c105-4285-8a76-702cf2388273")
 		)
 		(pin "13"
-			(uuid "4ee24bd3-db7d-4062-91a8-61ce3f194e42")
+			(uuid "4ee24bd3-db7d-4062-91a8-61ce3f194e43")
 		)
 		(pin "12"
-			(uuid "d7a842b5-fef5-4dd3-a7ee-a739c7420dac")
+			(uuid "d7a842b5-fef5-4dd3-a7ee-a739c7420dad")
 		)
 		(pin "14"
-			(uuid "bc79b78c-54bf-428e-a854-0ef38b514c48")
+			(uuid "bc79b78c-54bf-428e-a854-0ef38b514c49")
 		)
 		(pin "9"
-			(uuid "6797d19f-d3e1-45dc-83c3-ed53fd8280bf")
+			(uuid "6797d19f-d3e1-45dc-83c3-ed53fd8280c0")
 		)
 		(pin "8"
-			(uuid "fb3d0e98-6a30-445b-bc14-852d1c1eda5d")
+			(uuid "fb3d0e98-6a30-445b-bc14-852d1c1eda5e")
 		)
 		(pin "5"
-			(uuid "8b66d526-af02-4934-930b-f66fdafe55cf")
+			(uuid "8b66d526-af02-4934-930b-f66fdafe55d0")
 		)
 		(pin "2"
-			(uuid "e5596013-b359-445b-aff7-a8e4c487afb9")
+			(uuid "e5596013-b359-445b-aff7-a8e4c487afba")
 		)
 		(pin "1"
-			(uuid "fecc481d-4d85-49cc-bdcb-1cb7dd9e2bf5")
+			(uuid "fecc481d-4d85-49cc-bdcb-1cb7dd9e2bf6")
 		)
 		(pin "11"
-			(uuid "fa7c6d6b-17cb-4681-b7fb-15395855ae26")
+			(uuid "fa7c6d6b-17cb-4681-b7fb-15395855ae27")
 		)
 		(pin "3"
-			(uuid "9cc79313-d95a-4e7c-bb85-06c2585cd354")
+			(uuid "9cc79313-d95a-4e7c-bb85-06c2585cd355")
 		)
 		(pin "7"
-			(uuid "b909cdfb-ebba-4788-8fdf-6479f161ab3d")
+			(uuid "b909cdfb-ebba-4788-8fdf-6479f161ab3e")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -29433,10 +29293,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "87cfc9a4-8483-4c62-a63c-f05d1666163d")
+			(uuid "87cfc9a4-8483-4c62-a63c-f05d1666163e")
 		)
 		(pin "1"
-			(uuid "e7a83bd6-561a-4cba-8d44-fdc23b790014")
+			(uuid "e7a83bd6-561a-4cba-8d44-fdc23b790015")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -29771,7 +29631,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "99306332-30b8-4dd4-bf26-6796a81d32a3")
+			(uuid "99306332-30b8-4dd4-bf26-6796a81d32a4")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -30196,46 +30056,46 @@
 			)
 		)
 		(pin "8"
-			(uuid "0a57dbce-4559-4b83-86c6-a5d51655a4c5")
+			(uuid "0a57dbce-4559-4b83-86c6-a5d51655a4c6")
 		)
 		(pin "7"
-			(uuid "58c11c10-ac92-4759-9be9-c4051fa03523")
+			(uuid "58c11c10-ac92-4759-9be9-c4051fa03524")
 		)
 		(pin "10"
-			(uuid "df221ba6-5299-4faa-b9a0-b5af93d3153b")
+			(uuid "df221ba6-5299-4faa-b9a0-b5af93d3153c")
 		)
 		(pin "6"
-			(uuid "79310d3f-40e8-4f55-9907-e8d01e31405b")
+			(uuid "79310d3f-40e8-4f55-9907-e8d01e31405c")
 		)
 		(pin "1"
-			(uuid "2d90ff89-478b-4e6a-8960-4439c0a09b73")
+			(uuid "2d90ff89-478b-4e6a-8960-4439c0a09b74")
 		)
 		(pin "13"
-			(uuid "b1e7159b-c193-40c6-b9b0-4cf3052e87eb")
+			(uuid "b1e7159b-c193-40c6-b9b0-4cf3052e87ec")
 		)
 		(pin "14"
-			(uuid "100240e3-b602-493c-9e2b-4980803c7446")
+			(uuid "100240e3-b602-493c-9e2b-4980803c7447")
 		)
 		(pin "9"
-			(uuid "d2a4416b-d7b1-4176-b6b8-9ed7c795f065")
+			(uuid "d2a4416b-d7b1-4176-b6b8-9ed7c795f066")
 		)
 		(pin "5"
-			(uuid "7228bbbc-efa9-4c4d-a896-36404d78f385")
+			(uuid "7228bbbc-efa9-4c4d-a896-36404d78f386")
 		)
 		(pin "11"
-			(uuid "910a6f58-3cfb-48cd-94b2-96a7f1483eae")
+			(uuid "910a6f58-3cfb-48cd-94b2-96a7f1483eaf")
 		)
 		(pin "2"
-			(uuid "b83d8b28-2fe0-4310-b3e0-0a1a2ccd11fa")
+			(uuid "b83d8b28-2fe0-4310-b3e0-0a1a2ccd11fb")
 		)
 		(pin "4"
-			(uuid "a17da3d6-8ff2-4aca-85db-e39bd082a098")
+			(uuid "a17da3d6-8ff2-4aca-85db-e39bd082a099")
 		)
 		(pin "3"
-			(uuid "1ec00707-0906-4484-9774-cc379319bda4")
+			(uuid "1ec00707-0906-4484-9774-cc379319bda5")
 		)
 		(pin "12"
-			(uuid "ad6f2dce-0dd1-4819-bd09-6f007b97be1b")
+			(uuid "ad6f2dce-0dd1-4819-bd09-6f007b97be1c")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -30612,7 +30472,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "64056e0a-aec9-4ef0-bfa6-5aa107212e08")
+			(uuid "64056e0a-aec9-4ef0-bfa6-5aa107212e09")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -30865,10 +30725,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "08b66062-e86f-41de-b195-4196625a0063")
+			(uuid "08b66062-e86f-41de-b195-4196625a0064")
 		)
 		(pin "2"
-			(uuid "15eb5643-c738-4a2b-9f45-dcd16e9167ca")
+			(uuid "15eb5643-c738-4a2b-9f45-dcd16e9167cb")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -30880,6 +30740,88 @@
 			(project "Pre_Amp"
 				(path "/81a92cd6-862a-4567-ad33-f8a3bc120591"
 					(reference "C101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 229.87 214.63 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "38ac7b85-5d2d-4645-84da-6fcaf3c0e9b2")
+		(property "Reference" "D106"
+			(at 232.41 214.6299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" ""
+			(at 226.06 214.63 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 231.648 214.63 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 229.87 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 229.87 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5b8f7823-b40a-4668-a4ab-1a8cdc92d5c4")
+		)
+		(pin "1"
+			(uuid "0b4868fe-a103-45bb-9e43-81cb55b34eb5")
+		)
+		(instances
+			(project "Pre_Amp"
+				(path "/81a92cd6-862a-4567-ad33-f8a3bc120591"
+					(reference "D106")
 					(unit 1)
 				)
 			)
@@ -31632,10 +31574,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "ddba4a87-772a-4e90-8a11-ac7799606954")
+			(uuid "ddba4a87-772a-4e90-8a11-ac7799606955")
 		)
 		(pin "1"
-			(uuid "a6be948a-79bf-44a6-aa27-d0e38f55020c")
+			(uuid "a6be948a-79bf-44a6-aa27-d0e38f55020d")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -32101,10 +32043,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "7997752c-c810-4c90-95c5-ff47c2aa8363")
+			(uuid "7997752c-c810-4c90-95c5-ff47c2aa8364")
 		)
 		(pin "1"
-			(uuid "a95621de-2313-4b3c-872e-726bac3bbd3b")
+			(uuid "a95621de-2313-4b3c-872e-726bac3bbd3c")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -32272,10 +32214,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "5c2a3749-1bef-4abe-ba26-837e2830c1ef")
+			(uuid "5c2a3749-1bef-4abe-ba26-837e2830c1f0")
 		)
 		(pin "1"
-			(uuid "f42e43d0-d450-477e-b14a-8d4d721e3cc3")
+			(uuid "f42e43d0-d450-477e-b14a-8d4d721e3cc4")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -32815,7 +32757,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "7f70f413-1d84-4d15-9c59-c16735938ecb")
+			(uuid "7f70f413-1d84-4d15-9c59-c16735938ecc")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -32900,10 +32842,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "ac0da7b2-d4ba-4e7d-b98f-c873118c47ee")
+			(uuid "ac0da7b2-d4ba-4e7d-b98f-c873118c47f0")
 		)
 		(pin "2"
-			(uuid "cc2133fe-cfc5-47e7-8b83-c92bb4152554")
+			(uuid "cc2133fe-cfc5-47e7-8b83-c92bb4152556")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -33074,10 +33016,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "852e3233-198d-48ac-9098-4317e5a45dc0")
+			(uuid "852e3233-198d-48ac-9098-4317e5a45dc1")
 		)
 		(pin "1"
-			(uuid "9d61b5bf-4e5c-45ae-9317-c9c0e90eac05")
+			(uuid "9d61b5bf-4e5c-45ae-9317-c9c0e90eac06")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -33162,10 +33104,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "3c59d410-dbb1-4545-bf86-639b42f02cc8")
+			(uuid "3c59d410-dbb1-4545-bf86-639b42f02cc9")
 		)
 		(pin "1"
-			(uuid "9c44e566-0359-4cf5-bfdb-0ff05f48e7a8")
+			(uuid "9c44e566-0359-4cf5-bfdb-0ff05f48e7a9")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -33334,7 +33276,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "65895556-3bdd-4fef-91b3-dd8228f9a060")
+			(uuid "65895556-3bdd-4fef-91b3-dd8228f9a061")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -33417,46 +33359,46 @@
 			)
 		)
 		(pin "9"
-			(uuid "f80d089f-afe3-40e7-903d-fe3d5cec2ce9")
+			(uuid "f80d089f-afe3-40e7-903d-fe3d5cec2ceb")
 		)
 		(pin "8"
-			(uuid "e2a7a103-bf1f-45c3-97e3-05a010e63989")
+			(uuid "e2a7a103-bf1f-45c3-97e3-05a010e6398b")
 		)
 		(pin "13"
-			(uuid "27a17a5e-4f5d-4293-b444-d4eb109212b8")
+			(uuid "27a17a5e-4f5d-4293-b444-d4eb109212ba")
 		)
 		(pin "12"
-			(uuid "79310d3f-40e8-4f55-9907-e8d01e314063")
+			(uuid "79310d3f-40e8-4f55-9907-e8d01e314066")
 		)
 		(pin "5"
-			(uuid "54d905f2-ec73-46f3-b20a-977904a5c765")
+			(uuid "54d905f2-ec73-46f3-b20a-977904a5c767")
 		)
 		(pin "3"
-			(uuid "df2125c3-a49f-4102-b14a-74362620fc82")
+			(uuid "df2125c3-a49f-4102-b14a-74362620fc84")
 		)
 		(pin "14"
-			(uuid "bd064e6e-75c4-4f42-90a8-216317526a81")
+			(uuid "bd064e6e-75c4-4f42-90a8-216317526a83")
 		)
 		(pin "7"
-			(uuid "d2a4416b-d7b1-4176-b6b8-9ed7c795f06e")
+			(uuid "d2a4416b-d7b1-4176-b6b8-9ed7c795f071")
 		)
 		(pin "1"
-			(uuid "f0c913e6-8866-49e7-916e-f644436766fd")
+			(uuid "f0c913e6-8866-49e7-916e-f644436766ff")
 		)
 		(pin "11"
-			(uuid "910a6f58-3cfb-48cd-94b2-96a7f1483eb6")
+			(uuid "910a6f58-3cfb-48cd-94b2-96a7f1483eb9")
 		)
 		(pin "6"
-			(uuid "b83d8b28-2fe0-4310-b3e0-0a1a2ccd1202")
+			(uuid "b83d8b28-2fe0-4310-b3e0-0a1a2ccd1205")
 		)
 		(pin "4"
-			(uuid "a17da3d6-8ff2-4aca-85db-e39bd082a0a0")
+			(uuid "a17da3d6-8ff2-4aca-85db-e39bd082a0a3")
 		)
 		(pin "10"
-			(uuid "7007b95c-2186-4df2-b87a-5ec937b1eed7")
+			(uuid "7007b95c-2186-4df2-b87a-5ec937b1eed9")
 		)
 		(pin "2"
-			(uuid "449319ce-aa3b-4edc-a265-96e705de007d")
+			(uuid "449319ce-aa3b-4edc-a265-96e705de007f")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -33926,46 +33868,46 @@
 			)
 		)
 		(pin "1"
-			(uuid "4dfafaf0-717d-408e-b1bd-511f4dc5780d")
+			(uuid "4dfafaf0-717d-408e-b1bd-511f4dc5780e")
 		)
 		(pin "10"
-			(uuid "2645ec6a-d328-4bee-bccf-787b5dc67cfc")
+			(uuid "2645ec6a-d328-4bee-bccf-787b5dc67cfd")
 		)
 		(pin "2"
-			(uuid "022d912b-a9c4-4a9e-a741-7630a290453d")
+			(uuid "022d912b-a9c4-4a9e-a741-7630a290453e")
 		)
 		(pin "6"
-			(uuid "564289ee-e094-4f4e-a945-6dae56a26b32")
+			(uuid "564289ee-e094-4f4e-a945-6dae56a26b33")
 		)
 		(pin "5"
-			(uuid "4627c3e9-9401-440b-8d29-16b85e41f706")
+			(uuid "4627c3e9-9401-440b-8d29-16b85e41f707")
 		)
 		(pin "12"
-			(uuid "aa4baaa2-fd00-4145-80e0-d89ea0c486d7")
+			(uuid "aa4baaa2-fd00-4145-80e0-d89ea0c486d8")
 		)
 		(pin "8"
-			(uuid "9c185003-97d2-4077-8f95-fc1917d3969a")
+			(uuid "9c185003-97d2-4077-8f95-fc1917d3969b")
 		)
 		(pin "13"
-			(uuid "97f7738b-7081-4389-a5c3-49208e3fafae")
+			(uuid "97f7738b-7081-4389-a5c3-49208e3fafaf")
 		)
 		(pin "4"
-			(uuid "c39f2fe7-7cf4-456f-9f22-185f77bbbdfa")
+			(uuid "c39f2fe7-7cf4-456f-9f22-185f77bbbdfb")
 		)
 		(pin "11"
-			(uuid "c8730326-f1b0-49aa-915e-b9f2b1acfcf0")
+			(uuid "c8730326-f1b0-49aa-915e-b9f2b1acfcf1")
 		)
 		(pin "9"
-			(uuid "43a65bc1-fef4-4cf9-808a-8a6dfcfaedea")
+			(uuid "43a65bc1-fef4-4cf9-808a-8a6dfcfaedeb")
 		)
 		(pin "14"
-			(uuid "bfdce7d5-4a45-412c-8fe6-2e2da0f1d64a")
+			(uuid "bfdce7d5-4a45-412c-8fe6-2e2da0f1d64b")
 		)
 		(pin "3"
-			(uuid "2d6796ec-6e8e-4e11-864d-c70b02af56e1")
+			(uuid "2d6796ec-6e8e-4e11-864d-c70b02af56e2")
 		)
 		(pin "7"
-			(uuid "3ed163c1-453d-4e01-8fa3-ef3bd86b7e1e")
+			(uuid "3ed163c1-453d-4e01-8fa3-ef3bd86b7e1f")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -34051,7 +33993,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "ae26f828-003b-44c3-a6cd-f2144222c0e3")
+			(uuid "ae26f828-003b-44c3-a6cd-f2144222c0e4")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -34136,10 +34078,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "0f0c7fea-2f14-469d-8b23-ab26bbb12ca9")
+			(uuid "0f0c7fea-2f14-469d-8b23-ab26bbb12caa")
 		)
 		(pin "1"
-			(uuid "fe063c74-e302-4425-a95c-0d34ded3128e")
+			(uuid "fe063c74-e302-4425-a95c-0d34ded3128f")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -34401,7 +34343,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "64056e0a-aec9-4ef0-bfa6-5aa107212e08")
+			(uuid "64056e0a-aec9-4ef0-bfa6-5aa107212e0a")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -34663,7 +34605,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "39add765-81d8-40a5-982b-da7512cd302c")
+			(uuid "39add765-81d8-40a5-982b-da7512cd302e")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -35177,46 +35119,46 @@
 			)
 		)
 		(pin "8"
-			(uuid "82d80a4e-aea9-44b9-8c52-14d53bde8b39")
+			(uuid "82d80a4e-aea9-44b9-8c52-14d53bde8b3a")
 		)
 		(pin "12"
-			(uuid "3c779ea8-e1ba-446f-a1ec-9527af881370")
+			(uuid "3c779ea8-e1ba-446f-a1ec-9527af881371")
 		)
 		(pin "4"
-			(uuid "1db9445f-5c5f-451f-baec-5b14e07c9734")
+			(uuid "1db9445f-5c5f-451f-baec-5b14e07c9735")
 		)
 		(pin "10"
-			(uuid "464ebf64-ca55-468a-8323-e6852052fd0e")
+			(uuid "464ebf64-ca55-468a-8323-e6852052fd0f")
 		)
 		(pin "2"
-			(uuid "813f1849-7985-479c-a6e5-fad39e203b05")
+			(uuid "813f1849-7985-479c-a6e5-fad39e203b06")
 		)
 		(pin "5"
-			(uuid "5e4a56e2-ff03-4fe6-a228-99a5b815c9b3")
+			(uuid "5e4a56e2-ff03-4fe6-a228-99a5b815c9b4")
 		)
 		(pin "9"
-			(uuid "3cac4a3c-3280-401f-b2ff-4bad457bcd6d")
+			(uuid "3cac4a3c-3280-401f-b2ff-4bad457bcd6e")
 		)
 		(pin "7"
-			(uuid "2cd834a5-4f94-4913-a826-86b43119f09a")
+			(uuid "2cd834a5-4f94-4913-a826-86b43119f09b")
 		)
 		(pin "6"
-			(uuid "c439b4e3-e2c8-4968-9a42-ab4e8aa4f80a")
+			(uuid "c439b4e3-e2c8-4968-9a42-ab4e8aa4f80b")
 		)
 		(pin "1"
-			(uuid "1994a62a-aeaf-4061-9242-a5bc48475807")
+			(uuid "1994a62a-aeaf-4061-9242-a5bc48475808")
 		)
 		(pin "3"
-			(uuid "8203f0b9-9652-4f1e-8671-f0028bc806d6")
+			(uuid "8203f0b9-9652-4f1e-8671-f0028bc806d7")
 		)
 		(pin "14"
-			(uuid "2af89bab-7e7a-4d15-91eb-9b52728c4d8c")
+			(uuid "2af89bab-7e7a-4d15-91eb-9b52728c4d8d")
 		)
 		(pin "11"
-			(uuid "168a6822-c326-430a-993b-fe122546eab4")
+			(uuid "168a6822-c326-430a-993b-fe122546eab5")
 		)
 		(pin "13"
-			(uuid "885ba83a-9716-444e-b876-1d6c81815bae")
+			(uuid "885ba83a-9716-444e-b876-1d6c81815baf")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -35734,7 +35676,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "978a98ff-c810-4aac-9954-32e93fd05991")
+			(uuid "978a98ff-c810-4aac-9954-32e93fd05993")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -35906,46 +35848,46 @@
 			)
 		)
 		(pin "10"
-			(uuid "33c9a53d-e820-4340-a7f0-971b4299d010")
+			(uuid "33c9a53d-e820-4340-a7f0-971b4299d011")
 		)
 		(pin "14"
-			(uuid "236712b2-a283-47aa-b035-03402f9db7e1")
+			(uuid "236712b2-a283-47aa-b035-03402f9db7e2")
 		)
 		(pin "4"
-			(uuid "5114c350-1ac4-40e3-8a9f-f491283a4196")
+			(uuid "5114c350-1ac4-40e3-8a9f-f491283a4197")
 		)
 		(pin "6"
-			(uuid "f9fd2215-81a6-4dcc-bbf2-f7888ad69c4d")
+			(uuid "f9fd2215-81a6-4dcc-bbf2-f7888ad69c4e")
 		)
 		(pin "2"
-			(uuid "0c855cab-1843-4da4-9808-0a46babbf8d2")
+			(uuid "0c855cab-1843-4da4-9808-0a46babbf8d3")
 		)
 		(pin "12"
-			(uuid "868bebd2-b3ba-49fc-8d78-72543e5ab153")
+			(uuid "868bebd2-b3ba-49fc-8d78-72543e5ab154")
 		)
 		(pin "8"
-			(uuid "a827151d-e2fa-404b-bdf3-0a87763da450")
+			(uuid "a827151d-e2fa-404b-bdf3-0a87763da451")
 		)
 		(pin "11"
-			(uuid "c14fd299-3949-4df6-9750-6aa9ab8119e8")
+			(uuid "c14fd299-3949-4df6-9750-6aa9ab8119e9")
 		)
 		(pin "9"
-			(uuid "1bbcca2f-19a9-43f4-a8e3-136b3fde35b7")
+			(uuid "1bbcca2f-19a9-43f4-a8e3-136b3fde35b8")
 		)
 		(pin "13"
-			(uuid "6e6ae901-f1b2-4dea-b8b3-5208f78986e5")
+			(uuid "6e6ae901-f1b2-4dea-b8b3-5208f78986e6")
 		)
 		(pin "7"
-			(uuid "5b0fa790-c638-41f4-899c-5aed690b3197")
+			(uuid "5b0fa790-c638-41f4-899c-5aed690b3198")
 		)
 		(pin "5"
-			(uuid "770cee32-3a30-4b10-9297-7a92064dfc42")
+			(uuid "770cee32-3a30-4b10-9297-7a92064dfc43")
 		)
 		(pin "3"
-			(uuid "041882ad-a402-4bbd-ba5e-ddd69da71469")
+			(uuid "041882ad-a402-4bbd-ba5e-ddd69da7146a")
 		)
 		(pin "1"
-			(uuid "6100e58c-086f-4fa3-8282-779d3983e0f4")
+			(uuid "6100e58c-086f-4fa3-8282-779d3983e0f5")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -36030,7 +35972,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "adb747fe-12e0-4d44-8bd1-bf2be6dca3fb")
+			(uuid "adb747fe-12e0-4d44-8bd1-bf2be6dca3fd")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -36323,10 +36265,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "4cc87b15-01f8-41ef-b21e-692d35c4d2e1")
+			(uuid "4cc87b15-01f8-41ef-b21e-692d35c4d2e2")
 		)
 		(pin "1"
-			(uuid "dea66027-6d3e-4a69-9bf0-430d7fc8e571")
+			(uuid "dea66027-6d3e-4a69-9bf0-430d7fc8e572")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -36702,10 +36644,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "fd4b5e20-04a4-466b-9948-aea08b259113")
+			(uuid "fd4b5e20-04a4-466b-9948-aea08b259114")
 		)
 		(pin "1"
-			(uuid "eafb6e1a-9828-4268-a26d-59a90d125705")
+			(uuid "eafb6e1a-9828-4268-a26d-59a90d125706")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -36791,7 +36733,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "5bc15c49-f20d-4513-95bd-384267cd3d82")
+			(uuid "5bc15c49-f20d-4513-95bd-384267cd3d83")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -36964,7 +36906,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "e967accc-431b-4f80-8b9d-402f6afbe914")
+			(uuid "e967accc-431b-4f80-8b9d-402f6afbe915")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -37047,10 +36989,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "852e3233-198d-48ac-9098-4317e5a45dc0")
+			(uuid "852e3233-198d-48ac-9098-4317e5a45dc2")
 		)
 		(pin "1"
-			(uuid "9d61b5bf-4e5c-45ae-9317-c9c0e90eac05")
+			(uuid "9d61b5bf-4e5c-45ae-9317-c9c0e90eac07")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -37568,10 +37510,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "8936dea4-433f-4f6a-bd9b-d98b15dfd662")
+			(uuid "8936dea4-433f-4f6a-bd9b-d98b15dfd663")
 		)
 		(pin "1"
-			(uuid "59e18649-6d8a-4221-95a8-47d1aff68e2c")
+			(uuid "59e18649-6d8a-4221-95a8-47d1aff68e2d")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -37801,116 +37743,6 @@
 			(project "Input_Phono_Line"
 				(path "/cfde456e-75a2-4dbc-bc4d-2dbf1bf2312a"
 					(reference "C9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D")
-		(at 229.87 214.63 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5cef0891-ccd3-4431-913b-14d8e0aeeb1d")
-		(property "Reference" "D106"
-			(at 232.41 213.3599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "D"
-			(at 232.41 215.8999 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_0805_2012Metric"
-			(at 229.87 214.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 229.87 214.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diode"
-			(at 229.87 214.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 229.87 214.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 229.87 214.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "6ab3e8db-4830-451a-b272-57e4b551434f")
-		)
-		(pin "1"
-			(uuid "b991c6ba-77d3-4754-ae91-5c22202eefc1")
-		)
-		(instances
-			(project "Pre_Amp"
-				(path "/81a92cd6-862a-4567-ad33-f8a3bc120591"
-					(reference "D106")
-					(unit 1)
-				)
-			)
-			(project "Input_Phono_Line"
-				(path "/cfde456e-75a2-4dbc-bc4d-2dbf1bf2312a"
-					(reference "D6")
 					(unit 1)
 				)
 			)
@@ -38154,10 +37986,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "976ce6ad-bf81-4f90-b9ef-ac364a00923b")
+			(uuid "976ce6ad-bf81-4f90-b9ef-ac364a00923c")
 		)
 		(pin "1"
-			(uuid "d00f445d-9f42-4549-8e1a-1ac808cc6d66")
+			(uuid "d00f445d-9f42-4549-8e1a-1ac808cc6d67")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -38242,7 +38074,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "e6e52ebf-68f7-46f3-a3dc-10eb4c703565")
+			(uuid "e6e52ebf-68f7-46f3-a3dc-10eb4c703566")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -38325,10 +38157,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "7997752c-c810-4c90-95c5-ff47c2aa8363")
+			(uuid "7997752c-c810-4c90-95c5-ff47c2aa8365")
 		)
 		(pin "1"
-			(uuid "a95621de-2313-4b3c-872e-726bac3bbd3b")
+			(uuid "a95621de-2313-4b3c-872e-726bac3bbd3d")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -38687,8 +38519,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D")
-		(at 218.44 214.63 90)
+		(lib_id "Device:C_Small")
+		(at 224.79 207.01 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -38697,31 +38529,29 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "5fe0483b-f23a-44ed-8315-d14ed97d7b4e")
-		(property "Reference" "D105"
-			(at 220.98 213.3599 90)
+		(uuid "600e9900-25b9-441e-ade5-d9e09d62fe49")
+		(property "Reference" "Z235"
+			(at 224.79 200.66 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "D"
-			(at 220.98 215.8999 90)
+		(property "Value" "10n"
+			(at 224.79 203.2 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_0805_2012Metric"
-			(at 218.44 214.63 0)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 224.79 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38732,7 +38562,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 218.44 214.63 0)
+			(at 224.79 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38742,30 +38572,8 @@
 				)
 			)
 		)
-		(property "Description" "Diode"
-			(at 218.44 214.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 218.44 214.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 218.44 214.63 0)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 214.63 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38776,21 +38584,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "c4cbc672-b291-4eef-82aa-c370d76b4e8a")
+			(uuid "9b62052b-d131-440e-9e45-873ee86356b5")
 		)
 		(pin "1"
-			(uuid "56fcc003-8d1b-4a00-bd15-e158f93269f4")
+			(uuid "d8e46d95-b41e-4375-89c9-5c7893c1f210")
 		)
 		(instances
 			(project "Pre_Amp"
 				(path "/81a92cd6-862a-4567-ad33-f8a3bc120591"
-					(reference "D105")
-					(unit 1)
-				)
-			)
-			(project "Input_Phono_Line"
-				(path "/cfde456e-75a2-4dbc-bc4d-2dbf1bf2312a"
-					(reference "D5")
+					(reference "Z235")
 					(unit 1)
 				)
 			)
@@ -38864,10 +38666,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "7873f80d-dd49-4105-841d-74e4a74763db")
+			(uuid "7873f80d-dd49-4105-841d-74e4a74763dc")
 		)
 		(pin "2"
-			(uuid "994c3762-04cb-4746-9b4c-2eb978749d34")
+			(uuid "994c3762-04cb-4746-9b4c-2eb978749d35")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -39127,7 +38929,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "d26dd4b1-f496-4305-b2ae-513703ead914")
+			(uuid "d26dd4b1-f496-4305-b2ae-513703ead915")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -39210,10 +39012,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "08b66062-e86f-41de-b195-4196625a0063")
+			(uuid "08b66062-e86f-41de-b195-4196625a0065")
 		)
 		(pin "2"
-			(uuid "15eb5643-c738-4a2b-9f45-dcd16e9167ca")
+			(uuid "15eb5643-c738-4a2b-9f45-dcd16e9167cc")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -39298,10 +39100,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "13ec4fa8-933f-446b-b8ea-a5a414cdea1b")
+			(uuid "13ec4fa8-933f-446b-b8ea-a5a414cdea1d")
 		)
 		(pin "1"
-			(uuid "3455d10b-cacb-455c-aa1c-54a28920cb50")
+			(uuid "3455d10b-cacb-455c-aa1c-54a28920cb52")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -39384,10 +39186,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "f2dcb0cf-1d17-4841-b740-e1dba32f460c")
+			(uuid "f2dcb0cf-1d17-4841-b740-e1dba32f460e")
 		)
 		(pin "1"
-			(uuid "5ba5f8a7-dfe8-43ac-bc11-0c49cd31cfc0")
+			(uuid "5ba5f8a7-dfe8-43ac-bc11-0c49cd31cfc2")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -39470,10 +39272,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "adde4ddf-d725-404f-a15d-2c516b48b619")
+			(uuid "adde4ddf-d725-404f-a15d-2c516b48b61a")
 		)
 		(pin "1"
-			(uuid "c8405e61-534c-4062-823b-457be23fc3cd")
+			(uuid "c8405e61-534c-4062-823b-457be23fc3ce")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -39764,10 +39566,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "79b97e86-2cf8-4948-bf48-0c06e9e2529a")
+			(uuid "79b97e86-2cf8-4948-bf48-0c06e9e2529b")
 		)
 		(pin "1"
-			(uuid "ee125473-fee1-48c9-ad24-16360a300418")
+			(uuid "ee125473-fee1-48c9-ad24-16360a300419")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -39850,10 +39652,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "adde4ddf-d725-404f-a15d-2c516b48b619")
+			(uuid "adde4ddf-d725-404f-a15d-2c516b48b61b")
 		)
 		(pin "1"
-			(uuid "c8405e61-534c-4062-823b-457be23fc3cd")
+			(uuid "c8405e61-534c-4062-823b-457be23fc3cf")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -40026,7 +39828,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "abb4dad9-f904-4563-b62a-403647f61a56")
+			(uuid "abb4dad9-f904-4563-b62a-403647f61a57")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -40284,10 +40086,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "176e584d-578c-438b-b1f9-5d1d44051d0d")
+			(uuid "176e584d-578c-438b-b1f9-5d1d44051d0e")
 		)
 		(pin "2"
-			(uuid "a6688374-6c68-45be-9171-59a7986aeb21")
+			(uuid "a6688374-6c68-45be-9171-59a7986aeb22")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -40371,7 +40173,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "f1491b89-4efd-42d6-b53a-9320d4b6f138")
+			(uuid "f1491b89-4efd-42d6-b53a-9320d4b6f139")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -40541,7 +40343,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "93b1d47f-cadf-41e0-b0ae-fe676390c085")
+			(uuid "93b1d47f-cadf-41e0-b0ae-fe676390c086")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -41223,10 +41025,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "4e7b68ea-478e-4cb5-9ae3-0b857cbb276c")
+			(uuid "4e7b68ea-478e-4cb5-9ae3-0b857cbb276d")
 		)
 		(pin "1"
-			(uuid "f87f13cd-ffca-44ee-8554-577a50a25684")
+			(uuid "f87f13cd-ffca-44ee-8554-577a50a25685")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -41398,10 +41200,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "e95956ad-7919-4531-bf15-0dd2f37551e5")
+			(uuid "e95956ad-7919-4531-bf15-0dd2f37551e6")
 		)
 		(pin "1"
-			(uuid "e2d5c51f-2e42-4a6f-ab3a-c26563937a5d")
+			(uuid "e2d5c51f-2e42-4a6f-ab3a-c26563937a5e")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -41693,10 +41495,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "27ccdc00-ed96-4d03-88b6-73846337616c")
+			(uuid "27ccdc00-ed96-4d03-88b6-73846337616d")
 		)
 		(pin "1"
-			(uuid "2d07e54f-4758-4a3f-bcf1-d51a08de1b7c")
+			(uuid "2d07e54f-4758-4a3f-bcf1-d51a08de1b7d")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -41863,46 +41665,46 @@
 			)
 		)
 		(pin "1"
-			(uuid "c98bfa0f-50b2-428a-900b-bdd792c9cd44")
+			(uuid "c98bfa0f-50b2-428a-900b-bdd792c9cd45")
 		)
 		(pin "2"
-			(uuid "2a6164ec-e347-4fdc-aef7-0b51b9643f2a")
+			(uuid "2a6164ec-e347-4fdc-aef7-0b51b9643f2b")
 		)
 		(pin "8"
-			(uuid "f8c1fab4-ce30-41e8-afeb-a24d91f9b025")
+			(uuid "f8c1fab4-ce30-41e8-afeb-a24d91f9b026")
 		)
 		(pin "4"
-			(uuid "de82f024-617d-45e3-8cb4-3bd5767bb756")
+			(uuid "de82f024-617d-45e3-8cb4-3bd5767bb757")
 		)
 		(pin "11"
-			(uuid "65423712-416c-40e1-8922-2e7cbfb32d56")
+			(uuid "65423712-416c-40e1-8922-2e7cbfb32d57")
 		)
 		(pin "3"
-			(uuid "b4b5c106-b7b5-4310-8476-0be156ed01e6")
+			(uuid "b4b5c106-b7b5-4310-8476-0be156ed01e7")
 		)
 		(pin "14"
-			(uuid "13d05549-3b0f-47ba-bd23-c76f5ffc9a36")
+			(uuid "13d05549-3b0f-47ba-bd23-c76f5ffc9a37")
 		)
 		(pin "5"
-			(uuid "a2d76168-abd1-4cd8-86b4-9a1b6f3bf8ed")
+			(uuid "a2d76168-abd1-4cd8-86b4-9a1b6f3bf8ee")
 		)
 		(pin "6"
-			(uuid "e948971b-aa86-456c-9e91-e704755a255b")
+			(uuid "e948971b-aa86-456c-9e91-e704755a255c")
 		)
 		(pin "7"
-			(uuid "0fefa10a-3503-4315-98b8-3a97093d6c66")
+			(uuid "0fefa10a-3503-4315-98b8-3a97093d6c67")
 		)
 		(pin "9"
-			(uuid "911b3a01-01f4-404c-98f5-d8fef94f27bd")
+			(uuid "911b3a01-01f4-404c-98f5-d8fef94f27be")
 		)
 		(pin "10"
-			(uuid "396b952e-73b3-4b18-b9cd-313651cb9af0")
+			(uuid "396b952e-73b3-4b18-b9cd-313651cb9af1")
 		)
 		(pin "13"
-			(uuid "f627efef-e5f3-4516-b91f-6240e6337bb1")
+			(uuid "f627efef-e5f3-4516-b91f-6240e6337bb2")
 		)
 		(pin "12"
-			(uuid "dfe235de-f974-4445-8df8-22ffd429ecd6")
+			(uuid "dfe235de-f974-4445-8df8-22ffd429ecd7")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -42074,46 +41876,46 @@
 			)
 		)
 		(pin "5"
-			(uuid "bc5d13e4-78c6-459d-970e-bd271ccd023e")
+			(uuid "bc5d13e4-78c6-459d-970e-bd271ccd023f")
 		)
 		(pin "7"
-			(uuid "725f5010-31d6-434f-baa5-a4059d7f3b0d")
+			(uuid "725f5010-31d6-434f-baa5-a4059d7f3b0e")
 		)
 		(pin "6"
-			(uuid "b2a008ee-e2e6-459a-90c7-1b4520517e0c")
+			(uuid "b2a008ee-e2e6-459a-90c7-1b4520517e0d")
 		)
 		(pin "1"
-			(uuid "4f4a92f0-2875-4123-b407-4ca2c143c738")
+			(uuid "4f4a92f0-2875-4123-b407-4ca2c143c739")
 		)
 		(pin "2"
-			(uuid "a25fe156-c12e-4a8a-af34-2975e4ce8f1f")
+			(uuid "a25fe156-c12e-4a8a-af34-2975e4ce8f20")
 		)
 		(pin "14"
-			(uuid "72c49d52-f788-4e26-9b88-77c63f32a0fc")
+			(uuid "72c49d52-f788-4e26-9b88-77c63f32a0fd")
 		)
 		(pin "3"
-			(uuid "495fdc6e-8a0c-4c32-9a28-be21800511ce")
+			(uuid "495fdc6e-8a0c-4c32-9a28-be21800511cf")
 		)
 		(pin "4"
-			(uuid "a0d1c01d-2041-442a-a3bf-353490b8cb4c")
+			(uuid "a0d1c01d-2041-442a-a3bf-353490b8cb4d")
 		)
 		(pin "8"
-			(uuid "d34ed7a5-3060-4aa6-8fc1-b0533a59bad6")
+			(uuid "d34ed7a5-3060-4aa6-8fc1-b0533a59bad7")
 		)
 		(pin "9"
-			(uuid "12058b87-6cf9-4e2b-9a43-d16d6f841655")
+			(uuid "12058b87-6cf9-4e2b-9a43-d16d6f841656")
 		)
 		(pin "13"
-			(uuid "03893112-40fe-4a6f-862d-2ae4f8816b28")
+			(uuid "03893112-40fe-4a6f-862d-2ae4f8816b29")
 		)
 		(pin "11"
-			(uuid "39e5692e-c31c-41cf-8773-ed44c1133989")
+			(uuid "39e5692e-c31c-41cf-8773-ed44c113398a")
 		)
 		(pin "12"
-			(uuid "c50fde23-5032-4642-8c1b-7f59472b44b6")
+			(uuid "c50fde23-5032-4642-8c1b-7f59472b44b7")
 		)
 		(pin "10"
-			(uuid "c364856a-3498-477b-82ba-d5adc61e0117")
+			(uuid "c364856a-3498-477b-82ba-d5adc61e0118")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -42371,10 +42173,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "e5a1285e-f504-485c-a42e-782da0613104")
+			(uuid "e5a1285e-f504-485c-a42e-782da0613105")
 		)
 		(pin "1"
-			(uuid "2fa549ec-5540-4719-8613-c902f3c9638a")
+			(uuid "2fa549ec-5540-4719-8613-c902f3c9638b")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -42458,46 +42260,46 @@
 			)
 		)
 		(pin "5"
-			(uuid "bc5d13e4-78c6-459d-970e-bd271ccd023e")
+			(uuid "bc5d13e4-78c6-459d-970e-bd271ccd0240")
 		)
 		(pin "7"
-			(uuid "725f5010-31d6-434f-baa5-a4059d7f3b0d")
+			(uuid "725f5010-31d6-434f-baa5-a4059d7f3b0f")
 		)
 		(pin "6"
-			(uuid "b2a008ee-e2e6-459a-90c7-1b4520517e0c")
+			(uuid "b2a008ee-e2e6-459a-90c7-1b4520517e0e")
 		)
 		(pin "1"
-			(uuid "4f4a92f0-2875-4123-b407-4ca2c143c738")
+			(uuid "4f4a92f0-2875-4123-b407-4ca2c143c73a")
 		)
 		(pin "2"
-			(uuid "a25fe156-c12e-4a8a-af34-2975e4ce8f1f")
+			(uuid "a25fe156-c12e-4a8a-af34-2975e4ce8f21")
 		)
 		(pin "14"
-			(uuid "72c49d52-f788-4e26-9b88-77c63f32a0fc")
+			(uuid "72c49d52-f788-4e26-9b88-77c63f32a0fe")
 		)
 		(pin "3"
-			(uuid "495fdc6e-8a0c-4c32-9a28-be21800511ce")
+			(uuid "495fdc6e-8a0c-4c32-9a28-be21800511d0")
 		)
 		(pin "4"
-			(uuid "a0d1c01d-2041-442a-a3bf-353490b8cb4c")
+			(uuid "a0d1c01d-2041-442a-a3bf-353490b8cb4e")
 		)
 		(pin "8"
-			(uuid "d34ed7a5-3060-4aa6-8fc1-b0533a59bad6")
+			(uuid "d34ed7a5-3060-4aa6-8fc1-b0533a59bad8")
 		)
 		(pin "9"
-			(uuid "12058b87-6cf9-4e2b-9a43-d16d6f841655")
+			(uuid "12058b87-6cf9-4e2b-9a43-d16d6f841657")
 		)
 		(pin "13"
-			(uuid "03893112-40fe-4a6f-862d-2ae4f8816b28")
+			(uuid "03893112-40fe-4a6f-862d-2ae4f8816b2a")
 		)
 		(pin "11"
-			(uuid "39e5692e-c31c-41cf-8773-ed44c1133989")
+			(uuid "39e5692e-c31c-41cf-8773-ed44c113398b")
 		)
 		(pin "12"
-			(uuid "c50fde23-5032-4642-8c1b-7f59472b44b6")
+			(uuid "c50fde23-5032-4642-8c1b-7f59472b44b8")
 		)
 		(pin "10"
-			(uuid "c364856a-3498-477b-82ba-d5adc61e0117")
+			(uuid "c364856a-3498-477b-82ba-d5adc61e0119")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -42582,7 +42384,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "b511152d-dc14-4eaa-ae28-4ef2806737c5")
+			(uuid "b511152d-dc14-4eaa-ae28-4ef2806737c6")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -42667,7 +42469,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "9a4a1137-2f4d-4489-9423-ca4dad1276cc")
+			(uuid "9a4a1137-2f4d-4489-9423-ca4dad1276ce")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -42752,10 +42554,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "3c59d410-dbb1-4545-bf86-639b42f02cc8")
+			(uuid "3c59d410-dbb1-4545-bf86-639b42f02cca")
 		)
 		(pin "1"
-			(uuid "9c44e566-0359-4cf5-bfdb-0ff05f48e7a8")
+			(uuid "9c44e566-0359-4cf5-bfdb-0ff05f48e7aa")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -42838,10 +42640,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "e5a1285e-f504-485c-a42e-782da0613104")
+			(uuid "e5a1285e-f504-485c-a42e-782da0613106")
 		)
 		(pin "1"
-			(uuid "2fa549ec-5540-4719-8613-c902f3c9638a")
+			(uuid "2fa549ec-5540-4719-8613-c902f3c9638c")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -43014,10 +42816,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "d8f89e09-6755-4512-a859-1f0a0253e657")
+			(uuid "d8f89e09-6755-4512-a859-1f0a0253e658")
 		)
 		(pin "2"
-			(uuid "f2a273d5-fcc9-42e9-bd60-5f8eb5bca894")
+			(uuid "f2a273d5-fcc9-42e9-bd60-5f8eb5bca895")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -43184,7 +42986,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "72d01125-2a91-4083-b446-ca51f80f1d1c")
+			(uuid "72d01125-2a91-4083-b446-ca51f80f1d1d")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -43439,7 +43241,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "2c5ac15b-3e27-4d35-9916-72f4ce430bc7")
+			(uuid "2c5ac15b-3e27-4d35-9916-72f4ce430bc9")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -43522,10 +43324,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "fd4b5e20-04a4-466b-9948-aea08b259113")
+			(uuid "fd4b5e20-04a4-466b-9948-aea08b259115")
 		)
 		(pin "1"
-			(uuid "eafb6e1a-9828-4268-a26d-59a90d125705")
+			(uuid "eafb6e1a-9828-4268-a26d-59a90d125707")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -43693,46 +43495,46 @@
 			)
 		)
 		(pin "8"
-			(uuid "0a57dbce-4559-4b83-86c6-a5d51655a4c5")
+			(uuid "0a57dbce-4559-4b83-86c6-a5d51655a4c7")
 		)
 		(pin "7"
-			(uuid "58c11c10-ac92-4759-9be9-c4051fa03523")
+			(uuid "58c11c10-ac92-4759-9be9-c4051fa03525")
 		)
 		(pin "10"
-			(uuid "df221ba6-5299-4faa-b9a0-b5af93d3153b")
+			(uuid "df221ba6-5299-4faa-b9a0-b5af93d3153d")
 		)
 		(pin "6"
-			(uuid "79310d3f-40e8-4f55-9907-e8d01e31405b")
+			(uuid "79310d3f-40e8-4f55-9907-e8d01e31405d")
 		)
 		(pin "1"
-			(uuid "2d90ff89-478b-4e6a-8960-4439c0a09b73")
+			(uuid "2d90ff89-478b-4e6a-8960-4439c0a09b75")
 		)
 		(pin "13"
-			(uuid "b1e7159b-c193-40c6-b9b0-4cf3052e87eb")
+			(uuid "b1e7159b-c193-40c6-b9b0-4cf3052e87ed")
 		)
 		(pin "14"
-			(uuid "100240e3-b602-493c-9e2b-4980803c7446")
+			(uuid "100240e3-b602-493c-9e2b-4980803c7448")
 		)
 		(pin "9"
-			(uuid "d2a4416b-d7b1-4176-b6b8-9ed7c795f065")
+			(uuid "d2a4416b-d7b1-4176-b6b8-9ed7c795f067")
 		)
 		(pin "5"
-			(uuid "7228bbbc-efa9-4c4d-a896-36404d78f385")
+			(uuid "7228bbbc-efa9-4c4d-a896-36404d78f387")
 		)
 		(pin "11"
-			(uuid "910a6f58-3cfb-48cd-94b2-96a7f1483eae")
+			(uuid "910a6f58-3cfb-48cd-94b2-96a7f1483eb0")
 		)
 		(pin "2"
-			(uuid "b83d8b28-2fe0-4310-b3e0-0a1a2ccd11fa")
+			(uuid "b83d8b28-2fe0-4310-b3e0-0a1a2ccd11fc")
 		)
 		(pin "4"
-			(uuid "a17da3d6-8ff2-4aca-85db-e39bd082a098")
+			(uuid "a17da3d6-8ff2-4aca-85db-e39bd082a09a")
 		)
 		(pin "3"
-			(uuid "1ec00707-0906-4484-9774-cc379319bda4")
+			(uuid "1ec00707-0906-4484-9774-cc379319bda6")
 		)
 		(pin "12"
-			(uuid "ad6f2dce-0dd1-4819-bd09-6f007b97be1b")
+			(uuid "ad6f2dce-0dd1-4819-bd09-6f007b97be1d")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -43940,7 +43742,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "2c5ac15b-3e27-4d35-9916-72f4ce430bc7")
+			(uuid "2c5ac15b-3e27-4d35-9916-72f4ce430bca")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -44025,10 +43827,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "79b97e86-2cf8-4948-bf48-0c06e9e2529a")
+			(uuid "79b97e86-2cf8-4948-bf48-0c06e9e2529c")
 		)
 		(pin "1"
-			(uuid "ee125473-fee1-48c9-ad24-16360a300418")
+			(uuid "ee125473-fee1-48c9-ad24-16360a30041a")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -44278,10 +44080,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "8e098258-5613-483d-a1a7-126c6f5fb7cc")
+			(uuid "8e098258-5613-483d-a1a7-126c6f5fb7cd")
 		)
 		(pin "1"
-			(uuid "df503536-b25f-4b19-a280-3eb17463edf8")
+			(uuid "df503536-b25f-4b19-a280-3eb17463edf9")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -44454,10 +44256,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "b91553de-5be3-455a-a4d2-d6f69d7ab725")
+			(uuid "b91553de-5be3-455a-a4d2-d6f69d7ab726")
 		)
 		(pin "1"
-			(uuid "eedb6aea-2862-4d52-930b-b4b4b03cc41b")
+			(uuid "eedb6aea-2862-4d52-930b-b4b4b03cc41c")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -44711,7 +44513,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "1378724a-3ad2-4687-a3a0-936ab12d3a0a")
+			(uuid "1378724a-3ad2-4687-a3a0-936ab12d3a0b")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -44968,10 +44770,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "e4827f3e-ba49-4f82-af9b-409466f12562")
+			(uuid "e4827f3e-ba49-4f82-af9b-409466f12564")
 		)
 		(pin "1"
-			(uuid "abd0bd6a-dfa1-4ef9-acf0-bc02ef6e4fef")
+			(uuid "abd0bd6a-dfa1-4ef9-acf0-bc02ef6e4ff1")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -45057,7 +44859,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "6827c1d4-1a1d-427a-aa97-dc69a54f04a8")
+			(uuid "6827c1d4-1a1d-427a-aa97-dc69a54f04a9")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -45140,10 +44942,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "183270b7-f2f7-4019-85e8-ff89933c00b2")
+			(uuid "183270b7-f2f7-4019-85e8-ff89933c00b3")
 		)
 		(pin "1"
-			(uuid "f27c0707-c938-4e4e-95c6-c37cfc721459")
+			(uuid "f27c0707-c938-4e4e-95c6-c37cfc72145a")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -45315,10 +45117,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "d39dcc81-b304-4af1-9619-74b267858552")
+			(uuid "d39dcc81-b304-4af1-9619-74b267858553")
 		)
 		(pin "1"
-			(uuid "8c9a0781-0eb3-4ab5-a2e7-5510c6f6339a")
+			(uuid "8c9a0781-0eb3-4ab5-a2e7-5510c6f6339b")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -45401,46 +45203,46 @@
 			)
 		)
 		(pin "1"
-			(uuid "c98bfa0f-50b2-428a-900b-bdd792c9cd43")
+			(uuid "c98bfa0f-50b2-428a-900b-bdd792c9cd46")
 		)
 		(pin "2"
-			(uuid "2a6164ec-e347-4fdc-aef7-0b51b9643f29")
+			(uuid "2a6164ec-e347-4fdc-aef7-0b51b9643f2c")
 		)
 		(pin "8"
-			(uuid "f8c1fab4-ce30-41e8-afeb-a24d91f9b024")
+			(uuid "f8c1fab4-ce30-41e8-afeb-a24d91f9b027")
 		)
 		(pin "4"
-			(uuid "b6342c75-885a-409e-bb69-f5673b4ec158")
+			(uuid "b6342c75-885a-409e-bb69-f5673b4ec159")
 		)
 		(pin "11"
-			(uuid "a11a8172-7081-442b-aae6-63d14a9bad1a")
+			(uuid "a11a8172-7081-442b-aae6-63d14a9bad1b")
 		)
 		(pin "3"
-			(uuid "b4b5c106-b7b5-4310-8476-0be156ed01e5")
+			(uuid "b4b5c106-b7b5-4310-8476-0be156ed01e8")
 		)
 		(pin "14"
-			(uuid "13d05549-3b0f-47ba-bd23-c76f5ffc9a35")
+			(uuid "13d05549-3b0f-47ba-bd23-c76f5ffc9a38")
 		)
 		(pin "5"
-			(uuid "a2d76168-abd1-4cd8-86b4-9a1b6f3bf8ec")
+			(uuid "a2d76168-abd1-4cd8-86b4-9a1b6f3bf8ef")
 		)
 		(pin "6"
-			(uuid "e948971b-aa86-456c-9e91-e704755a255a")
+			(uuid "e948971b-aa86-456c-9e91-e704755a255d")
 		)
 		(pin "7"
-			(uuid "0fefa10a-3503-4315-98b8-3a97093d6c65")
+			(uuid "0fefa10a-3503-4315-98b8-3a97093d6c68")
 		)
 		(pin "9"
-			(uuid "911b3a01-01f4-404c-98f5-d8fef94f27bc")
+			(uuid "911b3a01-01f4-404c-98f5-d8fef94f27bf")
 		)
 		(pin "10"
-			(uuid "396b952e-73b3-4b18-b9cd-313651cb9aef")
+			(uuid "396b952e-73b3-4b18-b9cd-313651cb9af2")
 		)
 		(pin "13"
-			(uuid "f627efef-e5f3-4516-b91f-6240e6337bb0")
+			(uuid "f627efef-e5f3-4516-b91f-6240e6337bb3")
 		)
 		(pin "12"
-			(uuid "dfe235de-f974-4445-8df8-22ffd429ecd5")
+			(uuid "dfe235de-f974-4445-8df8-22ffd429ecd8")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -45526,7 +45328,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "5bc15c49-f20d-4513-95bd-384267cd3d82")
+			(uuid "5bc15c49-f20d-4513-95bd-384267cd3d84")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -45611,7 +45413,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "abb4dad9-f904-4563-b62a-403647f61a56")
+			(uuid "abb4dad9-f904-4563-b62a-403647f61a58")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -45623,6 +45425,88 @@
 			(project "Pre_Amp"
 				(path "/81a92cd6-862a-4567-ad33-f8a3bc120591"
 					(reference "#PWR0210")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 229.87 265.43 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "82212b7d-63c4-44a4-8d58-04a433a08218")
+		(property "Reference" "D108"
+			(at 232.41 265.4299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" ""
+			(at 226.06 265.43 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 231.648 265.43 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 229.87 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 229.87 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "de8bb286-dde4-411a-ba84-5fa9ad6fbd06")
+		)
+		(pin "1"
+			(uuid "a0ca2c18-ba9b-4d8e-bc1d-a9fb5ae5949d")
+		)
+		(instances
+			(project "Pre_Amp"
+				(path "/81a92cd6-862a-4567-ad33-f8a3bc120591"
+					(reference "D108")
 					(unit 1)
 				)
 			)
@@ -45698,46 +45582,46 @@
 			)
 		)
 		(pin "8"
-			(uuid "290f3ffe-a34a-49a2-9f27-d823fc6136a3")
+			(uuid "290f3ffe-a34a-49a2-9f27-d823fc6136a5")
 		)
 		(pin "9"
-			(uuid "715b8116-57d3-4b46-9d96-974da173d33d")
+			(uuid "715b8116-57d3-4b46-9d96-974da173d33f")
 		)
 		(pin "6"
-			(uuid "1c5a0b06-c752-4434-bb6f-ff680de79124")
+			(uuid "1c5a0b06-c752-4434-bb6f-ff680de79126")
 		)
 		(pin "11"
-			(uuid "6167329d-0bca-4fad-af04-2102c7745282")
+			(uuid "6167329d-0bca-4fad-af04-2102c7745284")
 		)
 		(pin "4"
-			(uuid "74288238-b02c-4c8a-8ebd-61c06d26229e")
+			(uuid "74288238-b02c-4c8a-8ebd-61c06d26229f")
 		)
 		(pin "2"
-			(uuid "1ab5ed26-cac6-452b-9e52-0c810d91fa8a")
+			(uuid "1ab5ed26-cac6-452b-9e52-0c810d91fa8b")
 		)
 		(pin "3"
-			(uuid "a014247d-068c-4a6f-9dcb-57e9d698effe")
+			(uuid "a014247d-068c-4a6f-9dcb-57e9d698f000")
 		)
 		(pin "1"
-			(uuid "a1dfa03b-d537-4770-af21-e4b967437249")
+			(uuid "a1dfa03b-d537-4770-af21-e4b96743724a")
 		)
 		(pin "10"
-			(uuid "f76e5e8a-fb83-4913-8fb0-9ffc6e796756")
+			(uuid "f76e5e8a-fb83-4913-8fb0-9ffc6e796758")
 		)
 		(pin "7"
-			(uuid "2be5dcf0-5620-43ec-8845-d531043d64d7")
+			(uuid "2be5dcf0-5620-43ec-8845-d531043d64d9")
 		)
 		(pin "5"
-			(uuid "f677c7a0-e080-4227-9ecb-e8fbe28f97a6")
+			(uuid "f677c7a0-e080-4227-9ecb-e8fbe28f97a7")
 		)
 		(pin "12"
-			(uuid "ea88fa22-53df-49b0-a14a-4d7bc584ef72")
+			(uuid "ea88fa22-53df-49b0-a14a-4d7bc584ef73")
 		)
 		(pin "13"
-			(uuid "bb1dda6e-5d88-4894-a6d8-91b51a731cc4")
+			(uuid "bb1dda6e-5d88-4894-a6d8-91b51a731cc5")
 		)
 		(pin "14"
-			(uuid "25224196-4696-417b-81f2-52bf22507536")
+			(uuid "25224196-4696-417b-81f2-52bf22507537")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -45820,10 +45704,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "5c2a3749-1bef-4abe-ba26-837e2830c1ef")
+			(uuid "5c2a3749-1bef-4abe-ba26-837e2830c1f1")
 		)
 		(pin "1"
-			(uuid "f42e43d0-d450-477e-b14a-8d4d721e3cc3")
+			(uuid "f42e43d0-d450-477e-b14a-8d4d721e3cc5")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -45993,10 +45877,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "a21060bd-4dd2-4c9c-93ed-f916341f02ff")
+			(uuid "a21060bd-4dd2-4c9c-93ed-f916341f0300")
 		)
 		(pin "1"
-			(uuid "147e9a78-5e7a-439a-a0ce-ab511e160d67")
+			(uuid "147e9a78-5e7a-439a-a0ce-ab511e160d68")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -46079,10 +45963,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "27ccdc00-ed96-4d03-88b6-73846337616c")
+			(uuid "27ccdc00-ed96-4d03-88b6-73846337616e")
 		)
 		(pin "1"
-			(uuid "2d07e54f-4758-4a3f-bcf1-d51a08de1b7c")
+			(uuid "2d07e54f-4758-4a3f-bcf1-d51a08de1b7e")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -46334,10 +46218,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "efd063e8-bb3d-4e64-99bd-768e04db7dfa")
+			(uuid "efd063e8-bb3d-4e64-99bd-768e04db7dfb")
 		)
 		(pin "1"
-			(uuid "588f7cc2-6479-43d0-afcc-a2cd168e0c84")
+			(uuid "588f7cc2-6479-43d0-afcc-a2cd168e0c85")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -46544,10 +46428,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "13ec4fa8-933f-446b-b8ea-a5a414cdea1b")
+			(uuid "13ec4fa8-933f-446b-b8ea-a5a414cdea1e")
 		)
 		(pin "1"
-			(uuid "3455d10b-cacb-455c-aa1c-54a28920cb50")
+			(uuid "3455d10b-cacb-455c-aa1c-54a28920cb53")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -46715,10 +46599,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "4cc87b15-01f8-41ef-b21e-692d35c4d2e1")
+			(uuid "4cc87b15-01f8-41ef-b21e-692d35c4d2e3")
 		)
 		(pin "1"
-			(uuid "dea66027-6d3e-4a69-9bf0-430d7fc8e571")
+			(uuid "dea66027-6d3e-4a69-9bf0-430d7fc8e573")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -47097,10 +46981,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "b91553de-5be3-455a-a4d2-d6f69d7ab725")
+			(uuid "b91553de-5be3-455a-a4d2-d6f69d7ab727")
 		)
 		(pin "1"
-			(uuid "eedb6aea-2862-4d52-930b-b4b4b03cc41b")
+			(uuid "eedb6aea-2862-4d52-930b-b4b4b03cc41d")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -47184,7 +47068,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "2fbbf5be-929a-41a5-a17b-6f191f5d38a9")
+			(uuid "2fbbf5be-929a-41a5-a17b-6f191f5d38aa")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -47267,10 +47151,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "adde4ddf-d725-404f-a15d-2c516b48b619")
+			(uuid "adde4ddf-d725-404f-a15d-2c516b48b61c")
 		)
 		(pin "1"
-			(uuid "c8405e61-534c-4062-823b-457be23fc3cd")
+			(uuid "c8405e61-534c-4062-823b-457be23fc3d0")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -47282,93 +47166,6 @@
 			(project "Pre_Amp"
 				(path "/81a92cd6-862a-4567-ad33-f8a3bc120591"
 					(reference "Z161")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 224.79 257.81 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "862a00b7-debf-487b-8d7d-9ca41cf4ec4a")
-		(property "Reference" "Z253"
-			(at 224.79 254 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" ""
-			(at 224.79 254 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 224.79 259.588 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 224.79 257.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 224.79 257.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "66088b25-14d4-40e6-9c94-218ad07450d6")
-		)
-		(pin "1"
-			(uuid "14f09d17-615f-4667-8e43-60c7aac9200e")
-		)
-		(instances
-			(project "Pre_Amp"
-				(path "/81a92cd6-862a-4567-ad33-f8a3bc120591"
-					(reference "Z253")
-					(unit 1)
-				)
-			)
-			(project "Input_Phono_Line"
-				(path "/cfde456e-75a2-4dbc-bc4d-2dbf1bf2312a"
-					(reference "Z57")
 					(unit 1)
 				)
 			)
@@ -47440,10 +47237,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "d9af05c1-0047-4ca6-9b27-22e5d1d1385d")
+			(uuid "d9af05c1-0047-4ca6-9b27-22e5d1d1385e")
 		)
 		(pin "1"
-			(uuid "22fc1fbb-3687-412e-b028-cdbd83ff4c58")
+			(uuid "22fc1fbb-3687-412e-b028-cdbd83ff4c59")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -47869,10 +47666,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "7873f80d-dd49-4105-841d-74e4a74763db")
+			(uuid "7873f80d-dd49-4105-841d-74e4a74763dd")
 		)
 		(pin "2"
-			(uuid "994c3762-04cb-4746-9b4c-2eb978749d34")
+			(uuid "994c3762-04cb-4746-9b4c-2eb978749d36")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -47957,10 +47754,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "49159f4a-65d9-4b9e-8103-da1380b734aa")
+			(uuid "49159f4a-65d9-4b9e-8103-da1380b734ab")
 		)
 		(pin "1"
-			(uuid "c1bbb476-6ac2-47e1-9469-0e380a047046")
+			(uuid "c1bbb476-6ac2-47e1-9469-0e380a047047")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -48045,10 +47842,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "855fbbd7-9a55-43d8-aa64-2463a80de17a")
+			(uuid "855fbbd7-9a55-43d8-aa64-2463a80de17b")
 		)
 		(pin "2"
-			(uuid "af5d7386-fbc3-4d7c-96de-b2efdf43c08b")
+			(uuid "af5d7386-fbc3-4d7c-96de-b2efdf43c08c")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -48131,46 +47928,46 @@
 			)
 		)
 		(pin "8"
-			(uuid "82d80a4e-aea9-44b9-8c52-14d53bde8b39")
+			(uuid "82d80a4e-aea9-44b9-8c52-14d53bde8b3b")
 		)
 		(pin "12"
-			(uuid "3c779ea8-e1ba-446f-a1ec-9527af881370")
+			(uuid "3c779ea8-e1ba-446f-a1ec-9527af881372")
 		)
 		(pin "4"
-			(uuid "1db9445f-5c5f-451f-baec-5b14e07c9734")
+			(uuid "1db9445f-5c5f-451f-baec-5b14e07c9736")
 		)
 		(pin "10"
-			(uuid "464ebf64-ca55-468a-8323-e6852052fd0e")
+			(uuid "464ebf64-ca55-468a-8323-e6852052fd10")
 		)
 		(pin "2"
-			(uuid "813f1849-7985-479c-a6e5-fad39e203b05")
+			(uuid "813f1849-7985-479c-a6e5-fad39e203b07")
 		)
 		(pin "5"
-			(uuid "5e4a56e2-ff03-4fe6-a228-99a5b815c9b3")
+			(uuid "5e4a56e2-ff03-4fe6-a228-99a5b815c9b5")
 		)
 		(pin "9"
-			(uuid "3cac4a3c-3280-401f-b2ff-4bad457bcd6d")
+			(uuid "3cac4a3c-3280-401f-b2ff-4bad457bcd6f")
 		)
 		(pin "7"
-			(uuid "2cd834a5-4f94-4913-a826-86b43119f09a")
+			(uuid "2cd834a5-4f94-4913-a826-86b43119f09c")
 		)
 		(pin "6"
-			(uuid "c439b4e3-e2c8-4968-9a42-ab4e8aa4f80a")
+			(uuid "c439b4e3-e2c8-4968-9a42-ab4e8aa4f80c")
 		)
 		(pin "1"
-			(uuid "1994a62a-aeaf-4061-9242-a5bc48475807")
+			(uuid "1994a62a-aeaf-4061-9242-a5bc48475809")
 		)
 		(pin "3"
-			(uuid "8203f0b9-9652-4f1e-8671-f0028bc806d6")
+			(uuid "8203f0b9-9652-4f1e-8671-f0028bc806d8")
 		)
 		(pin "14"
-			(uuid "2af89bab-7e7a-4d15-91eb-9b52728c4d8c")
+			(uuid "2af89bab-7e7a-4d15-91eb-9b52728c4d8e")
 		)
 		(pin "11"
-			(uuid "168a6822-c326-430a-993b-fe122546eab4")
+			(uuid "168a6822-c326-430a-993b-fe122546eab6")
 		)
 		(pin "13"
-			(uuid "885ba83a-9716-444e-b876-1d6c81815bae")
+			(uuid "885ba83a-9716-444e-b876-1d6c81815bb0")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -48255,7 +48052,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "4b771eaa-81d2-4e3a-a7a7-3fcd49e900fa")
+			(uuid "4b771eaa-81d2-4e3a-a7a7-3fcd49e900fb")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -48510,7 +48307,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "e967accc-431b-4f80-8b9d-402f6afbe914")
+			(uuid "e967accc-431b-4f80-8b9d-402f6afbe916")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -48595,7 +48392,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "72d01125-2a91-4083-b446-ca51f80f1d1c")
+			(uuid "72d01125-2a91-4083-b446-ca51f80f1d1e")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -48680,7 +48477,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "9a4a1137-2f4d-4489-9423-ca4dad1276cc")
+			(uuid "9a4a1137-2f4d-4489-9423-ca4dad1276cf")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -48763,10 +48560,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "ec3d6192-fa8f-4340-9ab1-a4bcd163a831")
+			(uuid "ec3d6192-fa8f-4340-9ab1-a4bcd163a833")
 		)
 		(pin "1"
-			(uuid "600bb2fa-1e74-413b-b21a-a036fc77ef60")
+			(uuid "600bb2fa-1e74-413b-b21a-a036fc77ef62")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -48852,7 +48649,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "6827c1d4-1a1d-427a-aa97-dc69a54f04a8")
+			(uuid "6827c1d4-1a1d-427a-aa97-dc69a54f04aa")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -49108,10 +48905,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "80b980cb-d612-4f1b-9b86-0d679b5506ba")
+			(uuid "80b980cb-d612-4f1b-9b86-0d679b5506bb")
 		)
 		(pin "2"
-			(uuid "161e8fa6-050c-4d51-8a40-bc2d86e3b490")
+			(uuid "161e8fa6-050c-4d51-8a40-bc2d86e3b491")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -49196,10 +48993,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "49159f4a-65d9-4b9e-8103-da1380b734aa")
+			(uuid "49159f4a-65d9-4b9e-8103-da1380b734ac")
 		)
 		(pin "1"
-			(uuid "c1bbb476-6ac2-47e1-9469-0e380a047046")
+			(uuid "c1bbb476-6ac2-47e1-9469-0e380a047048")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -49282,10 +49079,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "f50c2315-d698-4012-ae67-7dd5f401274a")
+			(uuid "f50c2315-d698-4012-ae67-7dd5f401274b")
 		)
 		(pin "1"
-			(uuid "af1be017-fdb7-4c8e-a8d4-63cca4d52647")
+			(uuid "af1be017-fdb7-4c8e-a8d4-63cca4d52648")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -49371,7 +49168,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "6827c1d4-1a1d-427a-aa97-dc69a54f04a8")
+			(uuid "6827c1d4-1a1d-427a-aa97-dc69a54f04ab")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -49456,7 +49253,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "65895556-3bdd-4fef-91b3-dd8228f9a060")
+			(uuid "65895556-3bdd-4fef-91b3-dd8228f9a062")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -49541,10 +49338,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "3c59d410-dbb1-4545-bf86-639b42f02cc8")
+			(uuid "3c59d410-dbb1-4545-bf86-639b42f02ccb")
 		)
 		(pin "1"
-			(uuid "9c44e566-0359-4cf5-bfdb-0ff05f48e7a8")
+			(uuid "9c44e566-0359-4cf5-bfdb-0ff05f48e7ab")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -49629,7 +49426,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "b511152d-dc14-4eaa-ae28-4ef2806737c5")
+			(uuid "b511152d-dc14-4eaa-ae28-4ef2806737c7")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -49797,7 +49594,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "e6e52ebf-68f7-46f3-a3dc-10eb4c703565")
+			(uuid "e6e52ebf-68f7-46f3-a3dc-10eb4c703567")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -49881,7 +49678,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "2fbbf5be-929a-41a5-a17b-6f191f5d38a9")
+			(uuid "2fbbf5be-929a-41a5-a17b-6f191f5d38ab")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -49964,10 +49761,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "183270b7-f2f7-4019-85e8-ff89933c00b2")
+			(uuid "183270b7-f2f7-4019-85e8-ff89933c00b4")
 		)
 		(pin "1"
-			(uuid "f27c0707-c938-4e4e-95c6-c37cfc721459")
+			(uuid "f27c0707-c938-4e4e-95c6-c37cfc72145b")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -50222,10 +50019,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "f50c2315-d698-4012-ae67-7dd5f401274a")
+			(uuid "f50c2315-d698-4012-ae67-7dd5f401274c")
 		)
 		(pin "1"
-			(uuid "af1be017-fdb7-4c8e-a8d4-63cca4d52647")
+			(uuid "af1be017-fdb7-4c8e-a8d4-63cca4d52649")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -50394,7 +50191,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "adb747fe-12e0-4d44-8bd1-bf2be6dca3fb")
+			(uuid "adb747fe-12e0-4d44-8bd1-bf2be6dca3fe")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -50565,10 +50362,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "08b66062-e86f-41de-b195-4196625a0063")
+			(uuid "08b66062-e86f-41de-b195-4196625a0066")
 		)
 		(pin "2"
-			(uuid "15eb5643-c738-4a2b-9f45-dcd16e9167ca")
+			(uuid "15eb5643-c738-4a2b-9f45-dcd16e9167cd")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -50738,10 +50535,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "ddba4a87-772a-4e90-8a11-ac7799606954")
+			(uuid "ddba4a87-772a-4e90-8a11-ac7799606956")
 		)
 		(pin "1"
-			(uuid "a6be948a-79bf-44a6-aa27-d0e38f55020c")
+			(uuid "a6be948a-79bf-44a6-aa27-d0e38f55020e")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -50826,10 +50623,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "0220b04b-32e8-4ed0-81f9-b7bd213fa9c6")
+			(uuid "0220b04b-32e8-4ed0-81f9-b7bd213fa9c9")
 		)
 		(pin "2"
-			(uuid "0ac45881-79e7-4dca-b2a4-9397aa0d7a6b")
+			(uuid "0ac45881-79e7-4dca-b2a4-9397aa0d7a6e")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -51034,46 +50831,46 @@
 			)
 		)
 		(pin "3"
-			(uuid "4dfafaf0-717d-408e-b1bd-511f4dc577fb")
+			(uuid "4dfafaf0-717d-408e-b1bd-511f4dc577fc")
 		)
 		(pin "2"
-			(uuid "2645ec6a-d328-4bee-bccf-787b5dc67ce7")
+			(uuid "2645ec6a-d328-4bee-bccf-787b5dc67ce8")
 		)
 		(pin "5"
-			(uuid "73e6d57e-82a4-4fc2-9acd-0210b0005927")
+			(uuid "73e6d57e-82a4-4fc2-9acd-0210b0005928")
 		)
 		(pin "1"
-			(uuid "aa4baaa2-fd00-4145-80e0-d89ea0c486c2")
+			(uuid "aa4baaa2-fd00-4145-80e0-d89ea0c486c3")
 		)
 		(pin "9"
-			(uuid "bc44a1d8-e909-4684-9801-9a1a9b11c2d9")
+			(uuid "bc44a1d8-e909-4684-9801-9a1a9b11c2da")
 		)
 		(pin "13"
-			(uuid "59438e33-f8b3-4b9d-8bd6-8b9d942e5a2f")
+			(uuid "59438e33-f8b3-4b9d-8bd6-8b9d942e5a30")
 		)
 		(pin "8"
-			(uuid "652681f6-9554-45eb-a2c4-9df1cd1deaad")
+			(uuid "652681f6-9554-45eb-a2c4-9df1cd1deaae")
 		)
 		(pin "7"
-			(uuid "97f7738b-7081-4389-a5c3-49208e3fafa2")
+			(uuid "97f7738b-7081-4389-a5c3-49208e3fafa3")
 		)
 		(pin "4"
-			(uuid "c39f2fe7-7cf4-456f-9f22-185f77bbbde5")
+			(uuid "c39f2fe7-7cf4-456f-9f22-185f77bbbde6")
 		)
 		(pin "11"
-			(uuid "c8730326-f1b0-49aa-915e-b9f2b1acfcdb")
+			(uuid "c8730326-f1b0-49aa-915e-b9f2b1acfcdc")
 		)
 		(pin "6"
-			(uuid "43a65bc1-fef4-4cf9-808a-8a6dfcfaedd6")
+			(uuid "43a65bc1-fef4-4cf9-808a-8a6dfcfaedd7")
 		)
 		(pin "14"
-			(uuid "bfdce7d5-4a45-412c-8fe6-2e2da0f1d636")
+			(uuid "bfdce7d5-4a45-412c-8fe6-2e2da0f1d637")
 		)
 		(pin "12"
-			(uuid "190b082d-31d5-469e-bd62-b4695bf984a9")
+			(uuid "190b082d-31d5-469e-bd62-b4695bf984aa")
 		)
 		(pin "10"
-			(uuid "ba357be3-f219-472d-b201-bbe91f9dcdc3")
+			(uuid "ba357be3-f219-472d-b201-bbe91f9dcdc4")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -51156,46 +50953,46 @@
 			)
 		)
 		(pin "3"
-			(uuid "4dfafaf0-717d-408e-b1bd-511f4dc577fb")
+			(uuid "4dfafaf0-717d-408e-b1bd-511f4dc577fd")
 		)
 		(pin "2"
-			(uuid "2645ec6a-d328-4bee-bccf-787b5dc67ce7")
+			(uuid "2645ec6a-d328-4bee-bccf-787b5dc67ce9")
 		)
 		(pin "5"
-			(uuid "73e6d57e-82a4-4fc2-9acd-0210b0005927")
+			(uuid "73e6d57e-82a4-4fc2-9acd-0210b0005929")
 		)
 		(pin "1"
-			(uuid "aa4baaa2-fd00-4145-80e0-d89ea0c486c2")
+			(uuid "aa4baaa2-fd00-4145-80e0-d89ea0c486c4")
 		)
 		(pin "9"
-			(uuid "bc44a1d8-e909-4684-9801-9a1a9b11c2d9")
+			(uuid "bc44a1d8-e909-4684-9801-9a1a9b11c2db")
 		)
 		(pin "13"
-			(uuid "59438e33-f8b3-4b9d-8bd6-8b9d942e5a2f")
+			(uuid "59438e33-f8b3-4b9d-8bd6-8b9d942e5a31")
 		)
 		(pin "8"
-			(uuid "652681f6-9554-45eb-a2c4-9df1cd1deaad")
+			(uuid "652681f6-9554-45eb-a2c4-9df1cd1deaaf")
 		)
 		(pin "7"
-			(uuid "97f7738b-7081-4389-a5c3-49208e3fafa2")
+			(uuid "97f7738b-7081-4389-a5c3-49208e3fafa4")
 		)
 		(pin "4"
-			(uuid "c39f2fe7-7cf4-456f-9f22-185f77bbbde5")
+			(uuid "c39f2fe7-7cf4-456f-9f22-185f77bbbde7")
 		)
 		(pin "11"
-			(uuid "c8730326-f1b0-49aa-915e-b9f2b1acfcdb")
+			(uuid "c8730326-f1b0-49aa-915e-b9f2b1acfcdd")
 		)
 		(pin "6"
-			(uuid "43a65bc1-fef4-4cf9-808a-8a6dfcfaedd6")
+			(uuid "43a65bc1-fef4-4cf9-808a-8a6dfcfaedd8")
 		)
 		(pin "14"
-			(uuid "bfdce7d5-4a45-412c-8fe6-2e2da0f1d636")
+			(uuid "bfdce7d5-4a45-412c-8fe6-2e2da0f1d638")
 		)
 		(pin "12"
-			(uuid "190b082d-31d5-469e-bd62-b4695bf984a9")
+			(uuid "190b082d-31d5-469e-bd62-b4695bf984ab")
 		)
 		(pin "10"
-			(uuid "ba357be3-f219-472d-b201-bbe91f9dcdc3")
+			(uuid "ba357be3-f219-472d-b201-bbe91f9dcdc5")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -51278,10 +51075,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "8e098258-5613-483d-a1a7-126c6f5fb7cc")
+			(uuid "8e098258-5613-483d-a1a7-126c6f5fb7ce")
 		)
 		(pin "1"
-			(uuid "df503536-b25f-4b19-a280-3eb17463edf8")
+			(uuid "df503536-b25f-4b19-a280-3eb17463edfa")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -51366,7 +51163,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "d25c0461-3451-4d1d-9798-cd364a065e0a")
+			(uuid "d25c0461-3451-4d1d-9798-cd364a065e0b")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -51532,46 +51329,46 @@
 			)
 		)
 		(pin "8"
-			(uuid "82d80a4e-aea9-44b9-8c52-14d53bde8b3f")
+			(uuid "82d80a4e-aea9-44b9-8c52-14d53bde8b40")
 		)
 		(pin "4"
-			(uuid "1db9445f-5c5f-451f-baec-5b14e07c973d")
+			(uuid "1db9445f-5c5f-451f-baec-5b14e07c973e")
 		)
 		(pin "3"
-			(uuid "464ebf64-ca55-468a-8323-e6852052fd11")
+			(uuid "464ebf64-ca55-468a-8323-e6852052fd12")
 		)
 		(pin "5"
-			(uuid "17377787-1e44-4993-8a8d-4f7614a78819")
+			(uuid "17377787-1e44-4993-8a8d-4f7614a7881a")
 		)
 		(pin "1"
-			(uuid "5e4a56e2-ff03-4fe6-a228-99a5b815c9b6")
+			(uuid "5e4a56e2-ff03-4fe6-a228-99a5b815c9b7")
 		)
 		(pin "2"
-			(uuid "3cac4a3c-3280-401f-b2ff-4bad457bcd73")
+			(uuid "3cac4a3c-3280-401f-b2ff-4bad457bcd74")
 		)
 		(pin "7"
-			(uuid "2cd834a5-4f94-4913-a826-86b43119f0a0")
+			(uuid "2cd834a5-4f94-4913-a826-86b43119f0a1")
 		)
 		(pin "6"
-			(uuid "c439b4e3-e2c8-4968-9a42-ab4e8aa4f810")
+			(uuid "c439b4e3-e2c8-4968-9a42-ab4e8aa4f811")
 		)
 		(pin "10"
-			(uuid "45b3ab07-8ccc-4f89-950a-ba0fa8d1fc33")
+			(uuid "45b3ab07-8ccc-4f89-950a-ba0fa8d1fc34")
 		)
 		(pin "9"
-			(uuid "b3a5ef84-b317-420b-ab8f-db2bb477f03b")
+			(uuid "b3a5ef84-b317-420b-ab8f-db2bb477f03c")
 		)
 		(pin "14"
-			(uuid "bb4a59de-4b28-4499-9403-aa0302577f22")
+			(uuid "bb4a59de-4b28-4499-9403-aa0302577f23")
 		)
 		(pin "11"
-			(uuid "168a6822-c326-430a-993b-fe122546eabd")
+			(uuid "168a6822-c326-430a-993b-fe122546eabe")
 		)
 		(pin "13"
-			(uuid "b75e7ba2-1cd8-43f7-ab84-04fbb032a4d3")
+			(uuid "b75e7ba2-1cd8-43f7-ab84-04fbb032a4d4")
 		)
 		(pin "12"
-			(uuid "998c62fd-3ab2-41a0-ba72-2c1828751f60")
+			(uuid "998c62fd-3ab2-41a0-ba72-2c1828751f61")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -51656,10 +51453,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "972f88f9-1d6f-44d9-9678-422534900e10")
+			(uuid "972f88f9-1d6f-44d9-9678-422534900e13")
 		)
 		(pin "1"
-			(uuid "46c2771b-2ec8-438c-9855-117562ce64f5")
+			(uuid "46c2771b-2ec8-438c-9855-117562ce64f8")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -51744,10 +51541,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "a21060bd-4dd2-4c9c-93ed-f916341f02ff")
+			(uuid "a21060bd-4dd2-4c9c-93ed-f916341f0301")
 		)
 		(pin "1"
-			(uuid "147e9a78-5e7a-439a-a0ce-ab511e160d67")
+			(uuid "147e9a78-5e7a-439a-a0ce-ab511e160d69")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -51759,6 +51556,88 @@
 			(project "Pre_Amp"
 				(path "/81a92cd6-862a-4567-ad33-f8a3bc120591"
 					(reference "R119")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 218.44 265.43 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "986b88b1-dc4d-4681-8924-38c7deeb6d21")
+		(property "Reference" "D107"
+			(at 220.98 265.4299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" ""
+			(at 214.63 265.43 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 220.218 265.43 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 218.44 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4bcd8da7-6327-4a4b-af58-6b80ce562ff4")
+		)
+		(pin "1"
+			(uuid "cb5ebc24-3ec8-45a1-a6b4-533118f94552")
+		)
+		(instances
+			(project "Pre_Amp"
+				(path "/81a92cd6-862a-4567-ad33-f8a3bc120591"
+					(reference "D107")
 					(unit 1)
 				)
 			)
@@ -51832,7 +51711,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "b83a1c2d-2133-47f5-99bb-28c1b95ed6d0")
+			(uuid "b83a1c2d-2133-47f5-99bb-28c1b95ed6d1")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -51917,7 +51796,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "866b08bc-bf66-4bed-98bf-a3420c6a34d5")
+			(uuid "866b08bc-bf66-4bed-98bf-a3420c6a34d6")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -52002,7 +51881,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "2cb76eba-a862-40e8-9b50-2e26884b9c02")
+			(uuid "2cb76eba-a862-40e8-9b50-2e26884b9c03")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -52175,10 +52054,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "0f0c7fea-2f14-469d-8b23-ab26bbb12ca9")
+			(uuid "0f0c7fea-2f14-469d-8b23-ab26bbb12cab")
 		)
 		(pin "1"
-			(uuid "fe063c74-e302-4425-a95c-0d34ded3128e")
+			(uuid "fe063c74-e302-4425-a95c-0d34ded31290")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -52345,10 +52224,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "d9af05c1-0047-4ca6-9b27-22e5d1d1385d")
+			(uuid "d9af05c1-0047-4ca6-9b27-22e5d1d1385f")
 		)
 		(pin "1"
-			(uuid "22fc1fbb-3687-412e-b028-cdbd83ff4c58")
+			(uuid "22fc1fbb-3687-412e-b028-cdbd83ff4c5a")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -52519,46 +52398,46 @@
 			)
 		)
 		(pin "1"
-			(uuid "c98bfa0f-50b2-428a-900b-bdd792c9cd44")
+			(uuid "c98bfa0f-50b2-428a-900b-bdd792c9cd47")
 		)
 		(pin "2"
-			(uuid "2a6164ec-e347-4fdc-aef7-0b51b9643f2a")
+			(uuid "2a6164ec-e347-4fdc-aef7-0b51b9643f2d")
 		)
 		(pin "8"
-			(uuid "f8c1fab4-ce30-41e8-afeb-a24d91f9b025")
+			(uuid "f8c1fab4-ce30-41e8-afeb-a24d91f9b028")
 		)
 		(pin "4"
-			(uuid "de82f024-617d-45e3-8cb4-3bd5767bb756")
+			(uuid "de82f024-617d-45e3-8cb4-3bd5767bb758")
 		)
 		(pin "11"
-			(uuid "65423712-416c-40e1-8922-2e7cbfb32d56")
+			(uuid "65423712-416c-40e1-8922-2e7cbfb32d58")
 		)
 		(pin "3"
-			(uuid "b4b5c106-b7b5-4310-8476-0be156ed01e6")
+			(uuid "b4b5c106-b7b5-4310-8476-0be156ed01e9")
 		)
 		(pin "14"
-			(uuid "13d05549-3b0f-47ba-bd23-c76f5ffc9a36")
+			(uuid "13d05549-3b0f-47ba-bd23-c76f5ffc9a39")
 		)
 		(pin "5"
-			(uuid "a2d76168-abd1-4cd8-86b4-9a1b6f3bf8ed")
+			(uuid "a2d76168-abd1-4cd8-86b4-9a1b6f3bf8f0")
 		)
 		(pin "6"
-			(uuid "e948971b-aa86-456c-9e91-e704755a255b")
+			(uuid "e948971b-aa86-456c-9e91-e704755a255e")
 		)
 		(pin "7"
-			(uuid "0fefa10a-3503-4315-98b8-3a97093d6c66")
+			(uuid "0fefa10a-3503-4315-98b8-3a97093d6c69")
 		)
 		(pin "9"
-			(uuid "911b3a01-01f4-404c-98f5-d8fef94f27bd")
+			(uuid "911b3a01-01f4-404c-98f5-d8fef94f27c0")
 		)
 		(pin "10"
-			(uuid "396b952e-73b3-4b18-b9cd-313651cb9af0")
+			(uuid "396b952e-73b3-4b18-b9cd-313651cb9af3")
 		)
 		(pin "13"
-			(uuid "f627efef-e5f3-4516-b91f-6240e6337bb1")
+			(uuid "f627efef-e5f3-4516-b91f-6240e6337bb4")
 		)
 		(pin "12"
-			(uuid "dfe235de-f974-4445-8df8-22ffd429ecd6")
+			(uuid "dfe235de-f974-4445-8df8-22ffd429ecd9")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -52643,7 +52522,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "866b08bc-bf66-4bed-98bf-a3420c6a34d5")
+			(uuid "866b08bc-bf66-4bed-98bf-a3420c6a34d7")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -52728,7 +52607,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "b511152d-dc14-4eaa-ae28-4ef2806737c5")
+			(uuid "b511152d-dc14-4eaa-ae28-4ef2806737c8")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -52813,10 +52692,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "e4827f3e-ba49-4f82-af9b-409466f12562")
+			(uuid "e4827f3e-ba49-4f82-af9b-409466f12565")
 		)
 		(pin "1"
-			(uuid "abd0bd6a-dfa1-4ef9-acf0-bc02ef6e4fef")
+			(uuid "abd0bd6a-dfa1-4ef9-acf0-bc02ef6e4ff2")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -52899,46 +52778,46 @@
 			)
 		)
 		(pin "1"
-			(uuid "c98bfa0f-50b2-428a-900b-bdd792c9cd43")
+			(uuid "c98bfa0f-50b2-428a-900b-bdd792c9cd48")
 		)
 		(pin "2"
-			(uuid "2a6164ec-e347-4fdc-aef7-0b51b9643f29")
+			(uuid "2a6164ec-e347-4fdc-aef7-0b51b9643f2e")
 		)
 		(pin "8"
-			(uuid "f8c1fab4-ce30-41e8-afeb-a24d91f9b024")
+			(uuid "f8c1fab4-ce30-41e8-afeb-a24d91f9b029")
 		)
 		(pin "4"
-			(uuid "b6342c75-885a-409e-bb69-f5673b4ec158")
+			(uuid "b6342c75-885a-409e-bb69-f5673b4ec15a")
 		)
 		(pin "11"
-			(uuid "a11a8172-7081-442b-aae6-63d14a9bad1a")
+			(uuid "a11a8172-7081-442b-aae6-63d14a9bad1c")
 		)
 		(pin "3"
-			(uuid "b4b5c106-b7b5-4310-8476-0be156ed01e5")
+			(uuid "b4b5c106-b7b5-4310-8476-0be156ed01ea")
 		)
 		(pin "14"
-			(uuid "13d05549-3b0f-47ba-bd23-c76f5ffc9a35")
+			(uuid "13d05549-3b0f-47ba-bd23-c76f5ffc9a3a")
 		)
 		(pin "5"
-			(uuid "a2d76168-abd1-4cd8-86b4-9a1b6f3bf8ec")
+			(uuid "a2d76168-abd1-4cd8-86b4-9a1b6f3bf8f1")
 		)
 		(pin "6"
-			(uuid "e948971b-aa86-456c-9e91-e704755a255a")
+			(uuid "e948971b-aa86-456c-9e91-e704755a255f")
 		)
 		(pin "7"
-			(uuid "0fefa10a-3503-4315-98b8-3a97093d6c65")
+			(uuid "0fefa10a-3503-4315-98b8-3a97093d6c6a")
 		)
 		(pin "9"
-			(uuid "911b3a01-01f4-404c-98f5-d8fef94f27bc")
+			(uuid "911b3a01-01f4-404c-98f5-d8fef94f27c1")
 		)
 		(pin "10"
-			(uuid "396b952e-73b3-4b18-b9cd-313651cb9aef")
+			(uuid "396b952e-73b3-4b18-b9cd-313651cb9af4")
 		)
 		(pin "13"
-			(uuid "f627efef-e5f3-4516-b91f-6240e6337bb0")
+			(uuid "f627efef-e5f3-4516-b91f-6240e6337bb5")
 		)
 		(pin "12"
-			(uuid "dfe235de-f974-4445-8df8-22ffd429ecd5")
+			(uuid "dfe235de-f974-4445-8df8-22ffd429ecda")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -53023,7 +52902,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "e6e52ebf-68f7-46f3-a3dc-10eb4c703565")
+			(uuid "e6e52ebf-68f7-46f3-a3dc-10eb4c703568")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -53108,10 +52987,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "f1c8f588-7c09-4b83-bb2a-646f0bf4b436")
+			(uuid "f1c8f588-7c09-4b83-bb2a-646f0bf4b437")
 		)
 		(pin "2"
-			(uuid "96d0d6db-8299-4382-ac43-1b3a20f1b6fa")
+			(uuid "96d0d6db-8299-4382-ac43-1b3a20f1b6fb")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -53194,10 +53073,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "4e7b68ea-478e-4cb5-9ae3-0b857cbb276c")
+			(uuid "4e7b68ea-478e-4cb5-9ae3-0b857cbb276e")
 		)
 		(pin "1"
-			(uuid "f87f13cd-ffca-44ee-8554-577a50a25684")
+			(uuid "f87f13cd-ffca-44ee-8554-577a50a25686")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -53370,7 +53249,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "93b1d47f-cadf-41e0-b0ae-fe676390c085")
+			(uuid "93b1d47f-cadf-41e0-b0ae-fe676390c087")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -53755,10 +53634,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "176e584d-578c-438b-b1f9-5d1d44051d0d")
+			(uuid "176e584d-578c-438b-b1f9-5d1d44051d0f")
 		)
 		(pin "2"
-			(uuid "a6688374-6c68-45be-9171-59a7986aeb21")
+			(uuid "a6688374-6c68-45be-9171-59a7986aeb23")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -53931,10 +53810,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "d39dcc81-b304-4af1-9619-74b267858552")
+			(uuid "d39dcc81-b304-4af1-9619-74b267858554")
 		)
 		(pin "1"
-			(uuid "8c9a0781-0eb3-4ab5-a2e7-5510c6f6339a")
+			(uuid "8c9a0781-0eb3-4ab5-a2e7-5510c6f6339c")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -54017,46 +53896,46 @@
 			)
 		)
 		(pin "3"
-			(uuid "4dfafaf0-717d-408e-b1bd-511f4dc577fb")
+			(uuid "4dfafaf0-717d-408e-b1bd-511f4dc577fe")
 		)
 		(pin "2"
-			(uuid "2645ec6a-d328-4bee-bccf-787b5dc67ce7")
+			(uuid "2645ec6a-d328-4bee-bccf-787b5dc67cea")
 		)
 		(pin "5"
-			(uuid "73e6d57e-82a4-4fc2-9acd-0210b0005927")
+			(uuid "73e6d57e-82a4-4fc2-9acd-0210b000592a")
 		)
 		(pin "1"
-			(uuid "aa4baaa2-fd00-4145-80e0-d89ea0c486c2")
+			(uuid "aa4baaa2-fd00-4145-80e0-d89ea0c486c5")
 		)
 		(pin "9"
-			(uuid "bc44a1d8-e909-4684-9801-9a1a9b11c2d9")
+			(uuid "bc44a1d8-e909-4684-9801-9a1a9b11c2dc")
 		)
 		(pin "13"
-			(uuid "59438e33-f8b3-4b9d-8bd6-8b9d942e5a2f")
+			(uuid "59438e33-f8b3-4b9d-8bd6-8b9d942e5a32")
 		)
 		(pin "8"
-			(uuid "652681f6-9554-45eb-a2c4-9df1cd1deaad")
+			(uuid "652681f6-9554-45eb-a2c4-9df1cd1deab0")
 		)
 		(pin "7"
-			(uuid "97f7738b-7081-4389-a5c3-49208e3fafa2")
+			(uuid "97f7738b-7081-4389-a5c3-49208e3fafa5")
 		)
 		(pin "4"
-			(uuid "c39f2fe7-7cf4-456f-9f22-185f77bbbde5")
+			(uuid "c39f2fe7-7cf4-456f-9f22-185f77bbbde8")
 		)
 		(pin "11"
-			(uuid "c8730326-f1b0-49aa-915e-b9f2b1acfcdb")
+			(uuid "c8730326-f1b0-49aa-915e-b9f2b1acfcde")
 		)
 		(pin "6"
-			(uuid "43a65bc1-fef4-4cf9-808a-8a6dfcfaedd6")
+			(uuid "43a65bc1-fef4-4cf9-808a-8a6dfcfaedd9")
 		)
 		(pin "14"
-			(uuid "bfdce7d5-4a45-412c-8fe6-2e2da0f1d636")
+			(uuid "bfdce7d5-4a45-412c-8fe6-2e2da0f1d639")
 		)
 		(pin "12"
-			(uuid "190b082d-31d5-469e-bd62-b4695bf984a9")
+			(uuid "190b082d-31d5-469e-bd62-b4695bf984ac")
 		)
 		(pin "10"
-			(uuid "ba357be3-f219-472d-b201-bbe91f9dcdc3")
+			(uuid "ba357be3-f219-472d-b201-bbe91f9dcdc6")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -54141,10 +54020,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "a21060bd-4dd2-4c9c-93ed-f916341f02ff")
+			(uuid "a21060bd-4dd2-4c9c-93ed-f916341f0302")
 		)
 		(pin "1"
-			(uuid "147e9a78-5e7a-439a-a0ce-ab511e160d67")
+			(uuid "147e9a78-5e7a-439a-a0ce-ab511e160d6a")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -54229,10 +54108,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "b91553de-5be3-455a-a4d2-d6f69d7ab725")
+			(uuid "b91553de-5be3-455a-a4d2-d6f69d7ab728")
 		)
 		(pin "1"
-			(uuid "eedb6aea-2862-4d52-930b-b4b4b03cc41b")
+			(uuid "eedb6aea-2862-4d52-930b-b4b4b03cc41e")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -54315,10 +54194,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "5c2a3749-1bef-4abe-ba26-837e2830c1ef")
+			(uuid "5c2a3749-1bef-4abe-ba26-837e2830c1f2")
 		)
 		(pin "1"
-			(uuid "f42e43d0-d450-477e-b14a-8d4d721e3cc3")
+			(uuid "f42e43d0-d450-477e-b14a-8d4d721e3cc6")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -54403,7 +54282,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "93b1d47f-cadf-41e0-b0ae-fe676390c085")
+			(uuid "93b1d47f-cadf-41e0-b0ae-fe676390c088")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -54486,10 +54365,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "4cc87b15-01f8-41ef-b21e-692d35c4d2e1")
+			(uuid "4cc87b15-01f8-41ef-b21e-692d35c4d2e4")
 		)
 		(pin "1"
-			(uuid "dea66027-6d3e-4a69-9bf0-430d7fc8e571")
+			(uuid "dea66027-6d3e-4a69-9bf0-430d7fc8e574")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -54572,46 +54451,46 @@
 			)
 		)
 		(pin "1"
-			(uuid "c98bfa0f-50b2-428a-900b-bdd792c9cd44")
+			(uuid "c98bfa0f-50b2-428a-900b-bdd792c9cd49")
 		)
 		(pin "2"
-			(uuid "2a6164ec-e347-4fdc-aef7-0b51b9643f2a")
+			(uuid "2a6164ec-e347-4fdc-aef7-0b51b9643f2f")
 		)
 		(pin "8"
-			(uuid "f8c1fab4-ce30-41e8-afeb-a24d91f9b025")
+			(uuid "f8c1fab4-ce30-41e8-afeb-a24d91f9b02a")
 		)
 		(pin "4"
-			(uuid "de82f024-617d-45e3-8cb4-3bd5767bb756")
+			(uuid "de82f024-617d-45e3-8cb4-3bd5767bb759")
 		)
 		(pin "11"
-			(uuid "65423712-416c-40e1-8922-2e7cbfb32d56")
+			(uuid "65423712-416c-40e1-8922-2e7cbfb32d59")
 		)
 		(pin "3"
-			(uuid "b4b5c106-b7b5-4310-8476-0be156ed01e6")
+			(uuid "b4b5c106-b7b5-4310-8476-0be156ed01eb")
 		)
 		(pin "14"
-			(uuid "13d05549-3b0f-47ba-bd23-c76f5ffc9a36")
+			(uuid "13d05549-3b0f-47ba-bd23-c76f5ffc9a3b")
 		)
 		(pin "5"
-			(uuid "a2d76168-abd1-4cd8-86b4-9a1b6f3bf8ed")
+			(uuid "a2d76168-abd1-4cd8-86b4-9a1b6f3bf8f2")
 		)
 		(pin "6"
-			(uuid "e948971b-aa86-456c-9e91-e704755a255b")
+			(uuid "e948971b-aa86-456c-9e91-e704755a2560")
 		)
 		(pin "7"
-			(uuid "0fefa10a-3503-4315-98b8-3a97093d6c66")
+			(uuid "0fefa10a-3503-4315-98b8-3a97093d6c6b")
 		)
 		(pin "9"
-			(uuid "911b3a01-01f4-404c-98f5-d8fef94f27bd")
+			(uuid "911b3a01-01f4-404c-98f5-d8fef94f27c2")
 		)
 		(pin "10"
-			(uuid "396b952e-73b3-4b18-b9cd-313651cb9af0")
+			(uuid "396b952e-73b3-4b18-b9cd-313651cb9af5")
 		)
 		(pin "13"
-			(uuid "f627efef-e5f3-4516-b91f-6240e6337bb1")
+			(uuid "f627efef-e5f3-4516-b91f-6240e6337bb6")
 		)
 		(pin "12"
-			(uuid "dfe235de-f974-4445-8df8-22ffd429ecd6")
+			(uuid "dfe235de-f974-4445-8df8-22ffd429ecdb")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -54816,10 +54695,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "82bd8c71-411a-4d64-9399-78acb4cbbfa3")
+			(uuid "82bd8c71-411a-4d64-9399-78acb4cbbfa4")
 		)
 		(pin "1"
-			(uuid "dd7ec0b2-4f49-449f-85ec-06f974be4aec")
+			(uuid "dd7ec0b2-4f49-449f-85ec-06f974be4aed")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -54906,46 +54785,46 @@
 			)
 		)
 		(pin "8"
-			(uuid "290f3ffe-a34a-49a2-9f27-d823fc6136a3")
+			(uuid "290f3ffe-a34a-49a2-9f27-d823fc6136a6")
 		)
 		(pin "9"
-			(uuid "715b8116-57d3-4b46-9d96-974da173d33d")
+			(uuid "715b8116-57d3-4b46-9d96-974da173d340")
 		)
 		(pin "6"
-			(uuid "1c5a0b06-c752-4434-bb6f-ff680de79124")
+			(uuid "1c5a0b06-c752-4434-bb6f-ff680de79127")
 		)
 		(pin "11"
-			(uuid "6167329d-0bca-4fad-af04-2102c7745282")
+			(uuid "6167329d-0bca-4fad-af04-2102c7745285")
 		)
 		(pin "4"
-			(uuid "74288238-b02c-4c8a-8ebd-61c06d26229e")
+			(uuid "74288238-b02c-4c8a-8ebd-61c06d2622a0")
 		)
 		(pin "2"
-			(uuid "1ab5ed26-cac6-452b-9e52-0c810d91fa8a")
+			(uuid "1ab5ed26-cac6-452b-9e52-0c810d91fa8c")
 		)
 		(pin "3"
-			(uuid "a014247d-068c-4a6f-9dcb-57e9d698effe")
+			(uuid "a014247d-068c-4a6f-9dcb-57e9d698f001")
 		)
 		(pin "1"
-			(uuid "a1dfa03b-d537-4770-af21-e4b967437249")
+			(uuid "a1dfa03b-d537-4770-af21-e4b96743724b")
 		)
 		(pin "10"
-			(uuid "f76e5e8a-fb83-4913-8fb0-9ffc6e796756")
+			(uuid "f76e5e8a-fb83-4913-8fb0-9ffc6e796759")
 		)
 		(pin "7"
-			(uuid "2be5dcf0-5620-43ec-8845-d531043d64d7")
+			(uuid "2be5dcf0-5620-43ec-8845-d531043d64da")
 		)
 		(pin "5"
-			(uuid "f677c7a0-e080-4227-9ecb-e8fbe28f97a6")
+			(uuid "f677c7a0-e080-4227-9ecb-e8fbe28f97a8")
 		)
 		(pin "12"
-			(uuid "ea88fa22-53df-49b0-a14a-4d7bc584ef72")
+			(uuid "ea88fa22-53df-49b0-a14a-4d7bc584ef74")
 		)
 		(pin "13"
-			(uuid "bb1dda6e-5d88-4894-a6d8-91b51a731cc4")
+			(uuid "bb1dda6e-5d88-4894-a6d8-91b51a731cc6")
 		)
 		(pin "14"
-			(uuid "25224196-4696-417b-81f2-52bf22507536")
+			(uuid "25224196-4696-417b-81f2-52bf22507538")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -55115,10 +54994,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "2a7020e5-0515-4f4c-a18d-17d67e8f97da")
+			(uuid "2a7020e5-0515-4f4c-a18d-17d67e8f97dc")
 		)
 		(pin "1"
-			(uuid "435ad567-7592-4df4-968a-a2f517e022ef")
+			(uuid "435ad567-7592-4df4-968a-a2f517e022f1")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -55203,10 +55082,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "ac0da7b2-d4ba-4e7d-b98f-c873118c47ee")
+			(uuid "ac0da7b2-d4ba-4e7d-b98f-c873118c47f1")
 		)
 		(pin "2"
-			(uuid "cc2133fe-cfc5-47e7-8b83-c92bb4152554")
+			(uuid "cc2133fe-cfc5-47e7-8b83-c92bb4152557")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -55292,7 +55171,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "ae26f828-003b-44c3-a6cd-f2144222c0e3")
+			(uuid "ae26f828-003b-44c3-a6cd-f2144222c0e5")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -55505,10 +55384,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "87cfc9a4-8483-4c62-a63c-f05d1666163d")
+			(uuid "87cfc9a4-8483-4c62-a63c-f05d1666163f")
 		)
 		(pin "1"
-			(uuid "e7a83bd6-561a-4cba-8d44-fdc23b790014")
+			(uuid "e7a83bd6-561a-4cba-8d44-fdc23b790016")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -55593,10 +55472,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "8f776103-5e36-4455-85cc-a6b20e1e9b04")
+			(uuid "8f776103-5e36-4455-85cc-a6b20e1e9b05")
 		)
 		(pin "1"
-			(uuid "66a3b614-0ca5-4dae-bccd-003ff34e7089")
+			(uuid "66a3b614-0ca5-4dae-bccd-003ff34e708a")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -55679,10 +55558,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "7997752c-c810-4c90-95c5-ff47c2aa8363")
+			(uuid "7997752c-c810-4c90-95c5-ff47c2aa8366")
 		)
 		(pin "1"
-			(uuid "a95621de-2313-4b3c-872e-726bac3bbd3b")
+			(uuid "a95621de-2313-4b3c-872e-726bac3bbd3e")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -55767,10 +55646,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "8f776103-5e36-4455-85cc-a6b20e1e9b04")
+			(uuid "8f776103-5e36-4455-85cc-a6b20e1e9b06")
 		)
 		(pin "1"
-			(uuid "66a3b614-0ca5-4dae-bccd-003ff34e7089")
+			(uuid "66a3b614-0ca5-4dae-bccd-003ff34e708b")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -55856,46 +55735,46 @@
 			)
 		)
 		(pin "8"
-			(uuid "290f3ffe-a34a-49a2-9f27-d823fc6136a4")
+			(uuid "290f3ffe-a34a-49a2-9f27-d823fc6136a7")
 		)
 		(pin "5"
-			(uuid "15fcbe39-d8b5-421d-85b2-686764b8b13e")
+			(uuid "15fcbe39-d8b5-421d-85b2-686764b8b13f")
 		)
 		(pin "9"
-			(uuid "715b8116-57d3-4b46-9d96-974da173d33e")
+			(uuid "715b8116-57d3-4b46-9d96-974da173d341")
 		)
 		(pin "4"
-			(uuid "897b76bb-f3d3-427e-b31b-ce6b42d8e6c3")
+			(uuid "897b76bb-f3d3-427e-b31b-ce6b42d8e6c4")
 		)
 		(pin "1"
-			(uuid "397f71d4-09b0-47f0-addf-330372517b16")
+			(uuid "397f71d4-09b0-47f0-addf-330372517b17")
 		)
 		(pin "6"
-			(uuid "1c5a0b06-c752-4434-bb6f-ff680de79125")
+			(uuid "1c5a0b06-c752-4434-bb6f-ff680de79128")
 		)
 		(pin "11"
-			(uuid "6167329d-0bca-4fad-af04-2102c7745283")
+			(uuid "6167329d-0bca-4fad-af04-2102c7745286")
 		)
 		(pin "3"
-			(uuid "d7d40872-faaa-47ee-8e62-1074af4a2084")
+			(uuid "d7d40872-faaa-47ee-8e62-1074af4a2085")
 		)
 		(pin "2"
-			(uuid "a014247d-068c-4a6f-9dcb-57e9d698efff")
+			(uuid "a014247d-068c-4a6f-9dcb-57e9d698f002")
 		)
 		(pin "10"
-			(uuid "f76e5e8a-fb83-4913-8fb0-9ffc6e796757")
+			(uuid "f76e5e8a-fb83-4913-8fb0-9ffc6e79675a")
 		)
 		(pin "7"
-			(uuid "2be5dcf0-5620-43ec-8845-d531043d64d8")
+			(uuid "2be5dcf0-5620-43ec-8845-d531043d64db")
 		)
 		(pin "14"
-			(uuid "a63f28ce-71cf-4b79-a62a-e07686dd98fd")
+			(uuid "a63f28ce-71cf-4b79-a62a-e07686dd98fe")
 		)
 		(pin "12"
-			(uuid "c101a861-06e2-4744-8c0d-56f57b3f9af6")
+			(uuid "c101a861-06e2-4744-8c0d-56f57b3f9af7")
 		)
 		(pin "13"
-			(uuid "0f788eab-3340-4c01-a944-38e928aff1e3")
+			(uuid "0f788eab-3340-4c01-a944-38e928aff1e4")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -55980,7 +55859,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "792e28d3-f1d1-482b-ae6f-768b68008bd9")
+			(uuid "792e28d3-f1d1-482b-ae6f-768b68008bda")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -56063,10 +55942,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "efd063e8-bb3d-4e64-99bd-768e04db7dfa")
+			(uuid "efd063e8-bb3d-4e64-99bd-768e04db7dfc")
 		)
 		(pin "1"
-			(uuid "588f7cc2-6479-43d0-afcc-a2cd168e0c84")
+			(uuid "588f7cc2-6479-43d0-afcc-a2cd168e0c86")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -56240,7 +56119,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "f15fe230-3d4c-440a-ac7a-a23aecf1b4cc")
+			(uuid "f15fe230-3d4c-440a-ac7a-a23aecf1b4cd")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -56407,7 +56286,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "b83a1c2d-2133-47f5-99bb-28c1b95ed6d0")
+			(uuid "b83a1c2d-2133-47f5-99bb-28c1b95ed6d2")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -56492,10 +56371,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "349648a2-329b-4328-9435-cbfaab933d83")
+			(uuid "349648a2-329b-4328-9435-cbfaab933d84")
 		)
 		(pin "2"
-			(uuid "777732b0-4955-49fe-915c-178e2f6a29f3")
+			(uuid "777732b0-4955-49fe-915c-178e2f6a29f4")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -56673,7 +56552,7 @@
 			(uuid "df221ba6-5299-4faa-b9a0-b5af93d31543")
 		)
 		(pin "6"
-			(uuid "79310d3f-40e8-4f55-9907-e8d01e314063")
+			(uuid "79310d3f-40e8-4f55-9907-e8d01e314067")
 		)
 		(pin "1"
 			(uuid "2d90ff89-478b-4e6a-8960-4439c0a09b7b")
@@ -56691,13 +56570,13 @@
 			(uuid "7228bbbc-efa9-4c4d-a896-36404d78f38d")
 		)
 		(pin "11"
-			(uuid "910a6f58-3cfb-48cd-94b2-96a7f1483eb6")
+			(uuid "910a6f58-3cfb-48cd-94b2-96a7f1483eba")
 		)
 		(pin "2"
-			(uuid "b83d8b28-2fe0-4310-b3e0-0a1a2ccd1202")
+			(uuid "b83d8b28-2fe0-4310-b3e0-0a1a2ccd1206")
 		)
 		(pin "4"
-			(uuid "a17da3d6-8ff2-4aca-85db-e39bd082a0a0")
+			(uuid "a17da3d6-8ff2-4aca-85db-e39bd082a0a4")
 		)
 		(pin "3"
 			(uuid "1ec00707-0906-4484-9774-cc379319bdac")
@@ -56715,93 +56594,6 @@
 			(project "Input_Phono_Line"
 				(path "/cfde456e-75a2-4dbc-bc4d-2dbf1bf2312a"
 					(reference "U1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 224.79 207.01 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ad912ad7-29ea-4619-b7dc-6b4078308bad")
-		(property "Reference" "Z235"
-			(at 224.79 203.2 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" ""
-			(at 224.79 203.2 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 224.79 208.788 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 224.79 207.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 224.79 207.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "aa351bbd-62f0-457a-bc83-c5151e49edff")
-		)
-		(pin "1"
-			(uuid "c2e99c86-d624-4ee7-b567-36c4c456e0ed")
-		)
-		(instances
-			(project "Pre_Amp"
-				(path "/81a92cd6-862a-4567-ad33-f8a3bc120591"
-					(reference "Z235")
-					(unit 1)
-				)
-			)
-			(project "Input_Phono_Line"
-				(path "/cfde456e-75a2-4dbc-bc4d-2dbf1bf2312a"
-					(reference "Z39")
 					(unit 1)
 				)
 			)
@@ -56961,10 +56753,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "f1c8f588-7c09-4b83-bb2a-646f0bf4b436")
+			(uuid "f1c8f588-7c09-4b83-bb2a-646f0bf4b438")
 		)
 		(pin "2"
-			(uuid "96d0d6db-8299-4382-ac43-1b3a20f1b6fa")
+			(uuid "96d0d6db-8299-4382-ac43-1b3a20f1b6fc")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -57049,7 +56841,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "978a98ff-c810-4aac-9954-32e93fd05991")
+			(uuid "978a98ff-c810-4aac-9954-32e93fd05994")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -57132,10 +56924,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "e5a1285e-f504-485c-a42e-782da0613104")
+			(uuid "e5a1285e-f504-485c-a42e-782da0613107")
 		)
 		(pin "1"
-			(uuid "2fa549ec-5540-4719-8613-c902f3c9638a")
+			(uuid "2fa549ec-5540-4719-8613-c902f3c9638d")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -57391,7 +57183,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "ae26f828-003b-44c3-a6cd-f2144222c0e3")
+			(uuid "ae26f828-003b-44c3-a6cd-f2144222c0e6")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -57557,46 +57349,46 @@
 			)
 		)
 		(pin "10"
-			(uuid "e4f28240-aedc-457a-a68b-671e8610c53e")
+			(uuid "e4f28240-aedc-457a-a68b-671e8610c540")
 		)
 		(pin "6"
-			(uuid "d96df9a5-77c8-470d-afaf-ef87b999b7e3")
+			(uuid "d96df9a5-77c8-470d-afaf-ef87b999b7e5")
 		)
 		(pin "4"
-			(uuid "c7e4cba3-c105-4285-8a76-702cf2388272")
+			(uuid "c7e4cba3-c105-4285-8a76-702cf2388274")
 		)
 		(pin "13"
-			(uuid "4ee24bd3-db7d-4062-91a8-61ce3f194e42")
+			(uuid "4ee24bd3-db7d-4062-91a8-61ce3f194e44")
 		)
 		(pin "12"
-			(uuid "d7a842b5-fef5-4dd3-a7ee-a739c7420dac")
+			(uuid "d7a842b5-fef5-4dd3-a7ee-a739c7420dae")
 		)
 		(pin "14"
-			(uuid "bc79b78c-54bf-428e-a854-0ef38b514c48")
+			(uuid "bc79b78c-54bf-428e-a854-0ef38b514c4a")
 		)
 		(pin "9"
-			(uuid "6797d19f-d3e1-45dc-83c3-ed53fd8280bf")
+			(uuid "6797d19f-d3e1-45dc-83c3-ed53fd8280c1")
 		)
 		(pin "8"
-			(uuid "fb3d0e98-6a30-445b-bc14-852d1c1eda5d")
+			(uuid "fb3d0e98-6a30-445b-bc14-852d1c1eda5f")
 		)
 		(pin "5"
-			(uuid "8b66d526-af02-4934-930b-f66fdafe55cf")
+			(uuid "8b66d526-af02-4934-930b-f66fdafe55d1")
 		)
 		(pin "2"
-			(uuid "e5596013-b359-445b-aff7-a8e4c487afb9")
+			(uuid "e5596013-b359-445b-aff7-a8e4c487afbb")
 		)
 		(pin "1"
-			(uuid "fecc481d-4d85-49cc-bdcb-1cb7dd9e2bf5")
+			(uuid "fecc481d-4d85-49cc-bdcb-1cb7dd9e2bf7")
 		)
 		(pin "11"
-			(uuid "fa7c6d6b-17cb-4681-b7fb-15395855ae26")
+			(uuid "fa7c6d6b-17cb-4681-b7fb-15395855ae28")
 		)
 		(pin "3"
-			(uuid "9cc79313-d95a-4e7c-bb85-06c2585cd354")
+			(uuid "9cc79313-d95a-4e7c-bb85-06c2585cd356")
 		)
 		(pin "7"
-			(uuid "b909cdfb-ebba-4788-8fdf-6479f161ab3d")
+			(uuid "b909cdfb-ebba-4788-8fdf-6479f161ab3f")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -57766,7 +57558,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "65895556-3bdd-4fef-91b3-dd8228f9a060")
+			(uuid "65895556-3bdd-4fef-91b3-dd8228f9a063")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -57849,10 +57641,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "1a456f72-c29d-4e66-bd03-aa14013a08b9")
+			(uuid "1a456f72-c29d-4e66-bd03-aa14013a08ba")
 		)
 		(pin "1"
-			(uuid "1fd6e974-d0c5-424f-9316-52af8d241c21")
+			(uuid "1fd6e974-d0c5-424f-9316-52af8d241c22")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -57935,46 +57727,46 @@
 			)
 		)
 		(pin "8"
-			(uuid "0a57dbce-4559-4b83-86c6-a5d51655a4c5")
+			(uuid "0a57dbce-4559-4b83-86c6-a5d51655a4c9")
 		)
 		(pin "7"
-			(uuid "58c11c10-ac92-4759-9be9-c4051fa03523")
+			(uuid "58c11c10-ac92-4759-9be9-c4051fa03527")
 		)
 		(pin "10"
-			(uuid "df221ba6-5299-4faa-b9a0-b5af93d3153b")
+			(uuid "df221ba6-5299-4faa-b9a0-b5af93d3153f")
 		)
 		(pin "6"
-			(uuid "79310d3f-40e8-4f55-9907-e8d01e31405b")
+			(uuid "79310d3f-40e8-4f55-9907-e8d01e31405f")
 		)
 		(pin "1"
-			(uuid "2d90ff89-478b-4e6a-8960-4439c0a09b73")
+			(uuid "2d90ff89-478b-4e6a-8960-4439c0a09b77")
 		)
 		(pin "13"
-			(uuid "b1e7159b-c193-40c6-b9b0-4cf3052e87eb")
+			(uuid "b1e7159b-c193-40c6-b9b0-4cf3052e87ee")
 		)
 		(pin "14"
-			(uuid "100240e3-b602-493c-9e2b-4980803c7446")
+			(uuid "100240e3-b602-493c-9e2b-4980803c7449")
 		)
 		(pin "9"
-			(uuid "d2a4416b-d7b1-4176-b6b8-9ed7c795f065")
+			(uuid "d2a4416b-d7b1-4176-b6b8-9ed7c795f069")
 		)
 		(pin "5"
-			(uuid "7228bbbc-efa9-4c4d-a896-36404d78f385")
+			(uuid "7228bbbc-efa9-4c4d-a896-36404d78f389")
 		)
 		(pin "11"
-			(uuid "910a6f58-3cfb-48cd-94b2-96a7f1483eae")
+			(uuid "910a6f58-3cfb-48cd-94b2-96a7f1483eb2")
 		)
 		(pin "2"
-			(uuid "b83d8b28-2fe0-4310-b3e0-0a1a2ccd11fa")
+			(uuid "b83d8b28-2fe0-4310-b3e0-0a1a2ccd11fe")
 		)
 		(pin "4"
-			(uuid "a17da3d6-8ff2-4aca-85db-e39bd082a098")
+			(uuid "a17da3d6-8ff2-4aca-85db-e39bd082a09c")
 		)
 		(pin "3"
-			(uuid "1ec00707-0906-4484-9774-cc379319bda4")
+			(uuid "1ec00707-0906-4484-9774-cc379319bda8")
 		)
 		(pin "12"
-			(uuid "ad6f2dce-0dd1-4819-bd09-6f007b97be1b")
+			(uuid "ad6f2dce-0dd1-4819-bd09-6f007b97be1e")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -58059,7 +57851,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "d26dd4b1-f496-4305-b2ae-513703ead914")
+			(uuid "d26dd4b1-f496-4305-b2ae-513703ead916")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -58145,46 +57937,46 @@
 			)
 		)
 		(pin "8"
-			(uuid "290f3ffe-a34a-49a2-9f27-d823fc6136a4")
+			(uuid "290f3ffe-a34a-49a2-9f27-d823fc6136a8")
 		)
 		(pin "5"
-			(uuid "15fcbe39-d8b5-421d-85b2-686764b8b13e")
+			(uuid "15fcbe39-d8b5-421d-85b2-686764b8b140")
 		)
 		(pin "9"
-			(uuid "715b8116-57d3-4b46-9d96-974da173d33e")
+			(uuid "715b8116-57d3-4b46-9d96-974da173d342")
 		)
 		(pin "4"
-			(uuid "897b76bb-f3d3-427e-b31b-ce6b42d8e6c3")
+			(uuid "897b76bb-f3d3-427e-b31b-ce6b42d8e6c5")
 		)
 		(pin "1"
-			(uuid "397f71d4-09b0-47f0-addf-330372517b16")
+			(uuid "397f71d4-09b0-47f0-addf-330372517b18")
 		)
 		(pin "6"
-			(uuid "1c5a0b06-c752-4434-bb6f-ff680de79125")
+			(uuid "1c5a0b06-c752-4434-bb6f-ff680de79129")
 		)
 		(pin "11"
-			(uuid "6167329d-0bca-4fad-af04-2102c7745283")
+			(uuid "6167329d-0bca-4fad-af04-2102c7745287")
 		)
 		(pin "3"
-			(uuid "d7d40872-faaa-47ee-8e62-1074af4a2084")
+			(uuid "d7d40872-faaa-47ee-8e62-1074af4a2086")
 		)
 		(pin "2"
-			(uuid "a014247d-068c-4a6f-9dcb-57e9d698efff")
+			(uuid "a014247d-068c-4a6f-9dcb-57e9d698f003")
 		)
 		(pin "10"
-			(uuid "f76e5e8a-fb83-4913-8fb0-9ffc6e796757")
+			(uuid "f76e5e8a-fb83-4913-8fb0-9ffc6e79675b")
 		)
 		(pin "7"
-			(uuid "2be5dcf0-5620-43ec-8845-d531043d64d8")
+			(uuid "2be5dcf0-5620-43ec-8845-d531043d64dc")
 		)
 		(pin "14"
-			(uuid "a63f28ce-71cf-4b79-a62a-e07686dd98fd")
+			(uuid "a63f28ce-71cf-4b79-a62a-e07686dd98ff")
 		)
 		(pin "12"
-			(uuid "c101a861-06e2-4744-8c0d-56f57b3f9af6")
+			(uuid "c101a861-06e2-4744-8c0d-56f57b3f9af8")
 		)
 		(pin "13"
-			(uuid "0f788eab-3340-4c01-a944-38e928aff1e3")
+			(uuid "0f788eab-3340-4c01-a944-38e928aff1e5")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -58443,7 +58235,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "792e28d3-f1d1-482b-ae6f-768b68008bd9")
+			(uuid "792e28d3-f1d1-482b-ae6f-768b68008bdb")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -58613,10 +58405,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "8f776103-5e36-4455-85cc-a6b20e1e9b04")
+			(uuid "8f776103-5e36-4455-85cc-a6b20e1e9b07")
 		)
 		(pin "1"
-			(uuid "66a3b614-0ca5-4dae-bccd-003ff34e7089")
+			(uuid "66a3b614-0ca5-4dae-bccd-003ff34e708c")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -58701,10 +58493,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "1f2fc662-a974-4bc2-a5b6-810d75c601e6")
+			(uuid "1f2fc662-a974-4bc2-a5b6-810d75c601e7")
 		)
 		(pin "1"
-			(uuid "07f472f1-e509-4680-9e90-0a0a1aea0130")
+			(uuid "07f472f1-e509-4680-9e90-0a0a1aea0131")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -58789,10 +58581,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "855fbbd7-9a55-43d8-aa64-2463a80de17a")
+			(uuid "855fbbd7-9a55-43d8-aa64-2463a80de17c")
 		)
 		(pin "2"
-			(uuid "af5d7386-fbc3-4d7c-96de-b2efdf43c08b")
+			(uuid "af5d7386-fbc3-4d7c-96de-b2efdf43c08d")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -59052,10 +58844,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "b9b2cf50-37d1-49aa-9cbe-214e15b91640")
+			(uuid "b9b2cf50-37d1-49aa-9cbe-214e15b91641")
 		)
 		(pin "2"
-			(uuid "c0fc3215-c76a-42e6-a510-819f4fefe001")
+			(uuid "c0fc3215-c76a-42e6-a510-819f4fefe002")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -59228,7 +59020,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "7f70f413-1d84-4d15-9c59-c16735938ecb")
+			(uuid "7f70f413-1d84-4d15-9c59-c16735938ecd")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -59398,10 +59190,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "327e335e-fafa-428f-9080-74105c20432b")
+			(uuid "327e335e-fafa-428f-9080-74105c20432c")
 		)
 		(pin "2"
-			(uuid "87d7e04d-9161-4cf1-9428-5b655c4dfd3f")
+			(uuid "87d7e04d-9161-4cf1-9428-5b655c4dfd40")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -59484,10 +59276,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "f2dcb0cf-1d17-4841-b740-e1dba32f460c")
+			(uuid "f2dcb0cf-1d17-4841-b740-e1dba32f460f")
 		)
 		(pin "1"
-			(uuid "5ba5f8a7-dfe8-43ac-bc11-0c49cd31cfc0")
+			(uuid "5ba5f8a7-dfe8-43ac-bc11-0c49cd31cfc3")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -59953,10 +59745,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "0f0c7fea-2f14-469d-8b23-ab26bbb12ca9")
+			(uuid "0f0c7fea-2f14-469d-8b23-ab26bbb12cac")
 		)
 		(pin "1"
-			(uuid "fe063c74-e302-4425-a95c-0d34ded3128e")
+			(uuid "fe063c74-e302-4425-a95c-0d34ded31291")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -60041,7 +59833,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "e967accc-431b-4f80-8b9d-402f6afbe914")
+			(uuid "e967accc-431b-4f80-8b9d-402f6afbe917")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -60124,10 +59916,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "87cfc9a4-8483-4c62-a63c-f05d1666163d")
+			(uuid "87cfc9a4-8483-4c62-a63c-f05d16661640")
 		)
 		(pin "1"
-			(uuid "e7a83bd6-561a-4cba-8d44-fdc23b790014")
+			(uuid "e7a83bd6-561a-4cba-8d44-fdc23b790017")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -60588,10 +60380,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "49159f4a-65d9-4b9e-8103-da1380b734aa")
+			(uuid "49159f4a-65d9-4b9e-8103-da1380b734ad")
 		)
 		(pin "1"
-			(uuid "c1bbb476-6ac2-47e1-9469-0e380a047046")
+			(uuid "c1bbb476-6ac2-47e1-9469-0e380a047049")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -60675,46 +60467,46 @@
 			)
 		)
 		(pin "8"
-			(uuid "82d80a4e-aea9-44b9-8c52-14d53bde8b3f")
+			(uuid "82d80a4e-aea9-44b9-8c52-14d53bde8b41")
 		)
 		(pin "4"
-			(uuid "1db9445f-5c5f-451f-baec-5b14e07c973d")
+			(uuid "1db9445f-5c5f-451f-baec-5b14e07c973f")
 		)
 		(pin "3"
-			(uuid "464ebf64-ca55-468a-8323-e6852052fd11")
+			(uuid "464ebf64-ca55-468a-8323-e6852052fd13")
 		)
 		(pin "5"
-			(uuid "17377787-1e44-4993-8a8d-4f7614a78819")
+			(uuid "17377787-1e44-4993-8a8d-4f7614a7881b")
 		)
 		(pin "1"
-			(uuid "5e4a56e2-ff03-4fe6-a228-99a5b815c9b6")
+			(uuid "5e4a56e2-ff03-4fe6-a228-99a5b815c9b8")
 		)
 		(pin "2"
-			(uuid "3cac4a3c-3280-401f-b2ff-4bad457bcd73")
+			(uuid "3cac4a3c-3280-401f-b2ff-4bad457bcd75")
 		)
 		(pin "7"
-			(uuid "2cd834a5-4f94-4913-a826-86b43119f0a0")
+			(uuid "2cd834a5-4f94-4913-a826-86b43119f0a2")
 		)
 		(pin "6"
-			(uuid "c439b4e3-e2c8-4968-9a42-ab4e8aa4f810")
+			(uuid "c439b4e3-e2c8-4968-9a42-ab4e8aa4f812")
 		)
 		(pin "10"
-			(uuid "45b3ab07-8ccc-4f89-950a-ba0fa8d1fc33")
+			(uuid "45b3ab07-8ccc-4f89-950a-ba0fa8d1fc35")
 		)
 		(pin "9"
-			(uuid "b3a5ef84-b317-420b-ab8f-db2bb477f03b")
+			(uuid "b3a5ef84-b317-420b-ab8f-db2bb477f03d")
 		)
 		(pin "14"
-			(uuid "bb4a59de-4b28-4499-9403-aa0302577f22")
+			(uuid "bb4a59de-4b28-4499-9403-aa0302577f24")
 		)
 		(pin "11"
-			(uuid "168a6822-c326-430a-993b-fe122546eabd")
+			(uuid "168a6822-c326-430a-993b-fe122546eabf")
 		)
 		(pin "13"
-			(uuid "b75e7ba2-1cd8-43f7-ab84-04fbb032a4d3")
+			(uuid "b75e7ba2-1cd8-43f7-ab84-04fbb032a4d5")
 		)
 		(pin "12"
-			(uuid "998c62fd-3ab2-41a0-ba72-2c1828751f60")
+			(uuid "998c62fd-3ab2-41a0-ba72-2c1828751f62")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -60882,10 +60674,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "27ccdc00-ed96-4d03-88b6-73846337616c")
+			(uuid "27ccdc00-ed96-4d03-88b6-73846337616f")
 		)
 		(pin "1"
-			(uuid "2d07e54f-4758-4a3f-bcf1-d51a08de1b7c")
+			(uuid "2d07e54f-4758-4a3f-bcf1-d51a08de1b7f")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -61055,10 +60847,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "fd4b5e20-04a4-466b-9948-aea08b259113")
+			(uuid "fd4b5e20-04a4-466b-9948-aea08b259116")
 		)
 		(pin "1"
-			(uuid "eafb6e1a-9828-4268-a26d-59a90d125705")
+			(uuid "eafb6e1a-9828-4268-a26d-59a90d125708")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -61143,7 +60935,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "abb4dad9-f904-4563-b62a-403647f61a56")
+			(uuid "abb4dad9-f904-4563-b62a-403647f61a59")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -61398,10 +61190,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "d39dcc81-b304-4af1-9619-74b267858552")
+			(uuid "d39dcc81-b304-4af1-9619-74b267858555")
 		)
 		(pin "1"
-			(uuid "8c9a0781-0eb3-4ab5-a2e7-5510c6f6339a")
+			(uuid "8c9a0781-0eb3-4ab5-a2e7-5510c6f6339d")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -61571,7 +61363,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "39add765-81d8-40a5-982b-da7512cd302c")
+			(uuid "39add765-81d8-40a5-982b-da7512cd302f")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -61654,46 +61446,46 @@
 			)
 		)
 		(pin "8"
-			(uuid "82d80a4e-aea9-44b9-8c52-14d53bde8b39")
+			(uuid "82d80a4e-aea9-44b9-8c52-14d53bde8b3c")
 		)
 		(pin "12"
-			(uuid "3c779ea8-e1ba-446f-a1ec-9527af881370")
+			(uuid "3c779ea8-e1ba-446f-a1ec-9527af881373")
 		)
 		(pin "4"
-			(uuid "1db9445f-5c5f-451f-baec-5b14e07c9734")
+			(uuid "1db9445f-5c5f-451f-baec-5b14e07c9737")
 		)
 		(pin "10"
-			(uuid "464ebf64-ca55-468a-8323-e6852052fd0e")
+			(uuid "464ebf64-ca55-468a-8323-e6852052fd14")
 		)
 		(pin "2"
-			(uuid "813f1849-7985-479c-a6e5-fad39e203b05")
+			(uuid "813f1849-7985-479c-a6e5-fad39e203b08")
 		)
 		(pin "5"
-			(uuid "5e4a56e2-ff03-4fe6-a228-99a5b815c9b3")
+			(uuid "5e4a56e2-ff03-4fe6-a228-99a5b815c9b9")
 		)
 		(pin "9"
-			(uuid "3cac4a3c-3280-401f-b2ff-4bad457bcd6d")
+			(uuid "3cac4a3c-3280-401f-b2ff-4bad457bcd70")
 		)
 		(pin "7"
-			(uuid "2cd834a5-4f94-4913-a826-86b43119f09a")
+			(uuid "2cd834a5-4f94-4913-a826-86b43119f09d")
 		)
 		(pin "6"
-			(uuid "c439b4e3-e2c8-4968-9a42-ab4e8aa4f80a")
+			(uuid "c439b4e3-e2c8-4968-9a42-ab4e8aa4f80d")
 		)
 		(pin "1"
-			(uuid "1994a62a-aeaf-4061-9242-a5bc48475807")
+			(uuid "1994a62a-aeaf-4061-9242-a5bc4847580a")
 		)
 		(pin "3"
-			(uuid "8203f0b9-9652-4f1e-8671-f0028bc806d6")
+			(uuid "8203f0b9-9652-4f1e-8671-f0028bc806d9")
 		)
 		(pin "14"
-			(uuid "2af89bab-7e7a-4d15-91eb-9b52728c4d8c")
+			(uuid "2af89bab-7e7a-4d15-91eb-9b52728c4d8f")
 		)
 		(pin "11"
-			(uuid "168a6822-c326-430a-993b-fe122546eab4")
+			(uuid "168a6822-c326-430a-993b-fe122546eab7")
 		)
 		(pin "13"
-			(uuid "885ba83a-9716-444e-b876-1d6c81815bae")
+			(uuid "885ba83a-9716-444e-b876-1d6c81815bb1")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -61777,46 +61569,46 @@
 			)
 		)
 		(pin "5"
-			(uuid "bc5d13e4-78c6-459d-970e-bd271ccd023e")
+			(uuid "bc5d13e4-78c6-459d-970e-bd271ccd0241")
 		)
 		(pin "7"
-			(uuid "725f5010-31d6-434f-baa5-a4059d7f3b0d")
+			(uuid "725f5010-31d6-434f-baa5-a4059d7f3b10")
 		)
 		(pin "6"
-			(uuid "b2a008ee-e2e6-459a-90c7-1b4520517e0c")
+			(uuid "b2a008ee-e2e6-459a-90c7-1b4520517e0f")
 		)
 		(pin "1"
-			(uuid "4f4a92f0-2875-4123-b407-4ca2c143c738")
+			(uuid "4f4a92f0-2875-4123-b407-4ca2c143c73b")
 		)
 		(pin "2"
-			(uuid "a25fe156-c12e-4a8a-af34-2975e4ce8f1f")
+			(uuid "a25fe156-c12e-4a8a-af34-2975e4ce8f22")
 		)
 		(pin "14"
-			(uuid "72c49d52-f788-4e26-9b88-77c63f32a0fc")
+			(uuid "72c49d52-f788-4e26-9b88-77c63f32a0ff")
 		)
 		(pin "3"
-			(uuid "495fdc6e-8a0c-4c32-9a28-be21800511ce")
+			(uuid "495fdc6e-8a0c-4c32-9a28-be21800511d1")
 		)
 		(pin "4"
-			(uuid "a0d1c01d-2041-442a-a3bf-353490b8cb4c")
+			(uuid "a0d1c01d-2041-442a-a3bf-353490b8cb4f")
 		)
 		(pin "8"
-			(uuid "d34ed7a5-3060-4aa6-8fc1-b0533a59bad6")
+			(uuid "d34ed7a5-3060-4aa6-8fc1-b0533a59bad9")
 		)
 		(pin "9"
-			(uuid "12058b87-6cf9-4e2b-9a43-d16d6f841655")
+			(uuid "12058b87-6cf9-4e2b-9a43-d16d6f841658")
 		)
 		(pin "13"
-			(uuid "03893112-40fe-4a6f-862d-2ae4f8816b28")
+			(uuid "03893112-40fe-4a6f-862d-2ae4f8816b2b")
 		)
 		(pin "11"
-			(uuid "39e5692e-c31c-41cf-8773-ed44c1133989")
+			(uuid "39e5692e-c31c-41cf-8773-ed44c113398c")
 		)
 		(pin "12"
-			(uuid "c50fde23-5032-4642-8c1b-7f59472b44b6")
+			(uuid "c50fde23-5032-4642-8c1b-7f59472b44b9")
 		)
 		(pin "10"
-			(uuid "c364856a-3498-477b-82ba-d5adc61e0117")
+			(uuid "c364856a-3498-477b-82ba-d5adc61e011a")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -62200,7 +61992,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "7f70f413-1d84-4d15-9c59-c16735938ecb")
+			(uuid "7f70f413-1d84-4d15-9c59-c16735938ece")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -62285,7 +62077,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "626307ed-0b18-4eb2-a1d5-f080cad2680c")
+			(uuid "626307ed-0b18-4eb2-a1d5-f080cad2680d")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -62544,10 +62336,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "79b97e86-2cf8-4948-bf48-0c06e9e2529a")
+			(uuid "79b97e86-2cf8-4948-bf48-0c06e9e2529d")
 		)
 		(pin "1"
-			(uuid "ee125473-fee1-48c9-ad24-16360a300418")
+			(uuid "ee125473-fee1-48c9-ad24-16360a30041b")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -62632,7 +62424,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "b83a1c2d-2133-47f5-99bb-28c1b95ed6d0")
+			(uuid "b83a1c2d-2133-47f5-99bb-28c1b95ed6d3")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -62644,6 +62436,88 @@
 			(project "Pre_Amp"
 				(path "/81a92cd6-862a-4567-ad33-f8a3bc120591"
 					(reference "#PWR0196")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 218.44 214.63 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c900fa85-fc25-4269-9fcd-d349f20cd699")
+		(property "Reference" "D105"
+			(at 220.98 214.6299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" ""
+			(at 214.63 214.63 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 220.218 214.63 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 218.44 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c34f8c30-48fc-4bc4-a791-8dbffc547abf")
+		)
+		(pin "1"
+			(uuid "6e2d2901-e6e1-49c5-ae6a-f64fc0a229ff")
+		)
+		(instances
+			(project "Pre_Amp"
+				(path "/81a92cd6-862a-4567-ad33-f8a3bc120591"
+					(reference "D105")
 					(unit 1)
 				)
 			)
@@ -62801,10 +62675,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "d9af05c1-0047-4ca6-9b27-22e5d1d1385d")
+			(uuid "d9af05c1-0047-4ca6-9b27-22e5d1d13860")
 		)
 		(pin "1"
-			(uuid "22fc1fbb-3687-412e-b028-cdbd83ff4c58")
+			(uuid "22fc1fbb-3687-412e-b028-cdbd83ff4c5b")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -62888,46 +62762,46 @@
 			)
 		)
 		(pin "10"
-			(uuid "33c9a53d-e820-4340-a7f0-971b4299d010")
+			(uuid "33c9a53d-e820-4340-a7f0-971b4299d012")
 		)
 		(pin "14"
-			(uuid "236712b2-a283-47aa-b035-03402f9db7e1")
+			(uuid "236712b2-a283-47aa-b035-03402f9db7e3")
 		)
 		(pin "4"
-			(uuid "5114c350-1ac4-40e3-8a9f-f491283a4196")
+			(uuid "5114c350-1ac4-40e3-8a9f-f491283a4198")
 		)
 		(pin "6"
-			(uuid "f9fd2215-81a6-4dcc-bbf2-f7888ad69c4d")
+			(uuid "f9fd2215-81a6-4dcc-bbf2-f7888ad69c4f")
 		)
 		(pin "2"
-			(uuid "0c855cab-1843-4da4-9808-0a46babbf8d2")
+			(uuid "0c855cab-1843-4da4-9808-0a46babbf8d4")
 		)
 		(pin "12"
-			(uuid "868bebd2-b3ba-49fc-8d78-72543e5ab153")
+			(uuid "868bebd2-b3ba-49fc-8d78-72543e5ab155")
 		)
 		(pin "8"
-			(uuid "a827151d-e2fa-404b-bdf3-0a87763da450")
+			(uuid "a827151d-e2fa-404b-bdf3-0a87763da452")
 		)
 		(pin "11"
-			(uuid "c14fd299-3949-4df6-9750-6aa9ab8119e8")
+			(uuid "c14fd299-3949-4df6-9750-6aa9ab8119ea")
 		)
 		(pin "9"
-			(uuid "1bbcca2f-19a9-43f4-a8e3-136b3fde35b7")
+			(uuid "1bbcca2f-19a9-43f4-a8e3-136b3fde35b9")
 		)
 		(pin "13"
-			(uuid "6e6ae901-f1b2-4dea-b8b3-5208f78986e5")
+			(uuid "6e6ae901-f1b2-4dea-b8b3-5208f78986e7")
 		)
 		(pin "7"
-			(uuid "5b0fa790-c638-41f4-899c-5aed690b3197")
+			(uuid "5b0fa790-c638-41f4-899c-5aed690b3199")
 		)
 		(pin "5"
-			(uuid "770cee32-3a30-4b10-9297-7a92064dfc42")
+			(uuid "770cee32-3a30-4b10-9297-7a92064dfc44")
 		)
 		(pin "3"
-			(uuid "041882ad-a402-4bbd-ba5e-ddd69da71469")
+			(uuid "041882ad-a402-4bbd-ba5e-ddd69da7146b")
 		)
 		(pin "1"
-			(uuid "6100e58c-086f-4fa3-8282-779d3983e0f4")
+			(uuid "6100e58c-086f-4fa3-8282-779d3983e0f6")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -63352,46 +63226,46 @@
 			)
 		)
 		(pin "1"
-			(uuid "c98bfa0f-50b2-428a-900b-bdd792c9cd43")
+			(uuid "c98bfa0f-50b2-428a-900b-bdd792c9cd4a")
 		)
 		(pin "2"
-			(uuid "2a6164ec-e347-4fdc-aef7-0b51b9643f29")
+			(uuid "2a6164ec-e347-4fdc-aef7-0b51b9643f30")
 		)
 		(pin "8"
-			(uuid "f8c1fab4-ce30-41e8-afeb-a24d91f9b024")
+			(uuid "f8c1fab4-ce30-41e8-afeb-a24d91f9b02b")
 		)
 		(pin "4"
-			(uuid "b6342c75-885a-409e-bb69-f5673b4ec158")
+			(uuid "b6342c75-885a-409e-bb69-f5673b4ec15b")
 		)
 		(pin "11"
-			(uuid "a11a8172-7081-442b-aae6-63d14a9bad1a")
+			(uuid "a11a8172-7081-442b-aae6-63d14a9bad1d")
 		)
 		(pin "3"
-			(uuid "b4b5c106-b7b5-4310-8476-0be156ed01e5")
+			(uuid "b4b5c106-b7b5-4310-8476-0be156ed01ec")
 		)
 		(pin "14"
-			(uuid "13d05549-3b0f-47ba-bd23-c76f5ffc9a35")
+			(uuid "13d05549-3b0f-47ba-bd23-c76f5ffc9a3c")
 		)
 		(pin "5"
-			(uuid "a2d76168-abd1-4cd8-86b4-9a1b6f3bf8ec")
+			(uuid "a2d76168-abd1-4cd8-86b4-9a1b6f3bf8f3")
 		)
 		(pin "6"
-			(uuid "e948971b-aa86-456c-9e91-e704755a255a")
+			(uuid "e948971b-aa86-456c-9e91-e704755a2561")
 		)
 		(pin "7"
-			(uuid "0fefa10a-3503-4315-98b8-3a97093d6c65")
+			(uuid "0fefa10a-3503-4315-98b8-3a97093d6c6c")
 		)
 		(pin "9"
-			(uuid "911b3a01-01f4-404c-98f5-d8fef94f27bc")
+			(uuid "911b3a01-01f4-404c-98f5-d8fef94f27c3")
 		)
 		(pin "10"
-			(uuid "396b952e-73b3-4b18-b9cd-313651cb9aef")
+			(uuid "396b952e-73b3-4b18-b9cd-313651cb9af6")
 		)
 		(pin "13"
-			(uuid "f627efef-e5f3-4516-b91f-6240e6337bb0")
+			(uuid "f627efef-e5f3-4516-b91f-6240e6337bb7")
 		)
 		(pin "12"
-			(uuid "dfe235de-f974-4445-8df8-22ffd429ecd5")
+			(uuid "dfe235de-f974-4445-8df8-22ffd429ecdc")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -63674,10 +63548,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "8936dea4-433f-4f6a-bd9b-d98b15dfd662")
+			(uuid "8936dea4-433f-4f6a-bd9b-d98b15dfd664")
 		)
 		(pin "1"
-			(uuid "59e18649-6d8a-4221-95a8-47d1aff68e2c")
+			(uuid "59e18649-6d8a-4221-95a8-47d1aff68e2e")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -63761,7 +63635,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "f1491b89-4efd-42d6-b53a-9320d4b6f138")
+			(uuid "f1491b89-4efd-42d6-b53a-9320d4b6f13a")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -63846,10 +63720,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "1f2fc662-a974-4bc2-a5b6-810d75c601e6")
+			(uuid "1f2fc662-a974-4bc2-a5b6-810d75c601e8")
 		)
 		(pin "1"
-			(uuid "07f472f1-e509-4680-9e90-0a0a1aea0130")
+			(uuid "07f472f1-e509-4680-9e90-0a0a1aea0132")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -64677,46 +64551,46 @@
 			)
 		)
 		(pin "10"
-			(uuid "33c9a53d-e820-4340-a7f0-971b4299d010")
+			(uuid "33c9a53d-e820-4340-a7f0-971b4299d013")
 		)
 		(pin "14"
-			(uuid "236712b2-a283-47aa-b035-03402f9db7e1")
+			(uuid "236712b2-a283-47aa-b035-03402f9db7e4")
 		)
 		(pin "4"
-			(uuid "5114c350-1ac4-40e3-8a9f-f491283a4196")
+			(uuid "5114c350-1ac4-40e3-8a9f-f491283a4199")
 		)
 		(pin "6"
-			(uuid "f9fd2215-81a6-4dcc-bbf2-f7888ad69c4d")
+			(uuid "f9fd2215-81a6-4dcc-bbf2-f7888ad69c50")
 		)
 		(pin "2"
-			(uuid "0c855cab-1843-4da4-9808-0a46babbf8d2")
+			(uuid "0c855cab-1843-4da4-9808-0a46babbf8d5")
 		)
 		(pin "12"
-			(uuid "868bebd2-b3ba-49fc-8d78-72543e5ab153")
+			(uuid "868bebd2-b3ba-49fc-8d78-72543e5ab156")
 		)
 		(pin "8"
-			(uuid "a827151d-e2fa-404b-bdf3-0a87763da450")
+			(uuid "a827151d-e2fa-404b-bdf3-0a87763da453")
 		)
 		(pin "11"
-			(uuid "c14fd299-3949-4df6-9750-6aa9ab8119e8")
+			(uuid "c14fd299-3949-4df6-9750-6aa9ab8119eb")
 		)
 		(pin "9"
-			(uuid "1bbcca2f-19a9-43f4-a8e3-136b3fde35b7")
+			(uuid "1bbcca2f-19a9-43f4-a8e3-136b3fde35ba")
 		)
 		(pin "13"
-			(uuid "6e6ae901-f1b2-4dea-b8b3-5208f78986e5")
+			(uuid "6e6ae901-f1b2-4dea-b8b3-5208f78986e8")
 		)
 		(pin "7"
-			(uuid "5b0fa790-c638-41f4-899c-5aed690b3197")
+			(uuid "5b0fa790-c638-41f4-899c-5aed690b319a")
 		)
 		(pin "5"
-			(uuid "770cee32-3a30-4b10-9297-7a92064dfc42")
+			(uuid "770cee32-3a30-4b10-9297-7a92064dfc45")
 		)
 		(pin "3"
-			(uuid "041882ad-a402-4bbd-ba5e-ddd69da71469")
+			(uuid "041882ad-a402-4bbd-ba5e-ddd69da7146c")
 		)
 		(pin "1"
-			(uuid "6100e58c-086f-4fa3-8282-779d3983e0f4")
+			(uuid "6100e58c-086f-4fa3-8282-779d3983e0f7")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -64801,10 +64675,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "e95956ad-7919-4531-bf15-0dd2f37551e5")
+			(uuid "e95956ad-7919-4531-bf15-0dd2f37551e7")
 		)
 		(pin "1"
-			(uuid "e2d5c51f-2e42-4a6f-ab3a-c26563937a5d")
+			(uuid "e2d5c51f-2e42-4a6f-ab3a-c26563937a5f")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -64975,7 +64849,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "a7084cf2-4350-45f0-b269-6394335fdde2")
+			(uuid "a7084cf2-4350-45f0-b269-6394335fdde4")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -65060,7 +64934,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "99306332-30b8-4dd4-bf26-6796a81d32a3")
+			(uuid "99306332-30b8-4dd4-bf26-6796a81d32a5")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -65145,7 +65019,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "626307ed-0b18-4eb2-a1d5-f080cad2680c")
+			(uuid "626307ed-0b18-4eb2-a1d5-f080cad2680e")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -65232,46 +65106,46 @@
 			)
 		)
 		(pin "8"
-			(uuid "290f3ffe-a34a-49a2-9f27-d823fc6136a3")
+			(uuid "290f3ffe-a34a-49a2-9f27-d823fc6136a9")
 		)
 		(pin "9"
-			(uuid "715b8116-57d3-4b46-9d96-974da173d33d")
+			(uuid "715b8116-57d3-4b46-9d96-974da173d343")
 		)
 		(pin "6"
-			(uuid "1c5a0b06-c752-4434-bb6f-ff680de79124")
+			(uuid "1c5a0b06-c752-4434-bb6f-ff680de7912a")
 		)
 		(pin "11"
-			(uuid "6167329d-0bca-4fad-af04-2102c7745282")
+			(uuid "6167329d-0bca-4fad-af04-2102c7745288")
 		)
 		(pin "4"
-			(uuid "74288238-b02c-4c8a-8ebd-61c06d26229e")
+			(uuid "74288238-b02c-4c8a-8ebd-61c06d2622a1")
 		)
 		(pin "2"
-			(uuid "1ab5ed26-cac6-452b-9e52-0c810d91fa8a")
+			(uuid "1ab5ed26-cac6-452b-9e52-0c810d91fa8d")
 		)
 		(pin "3"
-			(uuid "a014247d-068c-4a6f-9dcb-57e9d698effe")
+			(uuid "a014247d-068c-4a6f-9dcb-57e9d698f004")
 		)
 		(pin "1"
-			(uuid "a1dfa03b-d537-4770-af21-e4b967437249")
+			(uuid "a1dfa03b-d537-4770-af21-e4b96743724c")
 		)
 		(pin "10"
-			(uuid "f76e5e8a-fb83-4913-8fb0-9ffc6e796756")
+			(uuid "f76e5e8a-fb83-4913-8fb0-9ffc6e79675c")
 		)
 		(pin "7"
-			(uuid "2be5dcf0-5620-43ec-8845-d531043d64d7")
+			(uuid "2be5dcf0-5620-43ec-8845-d531043d64dd")
 		)
 		(pin "5"
-			(uuid "f677c7a0-e080-4227-9ecb-e8fbe28f97a6")
+			(uuid "f677c7a0-e080-4227-9ecb-e8fbe28f97a9")
 		)
 		(pin "12"
-			(uuid "ea88fa22-53df-49b0-a14a-4d7bc584ef72")
+			(uuid "ea88fa22-53df-49b0-a14a-4d7bc584ef75")
 		)
 		(pin "13"
-			(uuid "bb1dda6e-5d88-4894-a6d8-91b51a731cc4")
+			(uuid "bb1dda6e-5d88-4894-a6d8-91b51a731cc7")
 		)
 		(pin "14"
-			(uuid "25224196-4696-417b-81f2-52bf22507536")
+			(uuid "25224196-4696-417b-81f2-52bf22507539")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -65355,46 +65229,46 @@
 			)
 		)
 		(pin "8"
-			(uuid "82d80a4e-aea9-44b9-8c52-14d53bde8b3f")
+			(uuid "82d80a4e-aea9-44b9-8c52-14d53bde8b42")
 		)
 		(pin "4"
-			(uuid "1db9445f-5c5f-451f-baec-5b14e07c973d")
+			(uuid "1db9445f-5c5f-451f-baec-5b14e07c9740")
 		)
 		(pin "3"
-			(uuid "464ebf64-ca55-468a-8323-e6852052fd11")
+			(uuid "464ebf64-ca55-468a-8323-e6852052fd15")
 		)
 		(pin "5"
-			(uuid "17377787-1e44-4993-8a8d-4f7614a78819")
+			(uuid "17377787-1e44-4993-8a8d-4f7614a7881c")
 		)
 		(pin "1"
-			(uuid "5e4a56e2-ff03-4fe6-a228-99a5b815c9b6")
+			(uuid "5e4a56e2-ff03-4fe6-a228-99a5b815c9ba")
 		)
 		(pin "2"
-			(uuid "3cac4a3c-3280-401f-b2ff-4bad457bcd73")
+			(uuid "3cac4a3c-3280-401f-b2ff-4bad457bcd76")
 		)
 		(pin "7"
-			(uuid "2cd834a5-4f94-4913-a826-86b43119f0a0")
+			(uuid "2cd834a5-4f94-4913-a826-86b43119f0a3")
 		)
 		(pin "6"
-			(uuid "c439b4e3-e2c8-4968-9a42-ab4e8aa4f810")
+			(uuid "c439b4e3-e2c8-4968-9a42-ab4e8aa4f813")
 		)
 		(pin "10"
-			(uuid "45b3ab07-8ccc-4f89-950a-ba0fa8d1fc33")
+			(uuid "45b3ab07-8ccc-4f89-950a-ba0fa8d1fc36")
 		)
 		(pin "9"
-			(uuid "b3a5ef84-b317-420b-ab8f-db2bb477f03b")
+			(uuid "b3a5ef84-b317-420b-ab8f-db2bb477f03e")
 		)
 		(pin "14"
-			(uuid "bb4a59de-4b28-4499-9403-aa0302577f22")
+			(uuid "bb4a59de-4b28-4499-9403-aa0302577f25")
 		)
 		(pin "11"
-			(uuid "168a6822-c326-430a-993b-fe122546eabd")
+			(uuid "168a6822-c326-430a-993b-fe122546eac0")
 		)
 		(pin "13"
-			(uuid "b75e7ba2-1cd8-43f7-ab84-04fbb032a4d3")
+			(uuid "b75e7ba2-1cd8-43f7-ab84-04fbb032a4d6")
 		)
 		(pin "12"
-			(uuid "998c62fd-3ab2-41a0-ba72-2c1828751f60")
+			(uuid "998c62fd-3ab2-41a0-ba72-2c1828751f63")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -65479,10 +65353,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "976ce6ad-bf81-4f90-b9ef-ac364a00923b")
+			(uuid "976ce6ad-bf81-4f90-b9ef-ac364a00923d")
 		)
 		(pin "1"
-			(uuid "d00f445d-9f42-4549-8e1a-1ac808cc6d66")
+			(uuid "d00f445d-9f42-4549-8e1a-1ac808cc6d68")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -65655,7 +65529,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "f15fe230-3d4c-440a-ac7a-a23aecf1b4cc")
+			(uuid "f15fe230-3d4c-440a-ac7a-a23aecf1b4ce")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -65823,46 +65697,46 @@
 			)
 		)
 		(pin "9"
-			(uuid "f80d089f-afe3-40e7-903d-fe3d5cec2ce9")
+			(uuid "f80d089f-afe3-40e7-903d-fe3d5cec2cec")
 		)
 		(pin "8"
-			(uuid "e2a7a103-bf1f-45c3-97e3-05a010e63989")
+			(uuid "e2a7a103-bf1f-45c3-97e3-05a010e6398c")
 		)
 		(pin "13"
-			(uuid "27a17a5e-4f5d-4293-b444-d4eb109212b8")
+			(uuid "27a17a5e-4f5d-4293-b444-d4eb109212bb")
 		)
 		(pin "12"
-			(uuid "79310d3f-40e8-4f55-9907-e8d01e314063")
+			(uuid "79310d3f-40e8-4f55-9907-e8d01e314068")
 		)
 		(pin "5"
-			(uuid "54d905f2-ec73-46f3-b20a-977904a5c765")
+			(uuid "54d905f2-ec73-46f3-b20a-977904a5c768")
 		)
 		(pin "3"
-			(uuid "df2125c3-a49f-4102-b14a-74362620fc82")
+			(uuid "df2125c3-a49f-4102-b14a-74362620fc85")
 		)
 		(pin "14"
-			(uuid "bd064e6e-75c4-4f42-90a8-216317526a81")
+			(uuid "bd064e6e-75c4-4f42-90a8-216317526a84")
 		)
 		(pin "7"
-			(uuid "d2a4416b-d7b1-4176-b6b8-9ed7c795f06e")
+			(uuid "d2a4416b-d7b1-4176-b6b8-9ed7c795f072")
 		)
 		(pin "1"
-			(uuid "f0c913e6-8866-49e7-916e-f644436766fd")
+			(uuid "f0c913e6-8866-49e7-916e-f64443676700")
 		)
 		(pin "11"
-			(uuid "910a6f58-3cfb-48cd-94b2-96a7f1483eb6")
+			(uuid "910a6f58-3cfb-48cd-94b2-96a7f1483ebb")
 		)
 		(pin "6"
-			(uuid "b83d8b28-2fe0-4310-b3e0-0a1a2ccd1202")
+			(uuid "b83d8b28-2fe0-4310-b3e0-0a1a2ccd1207")
 		)
 		(pin "4"
-			(uuid "a17da3d6-8ff2-4aca-85db-e39bd082a0a0")
+			(uuid "a17da3d6-8ff2-4aca-85db-e39bd082a0a5")
 		)
 		(pin "10"
-			(uuid "7007b95c-2186-4df2-b87a-5ec937b1eed7")
+			(uuid "7007b95c-2186-4df2-b87a-5ec937b1eeda")
 		)
 		(pin "2"
-			(uuid "449319ce-aa3b-4edc-a265-96e705de007d")
+			(uuid "449319ce-aa3b-4edc-a265-96e705de0080")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -65947,10 +65821,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "327e335e-fafa-428f-9080-74105c20432b")
+			(uuid "327e335e-fafa-428f-9080-74105c20432d")
 		)
 		(pin "2"
-			(uuid "87d7e04d-9161-4cf1-9428-5b655c4dfd3f")
+			(uuid "87d7e04d-9161-4cf1-9428-5b655c4dfd41")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -66035,10 +65909,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "e95956ad-7919-4531-bf15-0dd2f37551e5")
+			(uuid "e95956ad-7919-4531-bf15-0dd2f37551e8")
 		)
 		(pin "1"
-			(uuid "e2d5c51f-2e42-4a6f-ab3a-c26563937a5d")
+			(uuid "e2d5c51f-2e42-4a6f-ab3a-c26563937a60")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -66246,7 +66120,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "626307ed-0b18-4eb2-a1d5-f080cad2680c")
+			(uuid "626307ed-0b18-4eb2-a1d5-f080cad2680f")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -66331,10 +66205,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "d8f89e09-6755-4512-a859-1f0a0253e657")
+			(uuid "d8f89e09-6755-4512-a859-1f0a0253e659")
 		)
 		(pin "2"
-			(uuid "f2a273d5-fcc9-42e9-bd60-5f8eb5bca894")
+			(uuid "f2a273d5-fcc9-42e9-bd60-5f8eb5bca896")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -66507,7 +66381,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "5bc15c49-f20d-4513-95bd-384267cd3d82")
+			(uuid "5bc15c49-f20d-4513-95bd-384267cd3d85")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -66591,46 +66465,46 @@
 			)
 		)
 		(pin "1"
-			(uuid "4dfafaf0-717d-408e-b1bd-511f4dc5780d")
+			(uuid "4dfafaf0-717d-408e-b1bd-511f4dc5780f")
 		)
 		(pin "10"
-			(uuid "2645ec6a-d328-4bee-bccf-787b5dc67cfc")
+			(uuid "2645ec6a-d328-4bee-bccf-787b5dc67cfe")
 		)
 		(pin "2"
-			(uuid "022d912b-a9c4-4a9e-a741-7630a290453d")
+			(uuid "022d912b-a9c4-4a9e-a741-7630a290453f")
 		)
 		(pin "6"
-			(uuid "564289ee-e094-4f4e-a945-6dae56a26b32")
+			(uuid "564289ee-e094-4f4e-a945-6dae56a26b34")
 		)
 		(pin "5"
-			(uuid "4627c3e9-9401-440b-8d29-16b85e41f706")
+			(uuid "4627c3e9-9401-440b-8d29-16b85e41f708")
 		)
 		(pin "12"
-			(uuid "aa4baaa2-fd00-4145-80e0-d89ea0c486d7")
+			(uuid "aa4baaa2-fd00-4145-80e0-d89ea0c486d9")
 		)
 		(pin "8"
-			(uuid "9c185003-97d2-4077-8f95-fc1917d3969a")
+			(uuid "9c185003-97d2-4077-8f95-fc1917d3969c")
 		)
 		(pin "13"
-			(uuid "97f7738b-7081-4389-a5c3-49208e3fafae")
+			(uuid "97f7738b-7081-4389-a5c3-49208e3fafb0")
 		)
 		(pin "4"
-			(uuid "c39f2fe7-7cf4-456f-9f22-185f77bbbdfa")
+			(uuid "c39f2fe7-7cf4-456f-9f22-185f77bbbdfc")
 		)
 		(pin "11"
-			(uuid "c8730326-f1b0-49aa-915e-b9f2b1acfcf0")
+			(uuid "c8730326-f1b0-49aa-915e-b9f2b1acfcf2")
 		)
 		(pin "9"
-			(uuid "43a65bc1-fef4-4cf9-808a-8a6dfcfaedea")
+			(uuid "43a65bc1-fef4-4cf9-808a-8a6dfcfaedec")
 		)
 		(pin "14"
-			(uuid "bfdce7d5-4a45-412c-8fe6-2e2da0f1d64a")
+			(uuid "bfdce7d5-4a45-412c-8fe6-2e2da0f1d64c")
 		)
 		(pin "3"
-			(uuid "2d6796ec-6e8e-4e11-864d-c70b02af56e1")
+			(uuid "2d6796ec-6e8e-4e11-864d-c70b02af56e3")
 		)
 		(pin "7"
-			(uuid "3ed163c1-453d-4e01-8fa3-ef3bd86b7e1e")
+			(uuid "3ed163c1-453d-4e01-8fa3-ef3bd86b7e20")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -66799,7 +66673,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "d25c0461-3451-4d1d-9798-cd364a065e0a")
+			(uuid "d25c0461-3451-4d1d-9798-cd364a065e0c")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -67092,7 +66966,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "792e28d3-f1d1-482b-ae6f-768b68008bd9")
+			(uuid "792e28d3-f1d1-482b-ae6f-768b68008bdc")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -67177,10 +67051,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "976ce6ad-bf81-4f90-b9ef-ac364a00923b")
+			(uuid "976ce6ad-bf81-4f90-b9ef-ac364a00923e")
 		)
 		(pin "1"
-			(uuid "d00f445d-9f42-4549-8e1a-1ac808cc6d66")
+			(uuid "d00f445d-9f42-4549-8e1a-1ac808cc6d69")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -67265,7 +67139,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "a7084cf2-4350-45f0-b269-6394335fdde2")
+			(uuid "a7084cf2-4350-45f0-b269-6394335fdde5")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -67348,10 +67222,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "efd063e8-bb3d-4e64-99bd-768e04db7dfa")
+			(uuid "efd063e8-bb3d-4e64-99bd-768e04db7dfd")
 		)
 		(pin "1"
-			(uuid "588f7cc2-6479-43d0-afcc-a2cd168e0c84")
+			(uuid "588f7cc2-6479-43d0-afcc-a2cd168e0c87")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -67434,10 +67308,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "852e3233-198d-48ac-9098-4317e5a45dc0")
+			(uuid "852e3233-198d-48ac-9098-4317e5a45dc3")
 		)
 		(pin "1"
-			(uuid "9d61b5bf-4e5c-45ae-9317-c9c0e90eac05")
+			(uuid "9d61b5bf-4e5c-45ae-9317-c9c0e90eac08")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -67522,10 +67396,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "8936dea4-433f-4f6a-bd9b-d98b15dfd662")
+			(uuid "8936dea4-433f-4f6a-bd9b-d98b15dfd665")
 		)
 		(pin "1"
-			(uuid "59e18649-6d8a-4221-95a8-47d1aff68e2c")
+			(uuid "59e18649-6d8a-4221-95a8-47d1aff68e2f")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -67697,10 +67571,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "d8f89e09-6755-4512-a859-1f0a0253e657")
+			(uuid "d8f89e09-6755-4512-a859-1f0a0253e65a")
 		)
 		(pin "2"
-			(uuid "f2a273d5-fcc9-42e9-bd60-5f8eb5bca894")
+			(uuid "f2a273d5-fcc9-42e9-bd60-5f8eb5bca897")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -67785,7 +67659,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "4b771eaa-81d2-4e3a-a7a7-3fcd49e900fa")
+			(uuid "4b771eaa-81d2-4e3a-a7a7-3fcd49e900fc")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -67870,7 +67744,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "1378724a-3ad2-4687-a3a0-936ab12d3a0a")
+			(uuid "1378724a-3ad2-4687-a3a0-936ab12d3a0c")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -68037,7 +67911,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "72d01125-2a91-4083-b446-ca51f80f1d1c")
+			(uuid "72d01125-2a91-4083-b446-ca51f80f1d1f")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -68290,10 +68164,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "349648a2-329b-4328-9435-cbfaab933d83")
+			(uuid "349648a2-329b-4328-9435-cbfaab933d85")
 		)
 		(pin "2"
-			(uuid "777732b0-4955-49fe-915c-178e2f6a29f3")
+			(uuid "777732b0-4955-49fe-915c-178e2f6a29f5")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -68465,7 +68339,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "64056e0a-aec9-4ef0-bfa6-5aa107212e08")
+			(uuid "64056e0a-aec9-4ef0-bfa6-5aa107212e0b")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -68631,10 +68505,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "4e7b68ea-478e-4cb5-9ae3-0b857cbb276c")
+			(uuid "4e7b68ea-478e-4cb5-9ae3-0b857cbb276f")
 		)
 		(pin "1"
-			(uuid "f87f13cd-ffca-44ee-8554-577a50a25684")
+			(uuid "f87f13cd-ffca-44ee-8554-577a50a25687")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -68720,46 +68594,46 @@
 			)
 		)
 		(pin "8"
-			(uuid "290f3ffe-a34a-49a2-9f27-d823fc6136a2")
+			(uuid "290f3ffe-a34a-49a2-9f27-d823fc6136aa")
 		)
 		(pin "6"
-			(uuid "a1da3971-6807-4df4-9587-eef912ba4d71")
+			(uuid "a1da3971-6807-4df4-9587-eef912ba4d72")
 		)
 		(pin "9"
-			(uuid "715b8116-57d3-4b46-9d96-974da173d33c")
+			(uuid "715b8116-57d3-4b46-9d96-974da173d344")
 		)
 		(pin "1"
-			(uuid "397f71d4-09b0-47f0-addf-330372517b15")
+			(uuid "397f71d4-09b0-47f0-addf-330372517b19")
 		)
 		(pin "7"
-			(uuid "1c5a0b06-c752-4434-bb6f-ff680de79123")
+			(uuid "1c5a0b06-c752-4434-bb6f-ff680de7912b")
 		)
 		(pin "11"
-			(uuid "6167329d-0bca-4fad-af04-2102c7745281")
+			(uuid "6167329d-0bca-4fad-af04-2102c7745289")
 		)
 		(pin "4"
-			(uuid "74288238-b02c-4c8a-8ebd-61c06d26229d")
+			(uuid "74288238-b02c-4c8a-8ebd-61c06d2622a2")
 		)
 		(pin "3"
-			(uuid "1ab5ed26-cac6-452b-9e52-0c810d91fa89")
+			(uuid "1ab5ed26-cac6-452b-9e52-0c810d91fa8e")
 		)
 		(pin "2"
-			(uuid "a014247d-068c-4a6f-9dcb-57e9d698effd")
+			(uuid "a014247d-068c-4a6f-9dcb-57e9d698f005")
 		)
 		(pin "10"
-			(uuid "f76e5e8a-fb83-4913-8fb0-9ffc6e796755")
+			(uuid "f76e5e8a-fb83-4913-8fb0-9ffc6e79675d")
 		)
 		(pin "5"
-			(uuid "f677c7a0-e080-4227-9ecb-e8fbe28f97a5")
+			(uuid "f677c7a0-e080-4227-9ecb-e8fbe28f97aa")
 		)
 		(pin "13"
-			(uuid "37799a55-2e82-4a9a-b24a-9b868b113f8d")
+			(uuid "37799a55-2e82-4a9a-b24a-9b868b113f8e")
 		)
 		(pin "14"
-			(uuid "7bd4b085-b529-45fc-8cc4-70c42d5e85cf")
+			(uuid "7bd4b085-b529-45fc-8cc4-70c42d5e85d0")
 		)
 		(pin "12"
-			(uuid "8ee3fddb-7b91-4c5c-a2d3-6e5049e9b83f")
+			(uuid "8ee3fddb-7b91-4c5c-a2d3-6e5049e9b840")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -68842,10 +68716,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "82bd8c71-411a-4d64-9399-78acb4cbbfa3")
+			(uuid "82bd8c71-411a-4d64-9399-78acb4cbbfa5")
 		)
 		(pin "1"
-			(uuid "dd7ec0b2-4f49-449f-85ec-06f974be4aec")
+			(uuid "dd7ec0b2-4f49-449f-85ec-06f974be4aee")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -68930,7 +68804,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "2cb76eba-a862-40e8-9b50-2e26884b9c02")
+			(uuid "2cb76eba-a862-40e8-9b50-2e26884b9c04")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -69015,10 +68889,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "2a7020e5-0515-4f4c-a18d-17d67e8f97da")
+			(uuid "2a7020e5-0515-4f4c-a18d-17d67e8f97dd")
 		)
 		(pin "1"
-			(uuid "435ad567-7592-4df4-968a-a2f517e022ef")
+			(uuid "435ad567-7592-4df4-968a-a2f517e022f2")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -69101,10 +68975,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "ec3d6192-fa8f-4340-9ab1-a4bcd163a831")
+			(uuid "ec3d6192-fa8f-4340-9ab1-a4bcd163a834")
 		)
 		(pin "1"
-			(uuid "600bb2fa-1e74-413b-b21a-a036fc77ef60")
+			(uuid "600bb2fa-1e74-413b-b21a-a036fc77ef63")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -69189,7 +69063,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "99306332-30b8-4dd4-bf26-6796a81d32a3")
+			(uuid "99306332-30b8-4dd4-bf26-6796a81d32a6")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -69273,7 +69147,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "2fbbf5be-929a-41a5-a17b-6f191f5d38a9")
+			(uuid "2fbbf5be-929a-41a5-a17b-6f191f5d38ac")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -69356,10 +69230,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "f50c2315-d698-4012-ae67-7dd5f401274a")
+			(uuid "f50c2315-d698-4012-ae67-7dd5f401274d")
 		)
 		(pin "1"
-			(uuid "af1be017-fdb7-4c8e-a8d4-63cca4d52647")
+			(uuid "af1be017-fdb7-4c8e-a8d4-63cca4d5264a")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -69651,7 +69525,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "2cb76eba-a862-40e8-9b50-2e26884b9c02")
+			(uuid "2cb76eba-a862-40e8-9b50-2e26884b9c05")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -69736,7 +69610,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "d26dd4b1-f496-4305-b2ae-513703ead914")
+			(uuid "d26dd4b1-f496-4305-b2ae-513703ead917")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -69819,10 +69693,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "1a456f72-c29d-4e66-bd03-aa14013a08b9")
+			(uuid "1a456f72-c29d-4e66-bd03-aa14013a08bb")
 		)
 		(pin "1"
-			(uuid "1fd6e974-d0c5-424f-9316-52af8d241c21")
+			(uuid "1fd6e974-d0c5-424f-9316-52af8d241c23")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -70075,10 +69949,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "1a456f72-c29d-4e66-bd03-aa14013a08b9")
+			(uuid "1a456f72-c29d-4e66-bd03-aa14013a08bc")
 		)
 		(pin "1"
-			(uuid "1fd6e974-d0c5-424f-9316-52af8d241c21")
+			(uuid "1fd6e974-d0c5-424f-9316-52af8d241c24")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -70163,7 +70037,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "d25c0461-3451-4d1d-9798-cd364a065e0a")
+			(uuid "d25c0461-3451-4d1d-9798-cd364a065e0d")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -70248,10 +70122,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "327e335e-fafa-428f-9080-74105c20432b")
+			(uuid "327e335e-fafa-428f-9080-74105c20432e")
 		)
 		(pin "2"
-			(uuid "87d7e04d-9161-4cf1-9428-5b655c4dfd3f")
+			(uuid "87d7e04d-9161-4cf1-9428-5b655c4dfd42")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -70334,10 +70208,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "82bd8c71-411a-4d64-9399-78acb4cbbfa3")
+			(uuid "82bd8c71-411a-4d64-9399-78acb4cbbfa6")
 		)
 		(pin "1"
-			(uuid "dd7ec0b2-4f49-449f-85ec-06f974be4aec")
+			(uuid "dd7ec0b2-4f49-449f-85ec-06f974be4aef")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -70420,10 +70294,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "7a3e52d7-419a-47a0-a220-bba2b5964cef")
+			(uuid "7a3e52d7-419a-47a0-a220-bba2b5964cf0")
 		)
 		(pin "1"
-			(uuid "c5a9a661-0fa2-464b-9f2c-58e0a1b31fdc")
+			(uuid "c5a9a661-0fa2-464b-9f2c-58e0a1b31fdd")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -70509,7 +70383,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "f15fe230-3d4c-440a-ac7a-a23aecf1b4cc")
+			(uuid "f15fe230-3d4c-440a-ac7a-a23aecf1b4cf")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -70594,10 +70468,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "f1c8f588-7c09-4b83-bb2a-646f0bf4b436")
+			(uuid "f1c8f588-7c09-4b83-bb2a-646f0bf4b439")
 		)
 		(pin "2"
-			(uuid "96d0d6db-8299-4382-ac43-1b3a20f1b6fa")
+			(uuid "96d0d6db-8299-4382-ac43-1b3a20f1b6fd")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -70770,7 +70644,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "1378724a-3ad2-4687-a3a0-936ab12d3a0a")
+			(uuid "1378724a-3ad2-4687-a3a0-936ab12d3a0d")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -70856,46 +70730,46 @@
 			)
 		)
 		(pin "8"
-			(uuid "290f3ffe-a34a-49a2-9f27-d823fc6136a2")
+			(uuid "290f3ffe-a34a-49a2-9f27-d823fc6136ab")
 		)
 		(pin "6"
-			(uuid "a1da3971-6807-4df4-9587-eef912ba4d71")
+			(uuid "a1da3971-6807-4df4-9587-eef912ba4d73")
 		)
 		(pin "9"
-			(uuid "715b8116-57d3-4b46-9d96-974da173d33c")
+			(uuid "715b8116-57d3-4b46-9d96-974da173d345")
 		)
 		(pin "1"
-			(uuid "397f71d4-09b0-47f0-addf-330372517b15")
+			(uuid "397f71d4-09b0-47f0-addf-330372517b1a")
 		)
 		(pin "7"
-			(uuid "1c5a0b06-c752-4434-bb6f-ff680de79123")
+			(uuid "1c5a0b06-c752-4434-bb6f-ff680de7912c")
 		)
 		(pin "11"
-			(uuid "6167329d-0bca-4fad-af04-2102c7745281")
+			(uuid "6167329d-0bca-4fad-af04-2102c774528a")
 		)
 		(pin "4"
-			(uuid "74288238-b02c-4c8a-8ebd-61c06d26229d")
+			(uuid "74288238-b02c-4c8a-8ebd-61c06d2622a3")
 		)
 		(pin "3"
-			(uuid "1ab5ed26-cac6-452b-9e52-0c810d91fa89")
+			(uuid "1ab5ed26-cac6-452b-9e52-0c810d91fa8f")
 		)
 		(pin "2"
-			(uuid "a014247d-068c-4a6f-9dcb-57e9d698effd")
+			(uuid "a014247d-068c-4a6f-9dcb-57e9d698f006")
 		)
 		(pin "10"
-			(uuid "f76e5e8a-fb83-4913-8fb0-9ffc6e796755")
+			(uuid "f76e5e8a-fb83-4913-8fb0-9ffc6e79675e")
 		)
 		(pin "5"
-			(uuid "f677c7a0-e080-4227-9ecb-e8fbe28f97a5")
+			(uuid "f677c7a0-e080-4227-9ecb-e8fbe28f97ab")
 		)
 		(pin "13"
-			(uuid "37799a55-2e82-4a9a-b24a-9b868b113f8d")
+			(uuid "37799a55-2e82-4a9a-b24a-9b868b113f8f")
 		)
 		(pin "14"
-			(uuid "7bd4b085-b529-45fc-8cc4-70c42d5e85cf")
+			(uuid "7bd4b085-b529-45fc-8cc4-70c42d5e85d1")
 		)
 		(pin "12"
-			(uuid "8ee3fddb-7b91-4c5c-a2d3-6e5049e9b83f")
+			(uuid "8ee3fddb-7b91-4c5c-a2d3-6e5049e9b841")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -70980,10 +70854,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "7873f80d-dd49-4105-841d-74e4a74763db")
+			(uuid "7873f80d-dd49-4105-841d-74e4a74763de")
 		)
 		(pin "2"
-			(uuid "994c3762-04cb-4746-9b4c-2eb978749d34")
+			(uuid "994c3762-04cb-4746-9b4c-2eb978749d37")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -71239,7 +71113,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "f1491b89-4efd-42d6-b53a-9320d4b6f138")
+			(uuid "f1491b89-4efd-42d6-b53a-9320d4b6f13b")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -71531,10 +71405,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "349648a2-329b-4328-9435-cbfaab933d83")
+			(uuid "349648a2-329b-4328-9435-cbfaab933d86")
 		)
 		(pin "2"
-			(uuid "777732b0-4955-49fe-915c-178e2f6a29f3")
+			(uuid "777732b0-4955-49fe-915c-178e2f6a29f6")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -71704,10 +71578,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "80b980cb-d612-4f1b-9b86-0d679b5506ba")
+			(uuid "80b980cb-d612-4f1b-9b86-0d679b5506bc")
 		)
 		(pin "2"
-			(uuid "161e8fa6-050c-4d51-8a40-bc2d86e3b490")
+			(uuid "161e8fa6-050c-4d51-8a40-bc2d86e3b492")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -71793,46 +71667,46 @@
 			)
 		)
 		(pin "8"
-			(uuid "290f3ffe-a34a-49a2-9f27-d823fc6136a4")
+			(uuid "290f3ffe-a34a-49a2-9f27-d823fc6136ac")
 		)
 		(pin "5"
-			(uuid "15fcbe39-d8b5-421d-85b2-686764b8b13e")
+			(uuid "15fcbe39-d8b5-421d-85b2-686764b8b141")
 		)
 		(pin "9"
-			(uuid "715b8116-57d3-4b46-9d96-974da173d33e")
+			(uuid "715b8116-57d3-4b46-9d96-974da173d346")
 		)
 		(pin "4"
-			(uuid "897b76bb-f3d3-427e-b31b-ce6b42d8e6c3")
+			(uuid "897b76bb-f3d3-427e-b31b-ce6b42d8e6c6")
 		)
 		(pin "1"
-			(uuid "397f71d4-09b0-47f0-addf-330372517b16")
+			(uuid "397f71d4-09b0-47f0-addf-330372517b1b")
 		)
 		(pin "6"
-			(uuid "1c5a0b06-c752-4434-bb6f-ff680de79125")
+			(uuid "1c5a0b06-c752-4434-bb6f-ff680de7912d")
 		)
 		(pin "11"
-			(uuid "6167329d-0bca-4fad-af04-2102c7745283")
+			(uuid "6167329d-0bca-4fad-af04-2102c774528b")
 		)
 		(pin "3"
-			(uuid "d7d40872-faaa-47ee-8e62-1074af4a2084")
+			(uuid "d7d40872-faaa-47ee-8e62-1074af4a2087")
 		)
 		(pin "2"
-			(uuid "a014247d-068c-4a6f-9dcb-57e9d698efff")
+			(uuid "a014247d-068c-4a6f-9dcb-57e9d698f007")
 		)
 		(pin "10"
-			(uuid "f76e5e8a-fb83-4913-8fb0-9ffc6e796757")
+			(uuid "f76e5e8a-fb83-4913-8fb0-9ffc6e79675f")
 		)
 		(pin "7"
-			(uuid "2be5dcf0-5620-43ec-8845-d531043d64d8")
+			(uuid "2be5dcf0-5620-43ec-8845-d531043d64de")
 		)
 		(pin "14"
-			(uuid "a63f28ce-71cf-4b79-a62a-e07686dd98fd")
+			(uuid "a63f28ce-71cf-4b79-a62a-e07686dd9900")
 		)
 		(pin "12"
-			(uuid "c101a861-06e2-4744-8c0d-56f57b3f9af6")
+			(uuid "c101a861-06e2-4744-8c0d-56f57b3f9af9")
 		)
 		(pin "13"
-			(uuid "0f788eab-3340-4c01-a944-38e928aff1e3")
+			(uuid "0f788eab-3340-4c01-a944-38e928aff1e6")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -71917,10 +71791,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "1f2fc662-a974-4bc2-a5b6-810d75c601e6")
+			(uuid "1f2fc662-a974-4bc2-a5b6-810d75c601e9")
 		)
 		(pin "1"
-			(uuid "07f472f1-e509-4680-9e90-0a0a1aea0130")
+			(uuid "07f472f1-e509-4680-9e90-0a0a1aea0133")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -72005,10 +71879,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "855fbbd7-9a55-43d8-aa64-2463a80de17a")
+			(uuid "855fbbd7-9a55-43d8-aa64-2463a80de17d")
 		)
 		(pin "2"
-			(uuid "af5d7386-fbc3-4d7c-96de-b2efdf43c08b")
+			(uuid "af5d7386-fbc3-4d7c-96de-b2efdf43c08e")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -72180,46 +72054,46 @@
 			)
 		)
 		(pin "8"
-			(uuid "290f3ffe-a34a-49a2-9f27-d823fc6136a2")
+			(uuid "290f3ffe-a34a-49a2-9f27-d823fc6136ad")
 		)
 		(pin "6"
-			(uuid "a1da3971-6807-4df4-9587-eef912ba4d71")
+			(uuid "a1da3971-6807-4df4-9587-eef912ba4d74")
 		)
 		(pin "9"
-			(uuid "715b8116-57d3-4b46-9d96-974da173d33c")
+			(uuid "715b8116-57d3-4b46-9d96-974da173d347")
 		)
 		(pin "1"
-			(uuid "397f71d4-09b0-47f0-addf-330372517b15")
+			(uuid "397f71d4-09b0-47f0-addf-330372517b1c")
 		)
 		(pin "7"
-			(uuid "1c5a0b06-c752-4434-bb6f-ff680de79123")
+			(uuid "1c5a0b06-c752-4434-bb6f-ff680de7912e")
 		)
 		(pin "11"
-			(uuid "6167329d-0bca-4fad-af04-2102c7745281")
+			(uuid "6167329d-0bca-4fad-af04-2102c774528c")
 		)
 		(pin "4"
-			(uuid "74288238-b02c-4c8a-8ebd-61c06d26229d")
+			(uuid "74288238-b02c-4c8a-8ebd-61c06d2622a4")
 		)
 		(pin "3"
-			(uuid "1ab5ed26-cac6-452b-9e52-0c810d91fa89")
+			(uuid "1ab5ed26-cac6-452b-9e52-0c810d91fa90")
 		)
 		(pin "2"
-			(uuid "a014247d-068c-4a6f-9dcb-57e9d698effd")
+			(uuid "a014247d-068c-4a6f-9dcb-57e9d698f008")
 		)
 		(pin "10"
-			(uuid "f76e5e8a-fb83-4913-8fb0-9ffc6e796755")
+			(uuid "f76e5e8a-fb83-4913-8fb0-9ffc6e796760")
 		)
 		(pin "5"
-			(uuid "f677c7a0-e080-4227-9ecb-e8fbe28f97a5")
+			(uuid "f677c7a0-e080-4227-9ecb-e8fbe28f97ac")
 		)
 		(pin "13"
-			(uuid "37799a55-2e82-4a9a-b24a-9b868b113f8d")
+			(uuid "37799a55-2e82-4a9a-b24a-9b868b113f90")
 		)
 		(pin "14"
-			(uuid "7bd4b085-b529-45fc-8cc4-70c42d5e85cf")
+			(uuid "7bd4b085-b529-45fc-8cc4-70c42d5e85d2")
 		)
 		(pin "12"
-			(uuid "8ee3fddb-7b91-4c5c-a2d3-6e5049e9b83f")
+			(uuid "8ee3fddb-7b91-4c5c-a2d3-6e5049e9b842")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -72302,10 +72176,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "8e098258-5613-483d-a1a7-126c6f5fb7cc")
+			(uuid "8e098258-5613-483d-a1a7-126c6f5fb7cf")
 		)
 		(pin "1"
-			(uuid "df503536-b25f-4b19-a280-3eb17463edf8")
+			(uuid "df503536-b25f-4b19-a280-3eb17463edfb")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -72388,10 +72262,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "7a3e52d7-419a-47a0-a220-bba2b5964cef")
+			(uuid "7a3e52d7-419a-47a0-a220-bba2b5964cf1")
 		)
 		(pin "1"
-			(uuid "c5a9a661-0fa2-464b-9f2c-58e0a1b31fdc")
+			(uuid "c5a9a661-0fa2-464b-9f2c-58e0a1b31fde")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -72650,10 +72524,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "176e584d-578c-438b-b1f9-5d1d44051d0d")
+			(uuid "176e584d-578c-438b-b1f9-5d1d44051d10")
 		)
 		(pin "2"
-			(uuid "a6688374-6c68-45be-9171-59a7986aeb21")
+			(uuid "a6688374-6c68-45be-9171-59a7986aeb24")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -72736,10 +72610,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "80b980cb-d612-4f1b-9b86-0d679b5506ba")
+			(uuid "80b980cb-d612-4f1b-9b86-0d679b5506bd")
 		)
 		(pin "2"
-			(uuid "161e8fa6-050c-4d51-8a40-bc2d86e3b490")
+			(uuid "161e8fa6-050c-4d51-8a40-bc2d86e3b493")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -72822,10 +72696,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "ddba4a87-772a-4e90-8a11-ac7799606954")
+			(uuid "ddba4a87-772a-4e90-8a11-ac7799606957")
 		)
 		(pin "1"
-			(uuid "a6be948a-79bf-44a6-aa27-d0e38f55020c")
+			(uuid "a6be948a-79bf-44a6-aa27-d0e38f55020f")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -73035,10 +72909,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "b9b2cf50-37d1-49aa-9cbe-214e15b91640")
+			(uuid "b9b2cf50-37d1-49aa-9cbe-214e15b91642")
 		)
 		(pin "2"
-			(uuid "c0fc3215-c76a-42e6-a510-819f4fefe001")
+			(uuid "c0fc3215-c76a-42e6-a510-819f4fefe003")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -73231,46 +73105,46 @@
 			)
 		)
 		(pin "10"
-			(uuid "e4f28240-aedc-457a-a68b-671e8610c53e")
+			(uuid "e4f28240-aedc-457a-a68b-671e8610c541")
 		)
 		(pin "6"
-			(uuid "d96df9a5-77c8-470d-afaf-ef87b999b7e3")
+			(uuid "d96df9a5-77c8-470d-afaf-ef87b999b7e6")
 		)
 		(pin "4"
-			(uuid "c7e4cba3-c105-4285-8a76-702cf2388272")
+			(uuid "c7e4cba3-c105-4285-8a76-702cf2388275")
 		)
 		(pin "13"
-			(uuid "4ee24bd3-db7d-4062-91a8-61ce3f194e42")
+			(uuid "4ee24bd3-db7d-4062-91a8-61ce3f194e45")
 		)
 		(pin "12"
-			(uuid "d7a842b5-fef5-4dd3-a7ee-a739c7420dac")
+			(uuid "d7a842b5-fef5-4dd3-a7ee-a739c7420daf")
 		)
 		(pin "14"
-			(uuid "bc79b78c-54bf-428e-a854-0ef38b514c48")
+			(uuid "bc79b78c-54bf-428e-a854-0ef38b514c4b")
 		)
 		(pin "9"
-			(uuid "6797d19f-d3e1-45dc-83c3-ed53fd8280bf")
+			(uuid "6797d19f-d3e1-45dc-83c3-ed53fd8280c2")
 		)
 		(pin "8"
-			(uuid "fb3d0e98-6a30-445b-bc14-852d1c1eda5d")
+			(uuid "fb3d0e98-6a30-445b-bc14-852d1c1eda60")
 		)
 		(pin "5"
-			(uuid "8b66d526-af02-4934-930b-f66fdafe55cf")
+			(uuid "8b66d526-af02-4934-930b-f66fdafe55d2")
 		)
 		(pin "2"
-			(uuid "e5596013-b359-445b-aff7-a8e4c487afb9")
+			(uuid "e5596013-b359-445b-aff7-a8e4c487afbc")
 		)
 		(pin "1"
-			(uuid "fecc481d-4d85-49cc-bdcb-1cb7dd9e2bf5")
+			(uuid "fecc481d-4d85-49cc-bdcb-1cb7dd9e2bf8")
 		)
 		(pin "11"
-			(uuid "fa7c6d6b-17cb-4681-b7fb-15395855ae26")
+			(uuid "fa7c6d6b-17cb-4681-b7fb-15395855ae29")
 		)
 		(pin "3"
-			(uuid "9cc79313-d95a-4e7c-bb85-06c2585cd354")
+			(uuid "9cc79313-d95a-4e7c-bb85-06c2585cd357")
 		)
 		(pin "7"
-			(uuid "b909cdfb-ebba-4788-8fdf-6479f161ab3d")
+			(uuid "b909cdfb-ebba-4788-8fdf-6479f161ab40")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -73436,10 +73310,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "7a3e52d7-419a-47a0-a220-bba2b5964cef")
+			(uuid "7a3e52d7-419a-47a0-a220-bba2b5964cf2")
 		)
 		(pin "1"
-			(uuid "c5a9a661-0fa2-464b-9f2c-58e0a1b31fdc")
+			(uuid "c5a9a661-0fa2-464b-9f2c-58e0a1b31fdf")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -73524,7 +73398,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "4b771eaa-81d2-4e3a-a7a7-3fcd49e900fa")
+			(uuid "4b771eaa-81d2-4e3a-a7a7-3fcd49e900fd")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -73695,10 +73569,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "b9b2cf50-37d1-49aa-9cbe-214e15b91640")
+			(uuid "b9b2cf50-37d1-49aa-9cbe-214e15b91643")
 		)
 		(pin "2"
-			(uuid "c0fc3215-c76a-42e6-a510-819f4fefe001")
+			(uuid "c0fc3215-c76a-42e6-a510-819f4fefe004")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -73866,10 +73740,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "183270b7-f2f7-4019-85e8-ff89933c00b2")
+			(uuid "183270b7-f2f7-4019-85e8-ff89933c00b5")
 		)
 		(pin "1"
-			(uuid "f27c0707-c938-4e4e-95c6-c37cfc721459")
+			(uuid "f27c0707-c938-4e4e-95c6-c37cfc72145c")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -73961,7 +73835,7 @@
 			(uuid "df221ba6-5299-4faa-b9a0-b5af93d31545")
 		)
 		(pin "6"
-			(uuid "79310d3f-40e8-4f55-9907-e8d01e314065")
+			(uuid "79310d3f-40e8-4f55-9907-e8d01e314069")
 		)
 		(pin "1"
 			(uuid "2d90ff89-478b-4e6a-8960-4439c0a09b7d")
@@ -73973,19 +73847,19 @@
 			(uuid "9f99ddd6-3bf9-49cd-bf6a-3131d70fcc37")
 		)
 		(pin "9"
-			(uuid "d2a4416b-d7b1-4176-b6b8-9ed7c795f06f")
+			(uuid "d2a4416b-d7b1-4176-b6b8-9ed7c795f073")
 		)
 		(pin "5"
 			(uuid "7228bbbc-efa9-4c4d-a896-36404d78f38f")
 		)
 		(pin "11"
-			(uuid "910a6f58-3cfb-48cd-94b2-96a7f1483eb8")
+			(uuid "910a6f58-3cfb-48cd-94b2-96a7f1483ebc")
 		)
 		(pin "2"
-			(uuid "b83d8b28-2fe0-4310-b3e0-0a1a2ccd1204")
+			(uuid "b83d8b28-2fe0-4310-b3e0-0a1a2ccd1208")
 		)
 		(pin "4"
-			(uuid "a17da3d6-8ff2-4aca-85db-e39bd082a0a2")
+			(uuid "a17da3d6-8ff2-4aca-85db-e39bd082a0a6")
 		)
 		(pin "3"
 			(uuid "1ec00707-0906-4484-9774-cc379319bdae")
@@ -74076,7 +73950,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "866b08bc-bf66-4bed-98bf-a3420c6a34d5")
+			(uuid "866b08bc-bf66-4bed-98bf-a3420c6a34d8")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -74160,46 +74034,46 @@
 			)
 		)
 		(pin "1"
-			(uuid "4dfafaf0-717d-408e-b1bd-511f4dc5780d")
+			(uuid "4dfafaf0-717d-408e-b1bd-511f4dc57810")
 		)
 		(pin "10"
-			(uuid "2645ec6a-d328-4bee-bccf-787b5dc67cfc")
+			(uuid "2645ec6a-d328-4bee-bccf-787b5dc67cff")
 		)
 		(pin "2"
-			(uuid "022d912b-a9c4-4a9e-a741-7630a290453d")
+			(uuid "022d912b-a9c4-4a9e-a741-7630a2904540")
 		)
 		(pin "6"
-			(uuid "564289ee-e094-4f4e-a945-6dae56a26b32")
+			(uuid "564289ee-e094-4f4e-a945-6dae56a26b35")
 		)
 		(pin "5"
-			(uuid "4627c3e9-9401-440b-8d29-16b85e41f706")
+			(uuid "4627c3e9-9401-440b-8d29-16b85e41f709")
 		)
 		(pin "12"
-			(uuid "aa4baaa2-fd00-4145-80e0-d89ea0c486d7")
+			(uuid "aa4baaa2-fd00-4145-80e0-d89ea0c486da")
 		)
 		(pin "8"
-			(uuid "9c185003-97d2-4077-8f95-fc1917d3969a")
+			(uuid "9c185003-97d2-4077-8f95-fc1917d3969d")
 		)
 		(pin "13"
-			(uuid "97f7738b-7081-4389-a5c3-49208e3fafae")
+			(uuid "97f7738b-7081-4389-a5c3-49208e3fafb1")
 		)
 		(pin "4"
-			(uuid "c39f2fe7-7cf4-456f-9f22-185f77bbbdfa")
+			(uuid "c39f2fe7-7cf4-456f-9f22-185f77bbbdfd")
 		)
 		(pin "11"
-			(uuid "c8730326-f1b0-49aa-915e-b9f2b1acfcf0")
+			(uuid "c8730326-f1b0-49aa-915e-b9f2b1acfcf3")
 		)
 		(pin "9"
-			(uuid "43a65bc1-fef4-4cf9-808a-8a6dfcfaedea")
+			(uuid "43a65bc1-fef4-4cf9-808a-8a6dfcfaeded")
 		)
 		(pin "14"
-			(uuid "bfdce7d5-4a45-412c-8fe6-2e2da0f1d64a")
+			(uuid "bfdce7d5-4a45-412c-8fe6-2e2da0f1d64d")
 		)
 		(pin "3"
-			(uuid "2d6796ec-6e8e-4e11-864d-c70b02af56e1")
+			(uuid "2d6796ec-6e8e-4e11-864d-c70b02af56e4")
 		)
 		(pin "7"
-			(uuid "3ed163c1-453d-4e01-8fa3-ef3bd86b7e1e")
+			(uuid "3ed163c1-453d-4e01-8fa3-ef3bd86b7e21")
 		)
 		(instances
 			(project "Bandpass_Killswitch"
@@ -74542,8 +74416,8 @@
 		(uuid "8f247a31-0f00-4c41-9131-e8f983afad2c")
 		(lib_id "Vorstufen:Input_Phono_Line")
 		(members "0005f6a8-bdbf-4e80-9790-2b7e41d93f82" "004f4294-c911-4f32-aef9-5b5de6099a68"
-			"005b9b4e-580f-4368-aa97-bb723facc3db" "01845f13-60cd-43ca-8cf1-1512fc060bf0"
-			"019d92e0-d6c5-45b2-9539-7bfd4caf96bd" "01cdb772-0ecc-4fef-8378-b6f58c18d541"
+			"005b9b4e-580f-4368-aa97-bb723facc3db" "0183e5de-87c2-47d7-b606-dd1996a56290"
+			"01845f13-60cd-43ca-8cf1-1512fc060bf0" "01cdb772-0ecc-4fef-8378-b6f58c18d541"
 			"02403727-6848-4efa-b1c1-43cff235adf2" "02ccb9c3-e368-461d-9790-360fc9c7c70f"
 			"0473de16-6fd6-4280-b36a-d0a697a4fc30" "0488ab86-272a-40e1-863f-7b0b5962f81c"
 			"04d51618-b728-411c-9ba9-2d7afd880da1" "04f215b0-8b94-49ba-a8e5-236f0dd5cdf6"
@@ -74555,17 +74429,17 @@
 			"0ad3956d-f2f6-4737-b077-127a677d8526" "0afdecf9-ec8c-47bc-9754-7f3ee74d2b25"
 			"0b3ddd76-d398-40ad-a8b0-2f33fc4ac6f7" "0bcea5b1-19f9-45bd-b8e2-c04f92d68457"
 			"0c82d466-c997-4e52-91ca-76461e631ec0" "0d93920d-8088-4720-8a81-92efe77003da"
-			"0df09915-f0d7-43fe-9481-50982496b692" "0e1e1940-8f67-4d06-b2b8-9552c46b1b24"
-			"0e3a0d8a-50f4-41ff-aa57-ea42099e1b9c" "0e406758-c5ba-48e9-87dd-5ae1b7cd28ed"
-			"0ec9f7d3-cbd2-460b-9bb4-6c9e9bef220a" "0ed8c974-3de3-4530-9def-f87e9c8eb2b6"
-			"0f5bb537-125b-431b-83f2-ec30f2077c58" "0f6e6cd9-0f7c-4da7-bafd-cfe8507cbd80"
-			"0ffe0a37-68b0-42d1-b06f-193e5dec2e9c" "10efb189-f4d6-4b33-9112-c47372894d73"
-			"110f5382-5798-4ecd-8835-b7cc652c872b" "11b08705-f59b-4275-b653-c2bedfe67f10"
-			"11d4c94f-9676-424a-b456-50457ccb870a" "1214c811-1304-4a24-a304-8304ddad9033"
-			"1231dd5d-5ba8-4aef-8ac4-34071faf8e57" "12ae0f6b-09f5-44cc-8f1a-5318cb3837f9"
-			"12c6dfad-9834-4564-ac9f-64ef3b8e63c2" "13b3ac94-986c-4f0a-a7a7-e9c65af065b0"
-			"13cc8daa-d3fd-4121-8d88-962772191074" "13d00861-a603-4d63-a022-9d571590d83d"
-			"14347a75-dda5-45fe-971a-cf5097703d09" "145442c3-e48f-4a4c-b835-4f1c70d2ce24"
+			"0dcddfd7-c707-44e8-af2a-033c8dd7b002" "0df09915-f0d7-43fe-9481-50982496b692"
+			"0e1e1940-8f67-4d06-b2b8-9552c46b1b24" "0e3a0d8a-50f4-41ff-aa57-ea42099e1b9c"
+			"0e406758-c5ba-48e9-87dd-5ae1b7cd28ed" "0ec9f7d3-cbd2-460b-9bb4-6c9e9bef220a"
+			"0ed8c974-3de3-4530-9def-f87e9c8eb2b6" "0f5bb537-125b-431b-83f2-ec30f2077c58"
+			"0f6e6cd9-0f7c-4da7-bafd-cfe8507cbd80" "0ffe0a37-68b0-42d1-b06f-193e5dec2e9c"
+			"10efb189-f4d6-4b33-9112-c47372894d73" "110f5382-5798-4ecd-8835-b7cc652c872b"
+			"11b08705-f59b-4275-b653-c2bedfe67f10" "11d4c94f-9676-424a-b456-50457ccb870a"
+			"1214c811-1304-4a24-a304-8304ddad9033" "1231dd5d-5ba8-4aef-8ac4-34071faf8e57"
+			"12ae0f6b-09f5-44cc-8f1a-5318cb3837f9" "12c6dfad-9834-4564-ac9f-64ef3b8e63c2"
+			"13b3ac94-986c-4f0a-a7a7-e9c65af065b0" "13cc8daa-d3fd-4121-8d88-962772191074"
+			"13d00861-a603-4d63-a022-9d571590d83d" "145442c3-e48f-4a4c-b835-4f1c70d2ce24"
 			"1488ff9e-77e8-4db2-acca-7ebc3f62f4da" "14efaa24-ff5c-4ae9-9840-afcf50bc7b76"
 			"152c23ed-8183-47fa-9940-3fe2b94c5131" "1557651c-4af8-4696-859c-04949341408f"
 			"15b4479b-26a4-4ebe-b927-c64d14aed9ef" "1620937c-5fff-466c-b3fc-218730334545"
@@ -74581,45 +74455,45 @@
 			"22d879c9-4aab-4435-8ffb-af908fdd748a" "234883e8-ec1d-41a8-9b68-87f2df1d4472"
 			"23a2bf65-55ca-47e8-8d5a-0934c9dbcdfa" "2404cfda-96a5-415c-b03d-d6ffc8ee29b9"
 			"2408bc60-877e-41ad-9472-b763d29405f0" "258218f0-c5ea-4f75-925f-d339e6bed3d6"
-			"279a2075-7fbf-4096-95b1-8234e65f6546" "27a4f47c-bbc6-401a-9fe6-0a71603ccb51"
-			"286b870f-8746-46b6-807c-b035fc562882" "28cc6868-9c0c-4251-9d3b-5700db16ba54"
-			"28d2d36d-b370-4e92-9bbf-eb2879168c67" "29b5aced-98f5-405e-a61f-79db8234d35d"
-			"2a021614-3942-4e6f-98c3-4c3de3e91b5f" "2a0df892-7582-46e6-b9b0-a404d45bfa36"
-			"2a3ba741-530b-449f-9d32-d7d26160b2c8" "2b0d0875-e783-45af-990a-6b800c937cbb"
-			"2b287e84-7890-4f69-9bf4-97f753eaf403" "2b3c92f9-5dbe-4e8a-a528-0244d1355487"
-			"2b858825-629d-426b-a261-010de496dd6a" "2bcb1c4c-036a-40b0-aa9b-711ef433b805"
-			"2dfbea00-721b-427d-8555-31fd6b2c5a4a" "2eaf2075-d73c-4bf5-bd5c-fabf9674ff7a"
-			"2ef84ca0-718b-4efc-a7fa-4144ff1137ff" "2f853832-92e2-42e9-b227-23062f56a519"
-			"2fbade38-de3b-4385-8488-d2d97f050732" "2fc89ef9-bf42-4d12-b8d5-274fa58998bf"
-			"3003c2a8-07fe-4a88-b766-d169c5f678ab" "302da769-9c0e-4ca3-b43a-445117948e9d"
-			"30406391-abe3-4ce2-b940-69054b4e5249" "30fd78cc-d1f2-455f-8cf2-f38e3aaae385"
-			"31bee692-c0a2-4b5d-a046-c9ab62f55d72" "31d704cc-19b6-4899-a6bc-fb52bc58ccb8"
-			"32771378-1319-4d48-a788-3c098983af6a" "32fea3dc-9c08-4a19-ab1f-ad93f7dc1858"
+			"279a2075-7fbf-4096-95b1-8234e65f6546" "286b870f-8746-46b6-807c-b035fc562882"
+			"28cc6868-9c0c-4251-9d3b-5700db16ba54" "28d2d36d-b370-4e92-9bbf-eb2879168c67"
+			"29b5aced-98f5-405e-a61f-79db8234d35d" "2a021614-3942-4e6f-98c3-4c3de3e91b5f"
+			"2a0df892-7582-46e6-b9b0-a404d45bfa36" "2a3ba741-530b-449f-9d32-d7d26160b2c8"
+			"2b0d0875-e783-45af-990a-6b800c937cbb" "2b287e84-7890-4f69-9bf4-97f753eaf403"
+			"2b3c92f9-5dbe-4e8a-a528-0244d1355487" "2b858825-629d-426b-a261-010de496dd6a"
+			"2bcb1c4c-036a-40b0-aa9b-711ef433b805" "2dfbea00-721b-427d-8555-31fd6b2c5a4a"
+			"2eaf2075-d73c-4bf5-bd5c-fabf9674ff7a" "2ef84ca0-718b-4efc-a7fa-4144ff1137ff"
+			"2f853832-92e2-42e9-b227-23062f56a519" "2fbade38-de3b-4385-8488-d2d97f050732"
+			"2fc89ef9-bf42-4d12-b8d5-274fa58998bf" "3003c2a8-07fe-4a88-b766-d169c5f678ab"
+			"302da769-9c0e-4ca3-b43a-445117948e9d" "30406391-abe3-4ce2-b940-69054b4e5249"
+			"30fd78cc-d1f2-455f-8cf2-f38e3aaae385" "31bee692-c0a2-4b5d-a046-c9ab62f55d72"
+			"31d704cc-19b6-4899-a6bc-fb52bc58ccb8" "32fea3dc-9c08-4a19-ab1f-ad93f7dc1858"
 			"3373586c-0633-4364-a454-198264f1c92f" "33989da3-27d6-4abb-9f9c-24433b79da62"
 			"34c35a4e-256a-4a4b-9ee0-548086585ede" "34d98c6b-cb5f-4a04-be5f-71c1846524a4"
 			"35c469ef-05e5-458a-876d-2cbc4a809973" "35e1eae1-ec2a-468d-8810-471fe06be999"
 			"35f50d51-f401-4f60-bea4-1efa0aa17e01" "36b94a03-8a1d-4cbb-ad89-c20512b6cbbb"
 			"37281d25-83d1-454f-b806-55dbf305ad0c" "374229b8-6cf0-4c26-a0a4-020757583a2a"
-			"3869cca6-df36-476d-8413-5ac02b20345c" "39e4e581-d37f-469d-b2a8-2dbdd0c81af1"
-			"3a00bb2e-2bf5-46da-a573-1a24e11b9e57" "3a48a0ee-174f-40c7-8209-be14b317b7f1"
-			"3a637d65-4cf7-473c-a792-548b0e4439be" "3ae9a940-edcc-4eb7-90ed-7a77076a15fe"
-			"3cba801d-20a2-4373-870e-788a5760b103" "3dc80fc4-d153-47b6-9b84-ddccb1d89911"
-			"3dd496d5-ca0f-4609-b206-bd75dcc224e7" "3dd8f11f-a33c-44a7-89fc-8d777f1c59f2"
-			"3e213316-9631-417b-b38a-5c0f8d56ac4e" "3e51243c-3f1a-4462-aa6d-5ccd8c3d2c7d"
-			"3e8eb67d-fc9b-4d75-bcae-de773ad9826c" "3e99a99d-2d9a-4050-af2f-291de3bee93b"
-			"3edef29d-4410-4a6c-b5a9-36c2d3d2d588" "3f8feb5c-b9e4-4667-86ca-bd89cc8bedd6"
-			"3fe69520-7354-4408-a678-438e1b6d13ab" "40008615-45d8-4966-9cdd-077246ae7a6a"
-			"400d8c1e-8f95-4a1b-a8e5-1e8e37c74574" "413f96fd-6792-41a2-b2cf-71bc761a5422"
-			"41ddcd85-9060-4d0d-ab66-94231ddf50df" "41e455fe-cff3-4ec9-9241-bc415db67a66"
-			"41eb882f-0fab-4e46-b718-54c96b30a3f7" "42150e65-788f-4b9d-abf2-1f366624930e"
-			"42303fbd-ccf7-49aa-9439-c9e3056f6380" "44415289-8f7c-44f5-bb1a-95c4eb696f6f"
-			"44589d36-3b82-4f9f-9825-766c393fea1d" "445d758f-18b1-4abe-ade2-ded781c2e1a7"
-			"45f07924-9769-4971-82ab-cac82de69d38" "461156af-4995-405b-a7ca-302f289df754"
-			"4681d276-072b-4934-b1dd-0fa449dbe142" "47a8c40e-8d34-4bbb-a5bc-b3432e37bf10"
-			"486fd07f-963f-4fe4-bc6b-4ebb2d857826" "4961aacb-335c-4362-8421-024d27a11b91"
-			"49b513e8-68b6-459e-8f19-7896b6edd82b" "4a1fa56a-38ad-477a-be6b-0ddf78d96047"
-			"4b3c1c75-e1af-4517-aa1a-6fbdf67230be" "4bd927ec-bbef-4fc7-9023-c0f810c1cc46"
-			"4bf08ca7-54d6-48a9-928a-e5a259efb11a" "4c323bc4-eafd-4f7c-86ac-f0d88d5a89fc"
+			"3869cca6-df36-476d-8413-5ac02b20345c" "38ac7b85-5d2d-4645-84da-6fcaf3c0e9b2"
+			"39e4e581-d37f-469d-b2a8-2dbdd0c81af1" "3a00bb2e-2bf5-46da-a573-1a24e11b9e57"
+			"3a48a0ee-174f-40c7-8209-be14b317b7f1" "3a637d65-4cf7-473c-a792-548b0e4439be"
+			"3ae9a940-edcc-4eb7-90ed-7a77076a15fe" "3cba801d-20a2-4373-870e-788a5760b103"
+			"3dc80fc4-d153-47b6-9b84-ddccb1d89911" "3dd496d5-ca0f-4609-b206-bd75dcc224e7"
+			"3dd8f11f-a33c-44a7-89fc-8d777f1c59f2" "3e213316-9631-417b-b38a-5c0f8d56ac4e"
+			"3e51243c-3f1a-4462-aa6d-5ccd8c3d2c7d" "3e8eb67d-fc9b-4d75-bcae-de773ad9826c"
+			"3e99a99d-2d9a-4050-af2f-291de3bee93b" "3edef29d-4410-4a6c-b5a9-36c2d3d2d588"
+			"3f8feb5c-b9e4-4667-86ca-bd89cc8bedd6" "3fe69520-7354-4408-a678-438e1b6d13ab"
+			"40008615-45d8-4966-9cdd-077246ae7a6a" "400d8c1e-8f95-4a1b-a8e5-1e8e37c74574"
+			"413f96fd-6792-41a2-b2cf-71bc761a5422" "41ddcd85-9060-4d0d-ab66-94231ddf50df"
+			"41e455fe-cff3-4ec9-9241-bc415db67a66" "41eb882f-0fab-4e46-b718-54c96b30a3f7"
+			"42150e65-788f-4b9d-abf2-1f366624930e" "42303fbd-ccf7-49aa-9439-c9e3056f6380"
+			"44415289-8f7c-44f5-bb1a-95c4eb696f6f" "44589d36-3b82-4f9f-9825-766c393fea1d"
+			"445d758f-18b1-4abe-ade2-ded781c2e1a7" "45f07924-9769-4971-82ab-cac82de69d38"
+			"461156af-4995-405b-a7ca-302f289df754" "4681d276-072b-4934-b1dd-0fa449dbe142"
+			"47a8c40e-8d34-4bbb-a5bc-b3432e37bf10" "486fd07f-963f-4fe4-bc6b-4ebb2d857826"
+			"4961aacb-335c-4362-8421-024d27a11b91" "49b513e8-68b6-459e-8f19-7896b6edd82b"
+			"4a1fa56a-38ad-477a-be6b-0ddf78d96047" "4b3c1c75-e1af-4517-aa1a-6fbdf67230be"
+			"4bd927ec-bbef-4fc7-9023-c0f810c1cc46" "4bf08ca7-54d6-48a9-928a-e5a259efb11a"
+			"4c323bc4-eafd-4f7c-86ac-f0d88d5a89fc" "4d0f2721-2b74-4630-86c7-8cf63dbad26e"
 			"4d2f50fe-5327-4e72-9285-6303b5770ca6" "4dd3539b-acf9-4991-8f0e-93e63b27e76a"
 			"4e0118ac-1e7f-4b7e-ae02-3bf5ac6de11a" "4e953519-1aa9-4712-ba74-eddcd680a936"
 			"4f0e0d3a-f5eb-4809-a9d5-d63f98b7a271" "4f4f827a-2a19-4568-88b0-11c3eb7dfe21"
@@ -74639,63 +74513,63 @@
 			"5af78b56-4f95-44ad-a005-19841f83a78a" "5af9cc72-f925-4abe-921a-acbb8d208ae2"
 			"5b25d87a-3246-44a9-b241-610a3d1d5ca5" "5b2ddf51-61cc-4268-bbc6-87fc23bbf88b"
 			"5b512c29-c5db-4a76-af83-d4e006d77bee" "5cb9fcef-3c6d-4173-8f18-bfc495aaeccd"
-			"5ce57843-f425-4719-a901-604ac0e23d86" "5cef0891-ccd3-4431-913b-14d8e0aeeb1d"
-			"5d302849-a4b5-48c6-90bf-b9ef544776b6" "5d603f69-ecfc-4ba1-9d92-1d61b8ba8e36"
-			"5da4cb56-486d-4ca9-8322-654004794376" "5e44d927-056e-409c-a485-4dc76eafc554"
-			"5f0abedb-af97-4fea-bc1c-1680af6b26ab" "5f6ec5bd-4db3-4391-b207-b7ffa9f903a2"
-			"5fc8b2d1-6053-4bdd-9318-c7d5f0c93593" "5fe0483b-f23a-44ed-8315-d14ed97d7b4e"
-			"5fed3e95-d5e1-4d46-b696-281e27d480c6" "60bdcc85-83d8-4980-982d-47f130c03d98"
-			"61b33b8e-5d97-4023-80e9-30841594288e" "61ce86bf-38b0-45a0-a7b0-cf6fb890a2dc"
-			"637fc548-b959-4676-8c0e-7e082c9233a0" "640108f3-f09e-4324-a4c2-c8e1209d6097"
-			"646102ff-82cc-4c3f-9302-f3d376874a9d" "652ef249-3d46-4f22-bc50-e7c8ff48223f"
-			"6564a86b-93f2-47e6-8faf-9fdb130dca03" "6671bb55-28f4-49de-80d9-e4de993746b1"
-			"66aebf94-2cc8-40df-925a-26e0733477ea" "66ff963c-3e48-4604-b2c4-4a94a302854d"
-			"670a7e66-62ce-45b7-879a-817d79bfe014" "67f6c0f7-c19f-4d45-b729-9c9a02d5ce94"
-			"68b34dfc-6536-489c-b306-bb5181bf8e8b" "691319fd-d101-4593-9112-3834accb6b53"
-			"69531381-2498-4b3b-8879-9188a0c68914" "695dd30b-593f-4bab-99fb-73ff08307110"
-			"69f0214a-3391-49d9-8775-5eb98cfbef1b" "6a1785a6-fda8-484e-97cf-7f9e5dad1045"
-			"6a41a2fd-126d-45e0-bbcc-fccb67775609" "6b0e348f-22af-41e3-af8f-d02699fc17f2"
-			"6b5dd34f-72d2-4afe-81e9-ce801833f28b" "6b858640-7a5d-4e78-86ef-08534a7b9371"
-			"6b977213-ef3e-422b-9e0d-c8b325c52889" "6badf75d-eb04-4d0c-93b8-3af8f30bbfe3"
-			"6bc71cff-baee-4104-9c8a-7f0eed0bbf58" "6cd3a316-b939-4d21-ac86-f477e5494255"
-			"6d5e6c16-4f11-4ab4-8a9b-a239ec640239" "6de9352f-ce8d-4552-a181-c25dc44ce14e"
-			"6e0ca490-4e76-4195-9790-d9a09ecdebcb" "6e6671bf-58a7-4ca5-97ef-5f4ae95d4a77"
-			"6e6ebdca-dbaf-4bc4-8be4-f98e164b5df2" "6f05c51f-3902-4fa6-8e65-28595dd294ce"
-			"6f728041-04c8-4a53-941f-a687f61d129c" "6febb0c3-8c4c-4daf-a625-cb1fc3ec9d3d"
-			"7002d2bb-8b8b-4abe-8989-a783ce5aa154" "7055d4b6-c8d7-494b-abe7-b8f7932b7c00"
-			"70c0230e-faee-4027-afbc-98bb02c310d6" "718606b2-b520-4a66-9bdd-cf68edeec937"
-			"71cbfc06-7f24-4681-adfe-aece7f2af7b1" "735187a6-2784-43b5-b9a6-aa1d8d05a51e"
-			"7444fdbf-0000-489f-862d-c06da36b5344" "7459fdde-abb8-4a9f-98d6-5332413f2d32"
-			"74db2c25-750e-4f78-bee7-6369ee752918" "75d8ad49-3102-4afc-84bb-2a271fb5717b"
-			"75ebc14f-d456-411d-87c3-15e8a3344cea" "76b6ea92-8c3d-40a6-b6d7-97080ba8f59f"
-			"790d7659-db45-4ad0-a0b4-27cd4b61de68" "79bb3ceb-2e8f-440a-8b0e-c319f1f4056e"
-			"7a83e8c6-e65b-4b98-a318-cd0b9e0e00e6" "7ba366d8-c67f-419e-98b5-368a9f22971e"
-			"7c085028-749a-437a-b0ed-3e8ecaef1c7a" "7c41f75f-ec39-4cbf-a9e4-5cf060d2fc36"
-			"7c9b3385-c13e-42bd-b871-eb9c3aaddcc8" "7d2fb57d-5ab9-48ca-a881-6a0292a45258"
-			"7e5417e2-91ac-45df-8433-df200d72485b" "7e9a75f0-6d79-4e13-b9ce-a5ffe4aad956"
-			"7f442780-0e65-4c08-9013-a08296602f42" "7fe34794-ce47-4577-8a6d-705d9e129a7e"
-			"803b270a-7d38-4878-9d70-b0bdb2514ccc" "819418bc-4ee5-4e7a-8abb-65bdfa389c62"
-			"81cb0134-8c0e-441a-98aa-97732c749df6" "824371bc-cf69-423e-ba27-dfd4d3ee9158"
+			"5ce57843-f425-4719-a901-604ac0e23d86" "5d302849-a4b5-48c6-90bf-b9ef544776b6"
+			"5d603f69-ecfc-4ba1-9d92-1d61b8ba8e36" "5da4cb56-486d-4ca9-8322-654004794376"
+			"5e44d927-056e-409c-a485-4dc76eafc554" "5f0abedb-af97-4fea-bc1c-1680af6b26ab"
+			"5f6ec5bd-4db3-4391-b207-b7ffa9f903a2" "5fc8b2d1-6053-4bdd-9318-c7d5f0c93593"
+			"5fed3e95-d5e1-4d46-b696-281e27d480c6" "600e9900-25b9-441e-ade5-d9e09d62fe49"
+			"60bdcc85-83d8-4980-982d-47f130c03d98" "61b33b8e-5d97-4023-80e9-30841594288e"
+			"61ce86bf-38b0-45a0-a7b0-cf6fb890a2dc" "637fc548-b959-4676-8c0e-7e082c9233a0"
+			"640108f3-f09e-4324-a4c2-c8e1209d6097" "646102ff-82cc-4c3f-9302-f3d376874a9d"
+			"652ef249-3d46-4f22-bc50-e7c8ff48223f" "6564a86b-93f2-47e6-8faf-9fdb130dca03"
+			"6671bb55-28f4-49de-80d9-e4de993746b1" "66aebf94-2cc8-40df-925a-26e0733477ea"
+			"66ff963c-3e48-4604-b2c4-4a94a302854d" "670a7e66-62ce-45b7-879a-817d79bfe014"
+			"67f6c0f7-c19f-4d45-b729-9c9a02d5ce94" "68b34dfc-6536-489c-b306-bb5181bf8e8b"
+			"691319fd-d101-4593-9112-3834accb6b53" "69531381-2498-4b3b-8879-9188a0c68914"
+			"695dd30b-593f-4bab-99fb-73ff08307110" "69f0214a-3391-49d9-8775-5eb98cfbef1b"
+			"6a1785a6-fda8-484e-97cf-7f9e5dad1045" "6a41a2fd-126d-45e0-bbcc-fccb67775609"
+			"6b0e348f-22af-41e3-af8f-d02699fc17f2" "6b5dd34f-72d2-4afe-81e9-ce801833f28b"
+			"6b858640-7a5d-4e78-86ef-08534a7b9371" "6b977213-ef3e-422b-9e0d-c8b325c52889"
+			"6badf75d-eb04-4d0c-93b8-3af8f30bbfe3" "6bc71cff-baee-4104-9c8a-7f0eed0bbf58"
+			"6cd3a316-b939-4d21-ac86-f477e5494255" "6d5e6c16-4f11-4ab4-8a9b-a239ec640239"
+			"6de9352f-ce8d-4552-a181-c25dc44ce14e" "6e0ca490-4e76-4195-9790-d9a09ecdebcb"
+			"6e6671bf-58a7-4ca5-97ef-5f4ae95d4a77" "6e6ebdca-dbaf-4bc4-8be4-f98e164b5df2"
+			"6f05c51f-3902-4fa6-8e65-28595dd294ce" "6f728041-04c8-4a53-941f-a687f61d129c"
+			"6febb0c3-8c4c-4daf-a625-cb1fc3ec9d3d" "7002d2bb-8b8b-4abe-8989-a783ce5aa154"
+			"7055d4b6-c8d7-494b-abe7-b8f7932b7c00" "70c0230e-faee-4027-afbc-98bb02c310d6"
+			"718606b2-b520-4a66-9bdd-cf68edeec937" "71cbfc06-7f24-4681-adfe-aece7f2af7b1"
+			"735187a6-2784-43b5-b9a6-aa1d8d05a51e" "7444fdbf-0000-489f-862d-c06da36b5344"
+			"7459fdde-abb8-4a9f-98d6-5332413f2d32" "74db2c25-750e-4f78-bee7-6369ee752918"
+			"75d8ad49-3102-4afc-84bb-2a271fb5717b" "75ebc14f-d456-411d-87c3-15e8a3344cea"
+			"76b6ea92-8c3d-40a6-b6d7-97080ba8f59f" "790d7659-db45-4ad0-a0b4-27cd4b61de68"
+			"79bb3ceb-2e8f-440a-8b0e-c319f1f4056e" "7a83e8c6-e65b-4b98-a318-cd0b9e0e00e6"
+			"7ba366d8-c67f-419e-98b5-368a9f22971e" "7c085028-749a-437a-b0ed-3e8ecaef1c7a"
+			"7c41f75f-ec39-4cbf-a9e4-5cf060d2fc36" "7c9b3385-c13e-42bd-b871-eb9c3aaddcc8"
+			"7d2fb57d-5ab9-48ca-a881-6a0292a45258" "7e5417e2-91ac-45df-8433-df200d72485b"
+			"7e9a75f0-6d79-4e13-b9ce-a5ffe4aad956" "7f442780-0e65-4c08-9013-a08296602f42"
+			"7fe34794-ce47-4577-8a6d-705d9e129a7e" "803b270a-7d38-4878-9d70-b0bdb2514ccc"
+			"819418bc-4ee5-4e7a-8abb-65bdfa389c62" "81cb0134-8c0e-441a-98aa-97732c749df6"
+			"82212b7d-63c4-44a4-8d58-04a433a08218" "824371bc-cf69-423e-ba27-dfd4d3ee9158"
 			"82cd41c1-3f45-4697-9f45-c7738eaa091a" "82db65e0-988b-48c0-9e08-d6f4ee9d84d1"
 			"82f798f1-5e6e-48a6-bb26-4587b52fb7f0" "8327b6a9-64aa-444c-9bc2-4d2d7377b87a"
 			"83c8196c-e07b-4363-952c-639fdd406779" "83c8b6dd-4deb-4a8d-a1a4-51774daf8860"
 			"84a36cdd-e95f-42e7-93f2-25989e19b261" "84cddbf0-2986-4459-bd92-e8f989529b8e"
-			"853674ce-47e1-4853-92a3-8d3c37d30e1c" "862a00b7-debf-487b-8d7d-9ca41cf4ec4a"
-			"86c05b5f-4aff-47d3-8c74-84c240cfbd6f" "86d03fb2-fda6-4445-8add-5b8e0d6151ea"
-			"8749bfd6-1147-4d0b-9359-eab5ff007e24" "8a0ae46f-3d27-4273-a369-6647ea6f7130"
-			"8a7761e0-604b-4255-91c0-3d70fb0d4eca" "8af641c2-1759-4a48-a1db-620e7bbbbc55"
-			"8b325eb6-d46d-4fa2-85fc-44ba860c746d" "8bc32511-98cc-4790-b558-4cdab70bce47"
-			"8bd3a2c9-69fb-4313-a14c-b30d17424c39" "8cf43445-9f24-4eab-bfbd-3e238a779b79"
-			"8d97d791-0b85-4724-b266-0e9ec34fc60f" "8e50aa74-c44d-4915-be60-f3c93d5462c1"
-			"8e59307a-affc-442d-ac09-588aba23018a" "8e8408ab-97a7-4798-9a56-57f88d4b70b8"
-			"8e843d21-b900-4e81-aca3-5ceb80ded8f0" "8ef4d233-dff3-4c62-a0de-60f7c6c2cb14"
-			"8f40105e-8f3d-4684-b58c-5418292e9a16" "8f58bde6-9d2e-43d8-8803-9e78272c41ed"
-			"8f850fe2-2c92-4472-b098-31eb6f4743a2" "8fc26247-e148-41f1-b43d-f2007e168781"
-			"90222232-8726-4071-8a6e-fa240e29c35a" "90661d9a-1ae8-491b-86b9-458591337b81"
-			"90c027e7-8690-46eb-b057-ec0d8a327709" "92329a4e-0164-4dfe-8f02-00d3c35ffccd"
-			"92395c4e-bebd-44e3-976f-8533505fb889" "9287727b-1027-4857-b8a0-f0cb1fe000c9"
-			"938e5b64-d728-4c70-83ab-a16354a65bc2" "94b15484-6021-4485-8322-3f721687c4bb"
-			"962c729b-c6a4-4c98-be69-d81e97dd4ef4" "9648c607-f1b5-42a8-9682-e08587b69b93"
+			"853674ce-47e1-4853-92a3-8d3c37d30e1c" "86c05b5f-4aff-47d3-8c74-84c240cfbd6f"
+			"86d03fb2-fda6-4445-8add-5b8e0d6151ea" "8749bfd6-1147-4d0b-9359-eab5ff007e24"
+			"8a0ae46f-3d27-4273-a369-6647ea6f7130" "8a7761e0-604b-4255-91c0-3d70fb0d4eca"
+			"8af641c2-1759-4a48-a1db-620e7bbbbc55" "8b325eb6-d46d-4fa2-85fc-44ba860c746d"
+			"8bc32511-98cc-4790-b558-4cdab70bce47" "8bd3a2c9-69fb-4313-a14c-b30d17424c39"
+			"8cf43445-9f24-4eab-bfbd-3e238a779b79" "8d97d791-0b85-4724-b266-0e9ec34fc60f"
+			"8e50aa74-c44d-4915-be60-f3c93d5462c1" "8e59307a-affc-442d-ac09-588aba23018a"
+			"8e8408ab-97a7-4798-9a56-57f88d4b70b8" "8e843d21-b900-4e81-aca3-5ceb80ded8f0"
+			"8ef4d233-dff3-4c62-a0de-60f7c6c2cb14" "8f40105e-8f3d-4684-b58c-5418292e9a16"
+			"8f58bde6-9d2e-43d8-8803-9e78272c41ed" "8f850fe2-2c92-4472-b098-31eb6f4743a2"
+			"8fc26247-e148-41f1-b43d-f2007e168781" "90222232-8726-4071-8a6e-fa240e29c35a"
+			"90661d9a-1ae8-491b-86b9-458591337b81" "90c027e7-8690-46eb-b057-ec0d8a327709"
+			"92329a4e-0164-4dfe-8f02-00d3c35ffccd" "92395c4e-bebd-44e3-976f-8533505fb889"
+			"9287727b-1027-4857-b8a0-f0cb1fe000c9" "938e5b64-d728-4c70-83ab-a16354a65bc2"
+			"94b15484-6021-4485-8322-3f721687c4bb" "962c729b-c6a4-4c98-be69-d81e97dd4ef4"
+			"9648c607-f1b5-42a8-9682-e08587b69b93" "986b88b1-dc4d-4681-8924-38c7deeb6d21"
 			"98a94bdf-f6dd-42b9-8195-03958d47f9df" "9a3dd43b-1cd4-4f28-bc80-08d674d60bea"
 			"9a4b5eb0-a101-4571-bc30-f4ecb405c27f" "9a774814-5701-4c50-afa6-9b6796077c5f"
 			"9abd32a6-12ee-48e0-ac3a-457bb763c71c" "9b9b9133-fcb4-4b7f-8a2d-4db3973e7e85"
@@ -74714,34 +74588,34 @@
 			"ab0a26db-114b-4e93-8b0c-0f66a1609db4" "ab87f69d-687c-418d-b3c3-4a7cae0ed9a0"
 			"aba45442-5a2d-436b-84a0-0c3dae479915" "ac7644b9-e198-4f66-82ff-d9025da39874"
 			"ad3a78b2-c2d8-4e73-aa71-e3131b682a7a" "ad627c4e-3970-4b28-b600-4ff459232de9"
-			"ad6bff17-95ca-4b42-bfa4-be26d53767db" "ad912ad7-29ea-4619-b7dc-6b4078308bad"
-			"adade2fd-c93c-4d11-af43-f9edaf1d82ea" "ae0ee2a7-c715-4ec9-bfe7-522c93719a85"
-			"afeb587c-5aba-4375-b065-b995d6ee2b65" "b0571ec5-54c7-4e1d-9ad9-aae0ae1806d3"
-			"b07a3565-6d5d-4f96-83dd-3a40a2922368" "b0cbf780-9682-42f4-af2e-f3724e7de098"
-			"b12dd9ed-5fe6-4167-9c2b-fd52a337d5f4" "b3671ce5-5488-4d67-bd31-dc13bfb2b01a"
-			"b399d348-ccaa-45d9-93a4-0b83cc3cf7e5" "b39c1db3-4668-45e2-aa37-a0ce2f046777"
-			"b45abc68-e733-4327-aa82-3cebe8af7218" "b4cc2997-dcd8-4912-b108-9c1bba4ecb4e"
-			"b4f297ff-ae53-440a-9137-db81e3195fe9" "b601f272-ad25-4502-83f5-307418746c61"
-			"b6742c0c-765c-41d5-832b-6923f18c75eb" "b798a93d-fc8e-4b61-96c6-b73ab5aef767"
-			"b8a417e2-8b9d-44d3-aa25-12af0b4ae33a" "b9f0e078-a391-42e5-88ed-15ea1396a8b8"
-			"b9f6a465-de14-4964-b78f-58a6a3818d2b" "ba1b6e4e-d778-4c53-b8d2-d503cafcc42a"
-			"bb2f7b7c-3885-4eea-b551-1bad0490605a" "bb953104-6c60-4f4e-b8ad-ecaabbeaa912"
-			"bc36275a-9005-43ed-b111-bc60d9e64d2a" "bd01bc65-cd6f-41fa-85c4-512094ee7b93"
-			"bd1a89bd-212b-4c42-894b-019d95e7cfd3" "bdb8715f-1d9d-4504-995f-e0f974b7dec3"
-			"be3025be-e237-4e6e-827a-0dd164089b57" "be56c4c1-ede6-43a2-8f70-39d1b98c8d00"
-			"bf0c6758-79e6-4630-9367-df05c2acef5e" "c084e65c-390d-43c8-a4c8-cd368340dde3"
-			"c0988f6a-1b74-4ac6-bc91-0438eeac0f33" "c0d09a26-84e3-4df9-8904-9c7352476ad1"
-			"c0dafa64-2d59-4f47-93d4-67043d91b6e7" "c12fb899-dc71-485f-8094-cf68f8c7657c"
-			"c1ffc9da-96c8-4368-97b7-c6efda18a0c1" "c2037111-3cd2-41e1-a0a0-9ed8a583f307"
-			"c27acb3d-9069-4921-986c-2dbb3cb044a5" "c2f5b33a-e123-472b-85be-f03b35b6d28d"
-			"c388592e-d97c-4f48-a685-1332748225ed" "c38e2ddc-dbc6-4cba-8920-d48c48426fbc"
-			"c3926961-8775-412e-a4ef-5a52069d0ee1" "c40ebc3b-06f2-4488-bc82-dd37ee5c950b"
-			"c475445d-dd2f-4263-b4d9-43dfaea54b3d" "c4b7e795-c475-481c-8d61-bc51737738fc"
-			"c4d7d365-28c9-42b7-87ec-c498d7dbe810" "c53d1804-af71-450b-81bb-f4dad4f41cb6"
-			"c5b69cd9-676c-4056-b986-09a3357827b6" "c6db3ed4-1f2c-46fe-87c7-0d1b66d017a4"
-			"c70795c2-af2f-4506-ad9a-436675f57029" "c734c422-cd66-413e-9557-60a5ca9615e6"
-			"c7f39f79-a65e-4623-a493-65792902f9d0" "c8b53d27-4d15-41dc-9e4a-2795a76039c2"
-			"c8c75d54-f51e-452d-ad65-9d429fe995c7" "c9dac680-ba21-49ce-832b-4330c3509b13"
+			"ad6bff17-95ca-4b42-bfa4-be26d53767db" "adade2fd-c93c-4d11-af43-f9edaf1d82ea"
+			"ae0ee2a7-c715-4ec9-bfe7-522c93719a85" "afeb587c-5aba-4375-b065-b995d6ee2b65"
+			"b0571ec5-54c7-4e1d-9ad9-aae0ae1806d3" "b07a3565-6d5d-4f96-83dd-3a40a2922368"
+			"b0cbf780-9682-42f4-af2e-f3724e7de098" "b12dd9ed-5fe6-4167-9c2b-fd52a337d5f4"
+			"b3671ce5-5488-4d67-bd31-dc13bfb2b01a" "b399d348-ccaa-45d9-93a4-0b83cc3cf7e5"
+			"b39c1db3-4668-45e2-aa37-a0ce2f046777" "b45abc68-e733-4327-aa82-3cebe8af7218"
+			"b4cc2997-dcd8-4912-b108-9c1bba4ecb4e" "b4f297ff-ae53-440a-9137-db81e3195fe9"
+			"b601f272-ad25-4502-83f5-307418746c61" "b6742c0c-765c-41d5-832b-6923f18c75eb"
+			"b798a93d-fc8e-4b61-96c6-b73ab5aef767" "b8a417e2-8b9d-44d3-aa25-12af0b4ae33a"
+			"b9f0e078-a391-42e5-88ed-15ea1396a8b8" "b9f6a465-de14-4964-b78f-58a6a3818d2b"
+			"ba1b6e4e-d778-4c53-b8d2-d503cafcc42a" "bb2f7b7c-3885-4eea-b551-1bad0490605a"
+			"bb953104-6c60-4f4e-b8ad-ecaabbeaa912" "bc36275a-9005-43ed-b111-bc60d9e64d2a"
+			"bd01bc65-cd6f-41fa-85c4-512094ee7b93" "bd1a89bd-212b-4c42-894b-019d95e7cfd3"
+			"bdb8715f-1d9d-4504-995f-e0f974b7dec3" "be3025be-e237-4e6e-827a-0dd164089b57"
+			"be56c4c1-ede6-43a2-8f70-39d1b98c8d00" "bf0c6758-79e6-4630-9367-df05c2acef5e"
+			"c084e65c-390d-43c8-a4c8-cd368340dde3" "c0988f6a-1b74-4ac6-bc91-0438eeac0f33"
+			"c0d09a26-84e3-4df9-8904-9c7352476ad1" "c0dafa64-2d59-4f47-93d4-67043d91b6e7"
+			"c12fb899-dc71-485f-8094-cf68f8c7657c" "c1ffc9da-96c8-4368-97b7-c6efda18a0c1"
+			"c2037111-3cd2-41e1-a0a0-9ed8a583f307" "c27acb3d-9069-4921-986c-2dbb3cb044a5"
+			"c2f5b33a-e123-472b-85be-f03b35b6d28d" "c388592e-d97c-4f48-a685-1332748225ed"
+			"c38e2ddc-dbc6-4cba-8920-d48c48426fbc" "c3926961-8775-412e-a4ef-5a52069d0ee1"
+			"c40ebc3b-06f2-4488-bc82-dd37ee5c950b" "c475445d-dd2f-4263-b4d9-43dfaea54b3d"
+			"c4b7e795-c475-481c-8d61-bc51737738fc" "c4d7d365-28c9-42b7-87ec-c498d7dbe810"
+			"c53d1804-af71-450b-81bb-f4dad4f41cb6" "c5b69cd9-676c-4056-b986-09a3357827b6"
+			"c6db3ed4-1f2c-46fe-87c7-0d1b66d017a4" "c70795c2-af2f-4506-ad9a-436675f57029"
+			"c734c422-cd66-413e-9557-60a5ca9615e6" "c7f39f79-a65e-4623-a493-65792902f9d0"
+			"c8b53d27-4d15-41dc-9e4a-2795a76039c2" "c8c75d54-f51e-452d-ad65-9d429fe995c7"
+			"c900fa85-fc25-4269-9fcd-d349f20cd699" "c9dac680-ba21-49ce-832b-4330c3509b13"
 			"ca14eae0-97ba-4d89-a400-559c47367103" "ca37ec09-1afa-4474-9d69-0376733a7745"
 			"cad1c742-a149-4a84-a861-bf78293a95a5" "cb65b384-75e7-4303-9a48-1eb8c35909d8"
 			"cbdfd2c0-6d49-4c36-a7b4-444bcaa63df1" "cc342999-34c1-4ba7-bf88-c1150b6398e7"

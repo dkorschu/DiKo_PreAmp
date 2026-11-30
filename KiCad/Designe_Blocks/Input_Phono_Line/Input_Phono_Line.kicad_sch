@@ -6202,10 +6202,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "05a84bee-765f-457e-a7e3-52499fad06f6")
 		(property "Reference" "Z50"
-			(at 275.59 147.3199 0)
+			(at 275.59 146.304 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6215,9 +6214,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" ""
-			(at 276.86 147.32 90)
-			(hide yes)
+		(property "Value" "0R"
+			(at 277.622 148.3361 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6641,10 +6639,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "0a1254af-cddd-4512-b05e-37bf4d61c995")
 		(property "Reference" "Z40"
-			(at 146.05 130.81 90)
+			(at 146.05 128.27 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6653,9 +6650,8 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "0R"
 			(at 146.05 130.81 90)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7042,10 +7038,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "0d9e1b7c-e11b-4982-bb9b-a4ecfd9fb654")
 		(property "Reference" "Z60"
-			(at 137.16 193.0399 0)
+			(at 137.16 192.024 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7055,9 +7050,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" ""
-			(at 138.43 193.04 90)
-			(hide yes)
+		(property "Value" "0R"
+			(at 138.938 194.3101 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7203,10 +7197,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "1320ce72-4cd0-40cc-b5f5-058a7d809dc7")
 		(property "Reference" "Z41"
-			(at 208.28 130.81 90)
+			(at 208.28 128.27 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7215,9 +7208,8 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "10k"
 			(at 208.28 130.81 90)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7284,27 +7276,27 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "13cc8daa-d3fd-4121-8d88-962772191074")
 		(property "Reference" "Z55"
-			(at 81.28 179.07 90)
+			(at 81.28 176.53 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
 		)
-		(property "Value" ""
-			(at 81.28 179.07 90)
-			(hide yes)
+		(property "Value" "1uF"
+			(at 81.28 180.34 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify top)
 			)
 		)
 		(property "Footprint" ""
@@ -7365,27 +7357,27 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "15b4479b-26a4-4ebe-b927-c64d14aed9ef")
 		(property "Reference" "Z37"
-			(at 81.28 128.27 90)
+			(at 81.28 126.238 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
 		)
-		(property "Value" ""
-			(at 81.28 128.27 90)
-			(hide yes)
+		(property "Value" "1uF"
+			(at 81.28 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify top)
 			)
 		)
 		(property "Footprint" ""
@@ -9159,10 +9151,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "3021d081-9485-48e8-a247-3f67636cd2a5")
 		(property "Reference" "Z35"
-			(at 220.98 118.11 90)
+			(at 220.98 116.078 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9171,9 +9162,8 @@
 				)
 			)
 		)
-		(property "Value" ""
-			(at 220.98 125.73 90)
-			(hide yes)
+		(property "Value" "10k"
+			(at 220.98 118.618 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9665,10 +9655,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "344013a5-21f3-4419-8a91-677dc5d69a76")
 		(property "Reference" "Z47"
-			(at 138.43 142.2399 0)
+			(at 138.43 141.478 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9678,9 +9667,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" ""
-			(at 139.7 142.24 90)
-			(hide yes)
+		(property "Value" "0R"
+			(at 140.462 143.5101 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12330,27 +12318,27 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "5a87eb07-671c-4200-92c2-43ebb2983989")
 		(property "Reference" "Z38"
-			(at 93.98 128.27 90)
+			(at 93.98 125.984 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
 		)
-		(property "Value" ""
-			(at 93.98 128.27 90)
-			(hide yes)
+		(property "Value" "0R"
+			(at 93.98 129.286 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify top)
 			)
 		)
 		(property "Footprint" ""
@@ -13096,7 +13084,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "820k"
+		(property "Value" "390k"
 			(at 246.38 146.0499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13269,27 +13257,27 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "61ce86bf-38b0-45a0-a7b0-cf6fb890a2dc")
 		(property "Reference" "Z54"
-			(at 68.58 179.07 90)
+			(at 68.58 178.308 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify top)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "100R"
 			(at 68.58 179.07 90)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
 		)
 		(property "Footprint" ""
@@ -13931,7 +13919,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10n"
+		(property "Value" "390k"
 			(at 90.17 191.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14680,21 +14668,20 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "803b270a-7d38-4878-9d70-b0bdb2514ccc")
 		(property "Reference" "Z36"
-			(at 68.58 128.27 90)
+			(at 66.802 126.492 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" ""
-			(at 68.58 128.27 90)
-			(hide yes)
+		(property "Value" "100R"
+			(at 68.58 128.524 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15276,27 +15263,27 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "862a00b7-debf-487b-8d7d-9ca41cf4ec4a")
 		(property "Reference" "Z57"
-			(at 106.68 179.07 90)
+			(at 106.68 176.53 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
 		)
-		(property "Value" ""
-			(at 106.68 179.07 90)
-			(hide yes)
+		(property "Value" "0R"
+			(at 106.68 180.848 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify top)
 			)
 		)
 		(property "Footprint" ""
@@ -15831,10 +15818,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "8e76f49c-ec9e-424d-a091-b8d22dee982d")
 		(property "Reference" "Z45"
-			(at 332.74 133.35 90)
+			(at 332.74 132.08 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15843,9 +15829,8 @@
 				)
 			)
 		)
-		(property "Value" ""
-			(at 332.74 133.35 90)
-			(hide yes)
+		(property "Value" "0R"
+			(at 332.74 134.366 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15994,10 +15979,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "954f21ca-576e-49ff-8957-e1a8d5b1463d")
 		(property "Reference" "Z52"
-			(at 182.88 158.7499 0)
+			(at 182.88 157.734 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16007,9 +15991,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" ""
-			(at 184.15 158.75 90)
-			(hide yes)
+		(property "Value" "0R"
+			(at 184.658 160.0201 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17153,10 +17136,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "a9f51233-a0cf-469e-b56c-92f50a4dd7cb")
 		(property "Reference" "Z58"
-			(at 146.05 181.61 90)
+			(at 146.05 179.07 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17165,9 +17147,8 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "0R"
 			(at 146.05 181.61 90)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17350,27 +17331,27 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "ad912ad7-29ea-4619-b7dc-6b4078308bad")
 		(property "Reference" "Z39"
-			(at 106.68 128.27 90)
+			(at 106.68 127.508 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify top)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "0R"
 			(at 106.68 128.27 90)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
 		)
 		(property "Footprint" ""
@@ -18427,27 +18408,27 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c0dafa64-2d59-4f47-93d4-67043d91b6e7")
 		(property "Reference" "Z56"
-			(at 93.98 179.07 90)
+			(at 93.98 176.53 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
 		)
-		(property "Value" ""
-			(at 93.98 179.07 90)
-			(hide yes)
+		(property "Value" "0R"
+			(at 93.98 180.594 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify top)
 			)
 		)
 		(property "Footprint" ""
@@ -18825,10 +18806,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c4b5e112-c939-4ea9-af73-79d243b2ad95")
 		(property "Reference" "Z44"
-			(at 320.04 133.35 90)
+			(at 320.04 132.08 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18837,9 +18817,8 @@
 				)
 			)
 		)
-		(property "Value" ""
-			(at 320.04 133.35 90)
-			(hide yes)
+		(property "Value" "0R"
+			(at 320.04 134.366 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21015,7 +20994,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10n"
+		(property "Value" "390k"
 			(at 90.17 140.9699 0)
 			(show_name no)
 			(do_not_autoplace no)
