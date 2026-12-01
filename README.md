@@ -23,10 +23,11 @@ Version 1 entstand im Rahmen meiner Bachelorarbeit. Schaltpläne und Fertigungsd
 
 Version 2 baut auf den Erkenntnissen aus Version 1 auf und verwendet komplett neue Platinen. Die Digitalpotentiometer sind entfallen, da der Vorverstärker einfacher werden und der Fokus zunächst auf der analogen Schaltungstechnik liegen sollte. Zur Berechnung der Frequenzweiche wurden außerdem Jupyter-Notebooks eingesetzt, die sehr gute Ergebnisse geliefert haben. Die Dateien liegen im Ordner `Version 2`.
 
-Bei den bisherigen Tests wurden schaltungstechnisch keine Fehler gefunden. Trotzdem weist Version 2 zwei Schwachstellen auf.
+Bei den bisherigen Tests wurden schaltungstechnisch keine Fehler gefunden. Trotzdem weist Version 2 drei Schwachstellen auf.
 
 - Das Platinenlayout ist nicht zufriedenstellend.
 - Der Mikrofonvorverstärker verstärkt das Signal nicht ausreichend.
+- Schalter, Buchsen und weitere Bauteile, die direkt auf der Platine bestückt werden könnten, müssen von Hand verdrahtet und gelötet werden. Das ist sehr zeitaufwendig und mühsam.
 
 Aus diesen Gründen wird nun an Version 3 gearbeitet.
 
@@ -62,10 +63,11 @@ Version 1 was developed as part of my bachelor's thesis. The schematics and PCB 
 
 Version 2 builds on the findings from Version 1 and comes with completely new PCBs. The digital potentiometers were removed to make the preamp simpler and to focus on the analog circuitry first. In addition, Jupyter Notebooks were used to calculate the crossover, with very good results. The files are located in the `Version 2` folder.
 
-So far, testing has not revealed any circuit errors. However, Version 2 has two weak points.
+So far, testing has not revealed any circuit errors. However, Version 2 has three weak points.
 
 - The PCB layout is not satisfactory.
 - The microphone preamp does not amplify the signal sufficiently.
+- Switches, jacks and other components that could be mounted directly on the PCB have to be wired and soldered by hand. This is very time-consuming and tedious.
 
 For these reasons, work is now underway on Version 3.
 
